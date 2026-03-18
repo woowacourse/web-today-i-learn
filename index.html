@@ -1,148 +1,174 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="initial-scale=1, width=device-width" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+  <meta property="og:title" content="하로의 개인정보 페이지" />
+  <meta property="og:description" content="매일 배우고 성장하는 기록입니다." />
+  <meta property="og:image" content="./images/og-image.png" />
 
-    <title>Today I Learn</title>
-    <link rel="stylesheet" href="./css/main.css" />
-    <script src="./js/index.js" defer></script>
-  </head>
-  <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+  <title>Today I Learn</title>
+  <link rel="stylesheet" href="./css/main.css" />
+  <script src="./js/index.js" defer></script>
+</head>
+<body>
+<nav class="top-nav">
+  <span class="nav-logo">My Page</span>
+  <ul class="nav-links">
+    <li><a href="#about">자기소개</a></li>
+    <li><a href="#gallery">갤러리</a></li>
+    <li><a href="#works">인생 작품</a></li>
+    <li><a href="#til">TIL</a></li>
+  </ul>
+</nav>
 
-    <!-- 프로필 히어로 -->
-    <section class="hero" id="about">
-      <div class="profile-card">
-        <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
-        </div>
-        <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
-        </div>
+<section class="hero" id="about">
+  <div class="profile-card">
+    <div class="profile-image">
+      <img src="./images/haro.png" alt="하로의 프로필 사진" />
+    </div>
+    <div class="profile-info">
+      <h1>하로</h1>
+      <p class="tagline">안드로이드 8기</p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="content-section">
+    <h2>자기소개</h2>
+    <p>안녕하세요! 안드로이드 8기 하로입니다.</p>
+    <div class="link-buttons">
+      <a href="https://github.com/noeyhoj" class="btn-outline" target="_blank">Github</a>
+      <a href="https://velog.io/@noeyh_0j/posts" class="btn-outline" target="_blank">Blog</a>
+    </div>
+  </section>
+
+  <section class="content-section" id="info">
+    <h2>기본 정보</h2>
+    <table class="info-table">
+      <tr><th>이름</th><td>김조현</td></tr>
+      <tr><th>MBTI</th><td>INFP(INFJ)</td></tr>
+      <tr><th>취미</th><td>프라모델 조립, 산책, 멍때리기</td></tr>
+      <tr><th>좋아하는 음식</th><td>덮밥(전부), 너구리(라면)</td></tr>
+    </table>
+  </section>
+
+  <section class="content-section" id="gallery">
+    <h2>나만의 갤러리</h2>
+    <p class="section-desc">인생 그 자체</p>
+    <div class="gallery-grid">
+      <img src="./images/1.png" alt="갤러리 이미지 1" />
+      <img src="./images/2.jpeg" alt="갤러리 이미지 2" />
+      <img src="./images/3.jpeg" alt="갤러리 이미지 3" />
+      <img src="./images/4.jpeg" alt="갤러리 이미지 4" />
+      <img src="./images/5.jpeg" alt="갤러리 이미지 5" />
+      <img src="./images/6.jpeg" alt="갤러리 이미지 6" />
+      <img src="./images/7.jpeg" alt="갤러리 이미지 7" />
+      <img src="./images/8.png" alt="갤러리 이미지 8" />
+      <img src="./images/9.jpeg" alt="갤러리 이미지 9" />
+    </div>
+  </section>
+
+  <section class="content-section" id="works">
+    <h2>나를 울린 인생 작품</h2>
+    <ul class="works-list">
+      <li>
+        <article class="work-card">
+          <div class="work-thumbnail">
+            <img src="./images/yourname.webp" alt="인생영화 - 너의 이름은 포스터"/>
+          </div>
+          <div class="work-info">
+            <h3>너의 이름은.</h3>
+            <p>한 달 후, 천 년 만에 찾아온다는 혜성을 기다리고 있는 일본.
+              산골 깊은 시골 마을에 살고 있는 여고생 미츠하는 우울한 나날을 보내고 있다.
+              촌장인 아버지의 선거활동과 신사 집안의 낡은 풍습. 좁고 작은 마을에서는 주위의 시선이 너무나도 신경 쓰이는 나이인 만큼 도시를 향한 동경심은 커지기만 한다.
+
+              "다음 생은 도쿄의 잘생긴 남자로 태어나게 해주세요ㅡ!!"
+
+              그러던 어느 날, 자신이 남자가 되는 꿈을 꾼다.
+              낯선 방, 처음 보는 얼굴의 친구들, 눈 앞에 펼쳐지는 것은 도쿄의 거리.
+              당황하면서도 꿈에 그리던 도시에서의 생활을 마음껏 즐기는 미츠하.
+
+              한편, 도쿄에서 살고 있는 남고생 타키도 이상한 꿈을 꾼다.
+              가본 적 없는 깊은 산속의 마을에서 여고생이 된 것이다.
+
+              반복되는 신기한 꿈. 그리고 자신이 인지하고 있는 기억과 시간에서 느끼는 위화감.
+              이윽고, 두 사람은 깨닫는다.
+
+              "우리, 서로 몸이 바뀐 거야?!"
+
+              바뀐 몸과 생활에 놀라면서도
+              그 현실을 조금씩 받아들이는 타키와 미츠하.
+              만난 적 없는 두 사람의 만남. 운명의 톱니바퀴가, 지금 움직이기 시작한다.</p>
+          </div>
+        </article>
+      </li>
+      <li>
+        <article class="work-card">
+          <div class="work-thumbnail">
+            <iframe
+                    width="100%"
+                    height="315"
+                    src="https://www.youtube.com/embed/2JXjRGAmyHI"
+                    title="개구리중사케로로 1기 오프닝 [케로로 행진곡]"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+            </iframe>
+          </div>
+          <div class="work-info">
+            <h3>개구리 중사 케로로</h3>
+            <p>때는 세기말이라 불리는 1998년, 케론별에서는 지구 정복 계획을 세운 뒤 다섯 명의 소대원으로 구성된 선행 부대, 케로로 소대와 본대를 파견했다. 하지만 모종의 사고로 케로로 소대원들은 현지에서 뿔뿔이 흩어지게 됐고 소대의 대장이었던 케로로는 어느 가정집에 불시착하게 된다.
+
+              오늘도 등교 준비로 분주한 히나타 남매. 하지만 누나 나츠미는 일찌감치 교복까지 다 갈아입은 반면 동생 후유키는 아직도 꿈나라에 가 있었다. 이에 화가 난 그녀는 동생을 깨우기 위해 동생이 좋아하는 외계인이 있다고 소리친다. 그런데 그 말을 듣고 깨어난 후유키의 시선은 나츠미의 뒤를 향했고 고개를 돌린 나츠미 역시 경악했다. 멀쩡하던 벽지가 서서히 갈라지더니 정체 모를 초록개구리가 이상한 공까지 든 채로 서 있었기 때문이다.
+
+              케론볼은 히나타 남매에게 빼앗겼고 믿었던 본대는 돌발 상황에 의해 지구에서 철수했고 남은 건 흩어진 소대원들이 전부. 하지만 정신을 차려 보니 케로로는 히나타가에 얹혀 사는 객식구로 전락했고 지구 문물인 건담 프라모델에 반해버렸고 자길 친구라고 여기는 후유키와 가까워지는 등 말과 행동이 거꾸로 되어가고 있었다.
+
+              더군다나 나중에서야 만난 다른 소대원들도 크게 다를 바 없었다. 소대 전체가 원래 목적이었던 침략은 점점 뒷전으로 밀리고 있었다. 하지만 이런 상황 속에서도 지구 정복을 포기하지 않는 케로로 소대, 덕분에 히나타가는 오늘도 온갖 소동에 전부 휘말린다.</p>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </section>
+
+  <section class="content-section" id="til">
+    <h2>TIL</h2>
+    <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
+
+    <form class="til-form" id="til-form">
+      <div class="form-group">
+        <label for="til-date">날짜</label>
+        <input type="date" id="til-date" name="date" required />
       </div>
-    </section>
+      <div class="form-group">
+        <label for="til-title">제목</label>
+        <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
+      </div>
+      <div class="form-group">
+        <label for="til-content">내용</label>
+        <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+      </div>
+      <div class="form-actions">
+        <button type="submit">등록</button>
+        <button type="reset">초기화</button>
+      </div>
+    </form>
 
-    <main>
-      <!-- 자기소개 -->
-      <section class="content-section">
-        <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
-      </section>
+    <div class="til-list" id="til-list">
+      <article class="til-item">
+        <time>2026-03-15</time>
+        <h3>HTML 시멘틱 태그</h3>
+        <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+      </article>
+    </div>
+  </section>
 
-      <!-- 기본 정보 -->
-      <section class="content-section" id="info">
-        <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
-        <table class="info-table">
-          <tr>
-            <th>이름</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>MBTI</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>취미</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>좋아하는 음식</th>
-            <td></td>
-          </tr>
-        </table>
-      </section>
+</main>
 
-      <!-- 나만의 갤러리 -->
-      <section class="content-section" id="gallery">
-        <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
-        <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
-        </div>
-      </section>
-
-      <!-- 나를 울린 인생 작품 -->
-      <section class="content-section" id="works">
-        <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- TIL (Today I Learned) -->
-      <section class="content-section" id="til">
-        <h2>TIL</h2>
-        <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
-
-        <!-- TIL 작성 폼 -->
-        <form class="til-form" id="til-form">
-          <div class="form-group">
-            <label for="til-date">날짜</label>
-            <input type="date" id="til-date" name="date" required />
-          </div>
-          <div class="form-group">
-            <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
-          </div>
-          <div class="form-group">
-            <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
-          </div>
-          <div class="form-actions">
-            <button type="submit">등록</button>
-            <button type="reset">초기화</button>
-          </div>
-        </form>
-
-        <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
-        <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
-        </div>
-      </section>
-
-    </main>
-
-    <footer>
-      <p>&copy; My Page</p>
-    </footer>
-  </body>
+<footer>
+  <p>&copy; My Page</p>
+</footer>
+</body>
 </html>
