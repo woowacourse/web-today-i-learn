@@ -20,5 +20,18 @@
 
 .galary-image {
   width: 200px;
-  height: 200px;
+  aspect-ratio: 1;
+}
+
+.work-info ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.work-info li {
+    margin-bottom: 8px;
+    white-space: normal;
+    word-break: break-all;
+    overflow-wrap: break-word;
 }
