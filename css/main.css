@@ -1,3 +1,61 @@
 @import "./reset.css";
 @import "./common.css";
 @import "./wiki-layout.css";
+
+/* 갤러리 9구 격자 배치 */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.gallery-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* 크랙 이미지 스타일 */
+.crack-mark {
+    position: absolute;
+    width: 250px;
+    height: auto;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 1000;
+    user-select: none;
+}
+
+/* 화면 흔들림 애니메이션 */
+@keyframes pageShake {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    10% {
+        transform: translate(-15px, -10px) rotate(-1deg);
+    }
+
+    30% {
+        transform: translate(15px, 10px) rotate(1deg);
+    }
+
+    50% {
+        transform: translate(-15px, 10px) rotate(-1deg);
+    }
+
+    70% {
+        transform: translate(15px, -10px) rotate(1deg);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+.shake-animation {
+    display: block;
+    animation: pageShake 0.4s ease-in-out;
+}
