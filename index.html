@@ -1,114 +1,138 @@
 <!DOCTYPE html>
 <html lang="ko">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
+    <meta property="og:title" content="로미의 안드로이드 TIL 홈" />
+    <meta
+      property="og:description"
+      content="우테코 안드로이드 파트 로미를 소개합니다. 오늘 배운 내용을 기록하는 개인 페이지입니다."
+    />
+    <meta property="og:image" content="./images/profile.JPEG" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
-
-    <title>Today I Learn</title>
+    <title>로미의 안드로이드 TIL 홈</title>
     <link rel="stylesheet" href="./css/main.css" />
     <script src="./js/index.js" defer></script>
   </head>
   <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+    <header>
+      <nav class="top-nav">
+        <span class="nav-logo">Romi Wiki</span>
+        <ul class="nav-links">
+          <li><a href="#profile">프로필</a></li>
+          <li><a href="#about">자기소개</a></li>
+          <li><a href="#info">기본 정보</a></li>
+          <li><a href="#gallery">갤러리</a></li>
+          <li><a href="#works">인생 작품</a></li>
+          <li><a href="#til">TIL</a></li>
+        </ul>
+      </nav>
 
-    <!-- 프로필 히어로 -->
-    <section class="hero" id="about">
-      <div class="profile-card">
-        <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+      <section class="hero" id="profile">
+        <div class="profile-card">
+          <div class="profile-image">
+            <img src="./images/profile.JPEG" alt="로미 프로필 사진" />
+          </div>
+          <div class="profile-info">
+            <h1>로미</h1>
+            <p class="tagline">끈기와 열정으로 성장하며, 부드러운 융합력으로 시너지를 만들어내는 개발자</p>
+            <p>박효미</p>
+          </div>
         </div>
-        <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
-        </div>
-      </div>
-    </section>
+      </section>
+    </header>
 
     <main>
-      <!-- 자기소개 -->
-      <section class="content-section">
+      <section class="content-section" id="about">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>
+          안녕하세요, 안드로이드 파트의 로미입니다.
+          남은 기간 동안 함께 배우고 성장하며 누군가에게 좋은 인맥이라고 소개될 수 있는 사람이 되고 싶습니다.
+          공과사를 분명히 구분하고, 맡은 일에 끝까지 책임지는 태도를 중요하게 생각합니다.
+          우테코에서의 배움과 일상 저의 성장을 꾸준히 기록하는게 목표입니다.
+        </p>
+        <p>
+          <a href="https://velog.io/@parkhyomi/posts" target="_blank" rel="noopener noreferrer">Velog</a>
+        </p>
+        <p>
+          <a href="https://github.com/parkhyomi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
       </section>
 
-      <!-- 기본 정보 -->
       <section class="content-section" id="info">
         <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>박효미</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ISTP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>누워있기, 애니보기, 카페가기, 책 읽기, 여행가기</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>치즈, 우유, 빵</td>
           </tr>
         </table>
       </section>
 
-      <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">여행 추억팔이</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/1.jpeg" alt="여행 추억 사진 1" />
+          <img src="./images/2.jpeg" alt="여행 추억 사진 2" />
+          <img src="./images/3.jpeg" alt="여행 추억 사진 3" />
+          <img src="./images/4.jpeg" alt="여행 추억 사진 4" />
+          <img src="./images/5.jpeg" alt="여행 추억 사진 5" />
+          <img src="./images/6.jpeg" alt="여행 추억 사진 6" />
+          <img src="./images/7.jpeg" alt="여행 추억 사진 7" />
+          <img src="./images/8.jpeg" alt="여행 추억 사진 8" />
+          <img src="./images/9.jpeg" alt="여행 추억 사진 9" />
         </div>
       </section>
 
-      <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
-        </div>
+        <ol class="works-list">
+          <li class="work-card">
+            <article class="work-info">
+              <h3>오늘 밤, 세계에서 이 사랑이 사라진다 해도 (일본 영화)</h3>
+              <p>
+                사고 후유증으로 매일 기억이 리셋되는 여주인공과,
+                괴롭힘당하던 친구를 지키기 위해 장난 고백을 하게 된 남주인공의 이야기를 담은 청춘 영화입니다.
+                서로에게 조금씩 진심이 되어가며 학창 시절을 함께 보내는 과정이 애뜻하게 그려졌고, 예상치 못한 전개로 많이 슬펐던 영화였습니다.
+              </p>
+              <iframe
+                src="https://www.youtube.com/embed/dKWbgcKkn20"
+                title="오늘 밤, 세계에서 이 사랑이 사라진다 해도 트레일러"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </article>
+          </li>
+          <li class="work-card">
+            <article class="work-info">
+              <h3>사서함 110호의 우편물 (책)</h3>
+              <p>
+                30대 방송국 직장인들의 사랑이나 감정, 상황에 대해 조금은 현실적으로 그려낸 소설입니다.
+                큰 사건보다도 일상 속 감정의 결을 섬세하게 담아내서,
+                잔잔하지만 몽글몽글한 여운이 오래 남는 작품입니다.
+              </p>
+            </article>
+          </li>
+        </ol>
       </section>
 
-      <!-- TIL (Today I Learned) -->
       <section class="content-section" id="til">
         <h2>TIL</h2>
         <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
 
-        <!-- TIL 작성 폼 -->
         <form class="til-form" id="til-form">
           <div class="form-group">
             <label for="til-date">날짜</label>
@@ -116,11 +140,22 @@
           </div>
           <div class="form-group">
             <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
+            <input
+              type="text"
+              id="til-title"
+              name="title"
+              placeholder="학습 주제를 입력하세요"
+              required
+            />
           </div>
           <div class="form-group">
             <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+            <textarea
+              id="til-content"
+              name="content"
+              placeholder="오늘 배운 내용을 정리해주세요"
+              required
+            ></textarea>
           </div>
           <div class="form-actions">
             <button type="submit">등록</button>
@@ -128,21 +163,22 @@
           </div>
         </form>
 
-        <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
           <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            <time datetime="2026-03-18">2026-03-18</time>
+            <h3>도메인 분리, UI의 책임을 어디까지인가 Preview annotation</h3>
+            <p>
+              도메인은 어디까지 분리해야 하는지, UI의 책임은 어디까지인지에 대한 고민이 많았는데,
+              이번에는 그런 책임에 대한 고민을 해보고 공부해보는 시간을 가진것 같습니다.
+              Preview annotation을 활용해서 preview를 커스텀해 만들어보는 것도 재밌었습다.
+            </p>
           </article>
         </div>
       </section>
-
     </main>
 
     <footer>
-      <p>&copy; My Page</p>
+      <p>&copy; 2026 로미의 페이지</p>
     </footer>
   </body>
 </html>
