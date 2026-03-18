@@ -1,148 +1,166 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <title>Today I Learn</title>
-    <link rel="stylesheet" href="./css/main.css" />
-    <script src="./js/index.js" defer></script>
-  </head>
-  <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+  <meta property="og:title" content="Today khaki Learn" />
+  <meta property="og:description" content="카키의 학습 기록 페이지" />
+  <meta property="og:image" content="./images/woowa-img1.jpg" />
 
-    <!-- 프로필 히어로 -->
-    <section class="hero" id="about">
-      <div class="profile-card">
-        <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
-        </div>
-        <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
-        </div>
+  <title>khaki Learn</title>
+  <link rel="stylesheet" href="./css/main.css" />
+  <script src="./js/index.js" defer></script>
+</head>
+
+<body>
+  <nav class="top-nav">
+    <span class="nav-logo">My Page</span>
+    <ul class="nav-links">
+      <li><a href="#about">자기소개</a></li>
+      <li><a href="#gallery">갤러리</a></li>
+      <li><a href="#works">인생 작품</a></li>
+      <li><a href="#til">TIL</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="about">
+    <div class="profile-card">
+      <div class="profile-image">
+        <img src="./images/woowa-mypic.jpeg" alt="카키 프로필 사진" />
+      </div>
+      <div class="profile-info">
+        <h1>카키</h1>
+        <p class="tagline">개발세발자</p>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="content-section">
+      <h2>자기소개</h2>
+      <p>
+        안녕하세요! 우테코 8기 크루 카키입니다!
+        기술을 통해 사람에게 안정적인 가치를 전달하고,
+        함께 성장하는 문화를 바탕으로 지속 가능한 서비스를 만드는 개발자를 목표로 합니다.
+      </p>
+      <div class="social-links">
+        <a href="https://github.com/haeyoon1" target="_blank">GitHub 바로가기</a>
       </div>
     </section>
 
-    <main>
-      <!-- 자기소개 -->
-      <section class="content-section">
-        <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
-      </section>
+    <section class="content-section" id="info">
+      <h2>기본 정보</h2>
+      <table class="info-table">
+        <tr>
+          <th>이름</th>
+          <td>남해윤</td>
+        </tr>
+        <tr>
+          <th>MBTI</th>
+          <td>ABCD</td>
+        </tr>
+        <tr>
+          <th>취미</th>
+          <td>유튜브, 인스타에 나오는 릴스 다 보기</td>
+        </tr>
+        <tr>
+          <th>좋아하는 음식</th>
+          <td>프레퍼스</td>
+        </tr>
+      </table>
+    </section>
 
-      <!-- 기본 정보 -->
-      <section class="content-section" id="info">
-        <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
-        <table class="info-table">
-          <tr>
-            <th>이름</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>MBTI</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>취미</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>좋아하는 음식</th>
-            <td></td>
-          </tr>
-        </table>
-      </section>
+    <section class="content-section" id="gallery">
+      <h2>나만의 프레퍼스 갤러리</h2>
+      <div class="gallery-grid">
+        <img src="./images/woowa-img1.jpeg" alt="갤러리 이미지 1" />
+        <img src="./images/woowa-img2.jpeg" alt="갤러리 이미지 2" />
+        <img src="./images/woowa-img3.jpeg" alt="갤러리 이미지 3" />
+        <img src="./images/woowa-img4.jpeg" alt="갤러리 이미지 4" />
+        <img src="./images/woowa-img5.jpeg" alt="갤러리 이미지 5" />
+        <img src="./images/woowa-img6.jpeg" alt="갤러리 이미지 6" />
+        <img src="./images/woowa-img7.jpeg" alt="갤러리 이미지 7" />
+        <img src="./images/woowa-img8.jpeg" alt="갤러리 이미지 8" />
+        <img src="./images/woowa-img9.jpeg" alt="갤러리 이미지 9" />
+      </div>
+    </section>
 
-      <!-- 나만의 갤러리 -->
-      <section class="content-section" id="gallery">
-        <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
-        <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+    <section class="content-section" id="works">
+      <h2>나를 울린 인생 작품</h2>
+    
+      <div class="works-list">
+        <article class="work-card">
+          <div class="work-thumbnail">
+            <img src="./images/woowa-movie1.jpg" alt="7번방의 선물 포스터" class="poster-thumbnail" />
+          </div>
+          <div class="work-info">
+            <h3>7번방의 선물</h3>
+            <p class="plot"><strong>줄거리:</strong> 지적 장애를 가진 순수한 아버지 용구와 딸 예승의 따뜻한 사랑 이야기. 억울한 사건으로 수감된 그는, 딸을 만나기 위해 7번방
+              동료들과 특별한 계획을 세운다.</p>
+            <p class="review">마지막 장면을 숏츠로 접하게 되었는데, 류승룡의 연기력에 감탄했고 너무 감동적이었기에 조만간 전체 영화를 감상해보고 싶습니다.</p>
+          </div>
+        </article>
+    
+        <article class="work-card">
+          <div class="work-thumbnail">
+            <img src="./images/woowa-movie2.jpg" alt="나이브스 아웃 포스터" class="poster-thumbnail" />
+          </div>
+          <div class="work-info">
+            <h3>나이브스 아웃</h3>
+            <p class="plot"><strong>줄거리:</strong> 유명 추리소설 작가 할런의 의문의 죽음. 그의 가족들은 모두 용의자가 되고, 명탐정 블랑이 사건을 조사하며 숨겨진 비밀과 거짓말들이
+              하나씩 드러난다.</p>
+            <p class="review">가족 구성원들 사이에서 벌어지는 치밀한 심리전과 추리 과정이 매우 흥미로우며, 추리 장르를 좋아한다면 무조건 추천합니다.</p>
+          </div>
+        </article>
+      </div>
+    
+      <div class="works-video-section">
+        <h3>추천 작품 트레일러 (7번방의 선물)</h3>
+        <div class="video-container">
+          <iframe width="100%" height="450" src="https://www.youtube.com/embed/rvcN5uFf_VI" title="7번방의 선물 트레일러"
+            frameborder="0" allowfullscreen></iframe>
         </div>
+      </div>
       </section>
 
-      <!-- 나를 울린 인생 작품 -->
-      <section class="content-section" id="works">
-        <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
+    <section class="content-section" id="til">
+      <h2>TIL</h2>
+      <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
+
+      <form class="til-form" id="til-form">
+        <div class="form-group">
+          <label for="til-date">날짜</label>
+          <input type="date" id="til-date" name="date" required />
         </div>
-      </section>
-
-      <!-- TIL (Today I Learned) -->
-      <section class="content-section" id="til">
-        <h2>TIL</h2>
-        <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
-
-        <!-- TIL 작성 폼 -->
-        <form class="til-form" id="til-form">
-          <div class="form-group">
-            <label for="til-date">날짜</label>
-            <input type="date" id="til-date" name="date" required />
-          </div>
-          <div class="form-group">
-            <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
-          </div>
-          <div class="form-group">
-            <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
-          </div>
-          <div class="form-actions">
-            <button type="submit">등록</button>
-            <button type="reset">초기화</button>
-          </div>
-        </form>
-
-        <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
-        <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
+        <div class="form-group">
+          <label for="til-title">제목</label>
+          <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
         </div>
-      </section>
+        <div class="form-group">
+          <label for="til-content">내용</label>
+          <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit">등록</button>
+          <button type="reset">초기화</button>
+        </div>
+      </form>
 
-    </main>
+      <div class="til-list" id="til-list">
+        <article class="til-item">
+          <time>2026-03-15</time>
+          <h3>HTML 시멘틱 태그</h3>
+          <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+        </article>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-      <p>&copy; My Page</p>
-    </footer>
-  </body>
+  <footer>
+    <p>&copy; My Page - 카키</p>
+  </footer>
+</body>
+
 </html>
