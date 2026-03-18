@@ -1,62 +1,85 @@
-/* 상단 내비게이션 */
+/* --- LoL 헥스테크 클라이언트 컨셉 최종 수정본 --- */
+
+:root {
+  --primary-color: #00c8c8;
+  --gold-accent: #c8aa6e;
+  --gold-dark: #785a28;
+  --bg-dark: #010a13;
+  --bg-medium: #091428;
+  --bg-light: #1e2328;
+  --text-main: #f0e6d2;
+  --text-sub: #a09b8c;
+  --border-gold: 1px solid var(--gold-dark);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  background-image: radial-gradient(circle at center, #091428 0%, #010a13 100%);
+  color: var(--text-main);
+  font-family: 'Malgun Gothic', sans-serif;
+  line-height: 1.6;
+}
+
+/* 상단바 */
 .top-nav {
   position: sticky;
   top: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 32px;
-  height: 56px;
-  background-color: var(--nav-bg-color);
-  border-bottom: 1px solid var(--divider-color);
-  z-index: 10;
+  padding: 0 40px;
+  height: 60px;
+  background-color: rgba(1, 10, 19, 0.95);
+  border-bottom: 2px solid var(--gold-dark);
+  z-index: 100;
 }
 
 .nav-logo {
-  font-family: "Jua", serif;
-  font-size: 1.4rem;
-  color: var(--primary-color);
+  color: var(--gold-accent);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
 .nav-links {
   display: flex;
-  gap: 24px;
+  gap: 20px;
   list-style: none;
 }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--font-default-color);
+  color: var(--text-sub);
   font-size: 0.9rem;
-  transition: color 0.2s;
 }
 
-.nav-links a:hover {
-  color: var(--primary-color);
-}
-
-/* 프로필 히어로 */
+/* 히어로 섹션 */
 .hero {
+  padding: 60px 20px;
   display: flex;
   justify-content: center;
-  padding: 64px 32px;
-  background-color: var(--hero-bg-color);
+  border-bottom: 1px solid var(--gold-dark);
 }
 
 .profile-card {
   display: flex;
   align-items: center;
-  gap: 32px;
-  max-width: 600px;
+  gap: 30px;
 }
 
 .profile-image {
-  width: 160px;
-  height: 160px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
-  background-color: #ddd;
-  flex-shrink: 0;
+  border: 3px solid var(--gold-accent);
   overflow: hidden;
+  box-shadow: 0 0 15px rgba(200, 170, 110, 0.5);
 }
 
 .profile-image img {
@@ -65,307 +88,194 @@
   object-fit: cover;
 }
 
-.profile-info h1 {
-  font-size: 2rem;
-  margin-bottom: 8px;
-}
-
-.profile-info .tagline {
-  color: #777;
-  line-height: 1.6;
-}
-
-/* 메인 콘텐츠 */
+/* 메인 컨텐츠 */
 main {
-  max-width: 780px;
+  max-width: 900px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 40px 20px;
 }
 
 .content-section {
-  padding: 48px 0;
-  border-bottom: 1px solid var(--divider-color);
-}
-
-.content-section:last-child {
-  border-bottom: none;
+  margin-bottom: 60px;
 }
 
 .content-section h2 {
-  font-size: 1.6rem;
-  margin-bottom: 16px;
+  color: var(--gold-accent);
+  border-bottom: 1px solid var(--gold-dark);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
 }
 
-.content-section > p,
-.section-desc {
-  color: #666;
-  line-height: 1.8;
-  margin-bottom: 24px;
-}
-
-/* 갤러리 그리드 */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-}
-
-.gallery-grid img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 4px;
-}
-
-/* 인생 작품 카드 */
+/* 🚩 핵심 수정: 인생 작품 카드 */
 .works-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 20px;
 }
 
 .work-card {
   display: flex;
+  align-items: flex-start; /* 내용 길이에 상관없이 위쪽 정렬 */
   gap: 20px;
+  background-color: rgba(30, 35, 40, 0.5);
+  border: 1px solid var(--gold-dark);
   padding: 20px;
-  border-radius: 8px;
-  background-color: var(--card-bg-color);
+  border-radius: 4px;
 }
 
 .work-thumbnail {
-  width: 140px;
-  height: 180px;
-  background-color: #ddd;
-  border-radius: 4px;
-  flex-shrink: 0;
+  width: 180px; /* 이미지 가로 고정 */
+  height: 250px; /* 이미지 세로 고정 */
+  border: 1px solid var(--gold-accent);
+  flex-shrink: 0; /* 중요: 이미지가 찌그러지지 않게 방지 */
   overflow: hidden;
 }
 
 .work-thumbnail img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; /* 이미지가 비율에 맞게 꽉 차도록 */
+}
+
+.work-info {
+  flex: 1; /* 나머지 공간을 텍스트가 차지 */
 }
 
 .work-info h3 {
-  font-size: 1.2rem;
-  margin-bottom: 8px;
+  color: var(--gold-accent);
+  margin-bottom: 15px;
+  font-size: 1.4rem;
 }
 
 .work-info p {
-  color: #666;
-  line-height: 1.6;
+  margin-bottom: 10px;
+  color: var(--text-main);
+  word-break: keep-all; /* 한글 단어 끊김 방지 */
 }
 
-/* TIL */
-.til-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+/* 유튜브 영상 대응 */
+.work-card iframe {
+  flex-shrink: 0;
+  border: 1px solid var(--gold-accent);
 }
 
-.til-item {
-  padding: 20px;
-  border-left: 3px solid var(--primary-color);
-  background-color: var(--card-bg-color);
-  border-radius: 0 8px 8px 0;
-}
-
-.til-item time {
-  font-size: 0.85rem;
-  color: #999;
-}
-
-.til-item h3 {
-  font-size: 1.1rem;
-  margin: 8px 0;
-}
-
-.til-item p {
-  color: #666;
-  line-height: 1.6;
-}
-
-/* 방명록 */
-.comment-form-container form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 32px;
-}
-
-.comment-form-container input,
-.comment-form-container textarea {
-  padding: 12px;
-  border: 1px solid var(--divider-color);
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 0.95rem;
-}
-
-.comment-form-container textarea {
-  min-height: 80px;
-  resize: vertical;
-}
-
-.comment-buttons {
-  display: flex;
-  gap: 8px;
-  justify-content: flex-end;
-}
-
-.comment-buttons button {
-  padding: 8px 20px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
-.comment-buttons button[type="button"] {
-  background-color: var(--primary-color);
-  color: #fff;
-}
-
-.comment-buttons button[type="reset"] {
-  background-color: #eee;
-  color: #666;
-}
-
-.comment-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.comment-item {
-  padding: 16px;
-  background-color: var(--card-bg-color);
-  border-radius: 8px;
-}
-
-.comment-item strong {
-  font-size: 0.9rem;
-  color: var(--primary-color);
-}
-
-.comment-item p {
-  margin-top: 6px;
-  color: #555;
-  line-height: 1.6;
-}
-
-/* 푸터 */
-footer {
-  text-align: center;
-  padding: 32px;
-  color: #aaa;
-  font-size: 0.85rem;
-}
-
-/* 기본 정보 테이블 */
+/* 🚩 핵심 수정: 기본 정보 테이블 */
 .info-table {
   width: 100%;
   border-collapse: collapse;
+  table-layout: fixed; /* 표 너비 고정 */
+  border: 1px solid var(--gold-dark);
 }
 
-.info-table th,
-.info-table td {
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--divider-color);
+.info-table th, .info-table td {
+  padding: 12px 15px;
+  border: 1px solid var(--gold-dark);
   text-align: left;
 }
 
 .info-table th {
-  width: 140px;
-  color: #555;
-  font-weight: 700;
-  background-color: var(--card-bg-color);
+  background-color: var(--bg-light);
+  color: var(--gold-accent);
+  width: 150px;
 }
 
-.info-table td {
-  color: #333;
+/* 갤러리 */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
 }
 
-/* TIL 작성 폼 */
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 1px solid var(--gold-dark);
+}
+
+/* TIL 폼 */
 .til-form {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  padding: 24px;
-  margin-bottom: 32px;
-  border: 1px solid var(--divider-color);
-  border-radius: 8px;
-  background-color: var(--card-bg-color);
+  background-color: var(--bg-medium);
+  padding: 20px;
+  border: 1px solid var(--gold-dark);
 }
 
-.til-form .form-group {
+input, textarea {
+  width: 100%;
+  background-color: var(--bg-dark);
+  border: 1px solid var(--gold-dark);
+  color: white;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: var(--bg-light);
+  border: 1px solid var(--gold-accent);
+  color: var(--gold-accent);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: var(--gold-accent);
+  color: black;
+}
+
+.til-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 15px; /* 아이템 사이 간격 */
+  margin-top: 20px;
+}
+
+.til-item {
+  position: relative;
+  background-color: rgba(30, 35, 40, 0.4);
+  border: 1px solid var(--gold-dark);
+  padding: 20px 25px;
+  border-left: 5px solid var(--gold-accent);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column; /* 세로 나열 */
+  gap: 8px; /* 요소 간 간격 */
+}
+
+.til-item:hover {
+  background-color: rgba(45, 50, 55, 0.6);
+  border-color: var(--primary-color);
+  transform: translateX(5px);
+}
+
+.til-item time {
+  font-size: 0.85rem;
+  color: var(--primary-color);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.til-item h3 {
+  font-size: 1.2rem;
+  color: #fff;
+  margin: 0;
+  text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+.til-item p {
+  font-size: 0.95rem;
+  color: var(--text-sub);
+  line-height: 1.6;
+  margin: 0;
+  word-break: keep-all;
 }
 
 .til-form label {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: #555;
-}
-
-.til-form input,
-.til-form textarea {
-  padding: 10px 12px;
-  border: 1px solid var(--divider-color);
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 0.95rem;
-}
-
-.til-form textarea {
-  min-height: 80px;
-  resize: vertical;
-}
-
-.til-form .form-actions {
-  display: flex;
-  gap: 8px;
-  justify-content: flex-end;
-}
-
-.til-form button {
-  padding: 8px 20px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
+  display: block;
+  color: var(--gold-accent);
+  font-weight: bold;
+  margin-bottom: 5px;
   font-size: 0.9rem;
-}
-
-.til-form button[type="submit"] {
-  background-color: var(--primary-color);
-  color: #fff;
-}
-
-.til-form button[type="reset"] {
-  background-color: #eee;
-  color: #666;
-}
-
-/* 영상 삽입 */
-.work-card iframe,
-.work-card video {
-  width: 100%;
-  max-width: 480px;
-  aspect-ratio: 16 / 9;
-  border: none;
-  border-radius: 4px;
-}
-
-/* 변수 */
-:root {
-  --primary-color: #4a7c59;
-  --nav-bg-color: #fff;
-  --hero-bg-color: #f8faf8;
-  --card-bg-color: #fafafa;
-  --divider-color: #e8e8e8;
-  --font-default-color: #333;
 }
