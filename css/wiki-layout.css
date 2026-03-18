@@ -147,6 +147,10 @@ main {
   object-fit: cover;
 }
 
+.work-info {
+  flex: 1;
+}
+
 .work-info h3 {
   font-size: 1.2rem;
   margin-bottom: 8px;
