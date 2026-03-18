@@ -110,6 +110,11 @@ main {
   gap: 8px;
 }
 
+/* ID 선택자 - 갤러리 섹션 */
+#gallery {
+  scroll-margin-top: 70px;
+}
+
 .gallery-grid img {
   width: 100%;
   aspect-ratio: 1 / 1;
