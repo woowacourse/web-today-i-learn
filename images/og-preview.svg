@@ -1,0 +1,30 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="60" x2="1088" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF3E7"/>
+      <stop offset="1" stop-color="#FFF9F4"/>
+    </linearGradient>
+    <linearGradient id="blob" x1="768" y1="152" x2="1148" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7698F6"/>
+      <stop offset="1" stop-color="#5C81E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="36" fill="url(#bg)"/>
+  <ellipse cx="935" cy="92" rx="286" ry="72" fill="#F7DCC3"/>
+  <ellipse cx="454" cy="423" rx="300" ry="76" fill="#F7E5D6"/>
+  <circle cx="198" cy="170" r="68" fill="#F18A31"/>
+  <rect x="186" y="43" width="24" height="74" rx="12" fill="#F18A31"/>
+  <rect x="68" y="158" width="75" height="24" rx="12" fill="#F18A31"/>
+  <rect x="252" y="158" width="75" height="24" rx="12" fill="#F18A31"/>
+  <text x="110" y="320" fill="#1D2432" font-family="'Space Grotesk', sans-serif" font-size="84" font-weight="700">SIO</text>
+  <text x="110" y="400" fill="#516078" font-family="'IBM Plex Sans KR', sans-serif" font-size="34" font-weight="500">Today I Learn</text>
+  <text x="110" y="456" fill="#516078" font-family="'IBM Plex Sans KR', sans-serif" font-size="24" font-weight="500">
+    Thoughtful, logical, always learning.
+  </text>
+  <circle cx="971" cy="413" r="242" fill="url(#blob)"/>
+  <ellipse cx="867" cy="428" rx="102" ry="70" fill="#C8D7FF" fill-opacity="0.58" stroke="#9CB7FF" stroke-width="3"/>
+  <path d="M866 318C874 332 868 350 853 357" stroke="#0F1117" stroke-width="14" stroke-linecap="round"/>
+  <path d="M931 368C944 382 940 404 921 410" stroke="#0F1117" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="973" cy="411" rx="28" ry="48" transform="rotate(-34 973 411)" fill="#050608"/>
+  <path d="M964 452C972 463 987 467 999 461" stroke="#FFF7EE" stroke-width="8" stroke-linecap="round"/>
+</svg>
