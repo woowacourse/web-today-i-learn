@@ -9,6 +9,7 @@
   height: 56px;
   background-color: var(--nav-bg-color);
   border-bottom: 1px solid var(--divider-color);
+  backdrop-filter: blur(8px);
   z-index: 10;
 }
 
@@ -33,6 +34,7 @@
 
 .nav-links a:hover {
   color: var(--primary-color);
+  font-weight: 700;
 }
 
 /* 프로필 히어로 */
@@ -57,6 +59,7 @@
   background-color: #ddd;
   flex-shrink: 0;
   overflow: hidden;
+  box-shadow: 0 4px 20px rgba(106, 169, 214, 0.25);
 }
 
 .profile-image img {
@@ -71,7 +74,7 @@
 }
 
 .profile-info .tagline {
-  color: #777;
+  color: #7a8e9e;
   line-height: 1.6;
 }
 
@@ -114,7 +117,12 @@ main {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 4px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
 }
 
 /* 인생 작품 카드 */
@@ -127,9 +135,15 @@ main {
 .work-card {
   display: flex;
   gap: 20px;
-  padding: 20px;
-  border-radius: 8px;
+  padding: 24px;
+  border-radius: 16px;
   background-color: var(--card-bg-color);
+  box-shadow: 0 2px 12px rgba(106, 169, 214, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.work-card:hover {
+  box-shadow: 0 4px 20px rgba(106, 169, 214, 0.15);
 }
 
 .work-thumbnail {
@@ -166,9 +180,10 @@ main {
 
 .til-item {
   padding: 20px;
-  border-left: 3px solid var(--primary-color);
+  border-left: 4px solid var(--primary-color);
   background-color: var(--card-bg-color);
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 12px 12px 0;
+  box-shadow: 0 2px 8px rgba(106, 169, 214, 0.06);
 }
 
 .til-item time {
@@ -279,13 +294,13 @@ footer {
 
 .info-table th {
   width: 140px;
-  color: #555;
+  color: var(--primary-color);
   font-weight: 700;
   background-color: var(--card-bg-color);
 }
 
 .info-table td {
-  color: #333;
+  color: var(--font-default-color);
 }
 
 /* TIL 작성 폼 */
@@ -343,11 +358,20 @@ footer {
 .til-form button[type="submit"] {
   background-color: var(--primary-color);
   color: #fff;
+  border-radius: 20px;
+  padding: 10px 24px;
+  transition: background-color 0.2s ease;
+}
+
+.til-form button[type="submit"]:hover {
+  background-color: var(--primary-light);
 }
 
 .til-form button[type="reset"] {
-  background-color: #eee;
-  color: #666;
+  background-color: #d6e6f2;
+  color: #7a8e9e;
+  border-radius: 20px;
+  padding: 10px 24px;
 }
 
 /* 영상 삽입 */
@@ -357,15 +381,17 @@ footer {
   max-width: 480px;
   aspect-ratio: 16 / 9;
   border: none;
-  border-radius: 4px;
+  border-radius: 12px;
+  margin-top: 12px;
 }
 
 /* 변수 */
 :root {
-  --primary-color: #4a7c59;
-  --nav-bg-color: #fff;
-  --hero-bg-color: #f8faf8;
-  --card-bg-color: #fafafa;
-  --divider-color: #e8e8e8;
-  --font-default-color: #333;
+  --primary-color: #6aa9d6;
+  --primary-light: #8ec3e8;
+  --nav-bg-color: #f7fbff;
+  --hero-bg-color: #eef5fc;
+  --card-bg-color: #f5f9ff;
+  --divider-color: #d6e6f2;
+  --font-default-color: #2e3a46;
 }
