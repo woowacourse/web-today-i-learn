@@ -5,8 +5,8 @@
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
     <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
+    <meta property="og:title" content="My Page" />
+    <meta property="og:description" content="페이지 설명" />
     <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
 
     <title>Today I Learn</title>
@@ -30,11 +30,11 @@
       <div class="profile-card">
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/profile.png" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>캐모</h1>
+          <p class="tagline">우테코 8기 BE</p>
         </div>
       </div>
     </section>
@@ -43,8 +43,11 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>안녕하세요. 탐구하는 걸 좋아하는 개발자입니다.<br />
+        이름과 다르게 요즘 캐모마일 티 안마십니다.<br />
+
+        제 <a href="https://github.com/jason0904" target="_blank" rel="noopener">GitHub</a> 에서 만든 것들을 볼 수 있습니다.
+        </p>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +57,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>김제신</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ISTP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>야구, 여행, 키보드 조립, 노래 듣기</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>라멘</td>
           </tr>
         </table>
       </section>
@@ -74,17 +77,32 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
-        <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+        <div class="gallery-group">
+          <p class="section-desc">기억에 남는 여행지</p>
+          <div class="gallery-grid">
+            <img src="./images/gallery_01.jpg" alt="갤러리 이미지 1" />
+            <img src="./images/gallery_02.jpg" alt="갤러리 이미지 2" />
+            <img src="./images/gallery_03.jpg" alt="갤러리 이미지 3" />
+            <img src="./images/gallery_04.jpg" alt="갤러리 이미지 4" />
+            <img src="./images/gallery_05.jpg" alt="갤러리 이미지 5" />
+            <img src="./images/gallery_06.jpg" alt="갤러리 이미지 6" />
+          </div>
+        </div>
+        <div class="gallery-group">
+          <p class="section-desc">먹었던 라멘</p>
+          <div class="gallery-grid">
+            <img src="./images/ramen_01.jpg" alt="먹었던 라멘 1" />
+            <img src="./images/ramen_02.jpg" alt="먹었던 라멘 2" />
+            <img src="./images/ramen_03.jpg" alt="먹었던 라멘 3" />
+            <img src="./images/ramen_04.jpg" alt="먹었던 라멘 4" />
+            <img src="./images/ramen_05.jpg" alt="먹었던 라멘 5" />
+            <img src="./images/ramen_06.jpg" alt="먹었던 라멘 6" />
+            <img src="./images/ramen_07.jpg" alt="먹었던 라멘 7" />
+            <img src="./images/ramen_08.jpg" alt="먹었던 라멘 8" />
+            <img src="./images/ramen_09.jpg" alt="먹었던 라멘 9" />
+          </div>
         </div>
       </section>
-
       <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
@@ -93,11 +111,22 @@
           <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
           <article class="work-card">
             <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
+              <!-- 작품 이미지 또는 영상 -->
+              <img src="./images/works_01.webp" alt="작품 이미지 1" />
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>나는 내일, 어제의 너와 만난다.</h3>
+              <p>순도 99퍼 T인 저의 눈물샘을 촉촉해지게 만들었던 영화입니다.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-thumbnail">
+              <!-- 작품 이미지 -->
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/r9VQGDs7iVc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="work-info">
+              <h3>이미테이션 게임</h3>
+              <p>"때로는 아무것도 아니라고 생각했던 사람이, 아무도 생각하지 못한 일을 해내기도 한다."</p>
             </div>
           </article>
         </div>
@@ -130,12 +159,6 @@
 
         <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
         </div>
       </section>
 
