@@ -82,6 +82,10 @@ main {
   padding: 0 24px;
 }
 
+section {
+  scroll-margin-top: 72px;
+}
+
 .content-section {
   padding: 48px 0;
   border-bottom: 1px solid var(--divider-color);
@@ -101,6 +105,105 @@ main {
   color: #666;
   line-height: 1.8;
   margin-bottom: 24px;
+}
+
+.intro-banner {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 24px;
+}
+
+.readme-links {
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-list li {
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: var(--card-bg-color);
+  border: 1px solid var(--divider-color);
+  line-height: 1.6;
+  color: #555;
+}
+
+.experience-list strong {
+  color: var(--primary-color);
+}
+
+.experience-list p {
+  margin-top: 6px;
+  color: #666;
+}
+
+.project-card {
+  margin-top: 12px;
+  padding: 16px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--divider-color);
+  background-color: var(--card-bg-color);
+}
+
+.project-card summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.project-card p {
+  margin-top: 10px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.project-card ul {
+  margin-top: 12px;
+  padding-left: 20px;
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #555;
+}
+
+.stack-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.stack-badges img {
+  height: 28px;
+}
+
+.stats-grid {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stats-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
 }
 
 /* 갤러리 그리드 */
@@ -162,6 +265,10 @@ main {
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+#til {
+  scroll-margin-top: 72px;
 }
 
 .til-item {
@@ -368,4 +475,33 @@ footer {
   --card-bg-color: #fafafa;
   --divider-color: #e8e8e8;
   --font-default-color: #333;
+}
+
+@media (max-width: 720px) {
+  .top-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .work-card {
+    flex-direction: column;
+  }
+
+  .work-thumbnail {
+    width: 100%;
+    height: 220px;
+  }
 }
