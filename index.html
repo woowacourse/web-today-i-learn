@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <!-- Open Graph 메타 태그 -->
+    <meta property="og:title" content="한다 - Today I Learn" />
+    <meta property="og:description" content="한다면 한다~! 우아한테크코스 8기 백엔드 한다의 페이지입니다." />
+    <meta property="og:image" content="./images/thumbnail.jpg" />
 
     <title>Today I Learn</title>
     <link rel="stylesheet" href="./css/main.css" />
@@ -15,58 +15,66 @@
   </head>
   <body>
     <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+    <header>
+      <nav class="top-nav">
+        <span class="nav-logo">My Page</span>
+        <ul class="nav-links">
+          <!-- 수정: #about → #introduce (자기소개 section id와 일치) -->
+          <li><a href="#introduce">자기소개</a></li>
+          <li><a href="#gallery">갤러리</a></li>
+          <li><a href="#works">인생 작품</a></li>
+          <li><a href="#til">TIL</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <!-- 프로필 히어로 -->
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/profile.jpg" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>한다</h1>
+          <p class="tagline">한다면 한다~!</p>
         </div>
       </div>
     </section>
 
     <main>
       <!-- 자기소개 -->
-      <section class="content-section">
+      <section class="content-section" id="introduce">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>
+          안녕하세요. 현재 우아한테크코스 8기 백엔드 한다입니다 :)
+          처음엔 Unity로 시작해 안드로이드 앱, AI 개발 그리고 백엔드 까지..
+          다양하게 찍먹해본 한다면 하는 사람입니다~
+        </p>
+        <p>
+          <a href="https://handa-dev.tistory.com/">거미줄이 쌓이고 있는 블로그</a>
+          <a href="https://github.com/dahxxn">이미 쌓인 깃허브</a>
+        </p>
       </section>
 
       <!-- 기본 정보 -->
       <section class="content-section" id="info">
         <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>한다현</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>INTJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>영화보기, 커피 내리기, 베이킹, 요리</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>산미있는 커피와 소금빵</td>
           </tr>
         </table>
       </section>
@@ -74,33 +82,107 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+
+        <h3>내가 만든 쿠키 🍪</h3>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/baking/bagel.jpg" alt="베이글" />
+          <img src="./images/baking/bagel2.jpg" alt="베이글" />
+          <img src="./images/baking/cookie1.jpg" alt="쿠키" />
+          <img src="./images/baking/cookie2.jpg" alt="쿠키" />
+          <img src="./images/baking/cookie3_pepero.jpg" alt="페페로 쿠키" />
+          <img src="./images/baking/cookie4_eggtart.jpg" alt="에그타르트" />
+          <img src="./images/baking/cookie5_cake.jpg" alt="케이크" />
+          <img src="./images/baking/cookie6.jpg" alt="쿠키" />
+          <img src="./images/baking/cookie7.jpg" alt="쿠키" />
+          <img src="./images/baking/cookie8_butter.jpg" alt="버터 쿠키" />
+          <img src="./images/baking/cookie9_butter.jpg" alt="버터 쿠키" />
+          <img src="./images/baking/making_cookie1.jpg" alt="쿠키 만들기" />
+          <img src="./images/baking/loopy.jpg" alt="루피 쿠키" />
+        </div>
+
+        <h3>내가 만든 커피 ☕</h3>
+        <div class="gallery-grid">
+          <img src="./images/baking/coffe1.jpg" alt="커피" />
+          <img src="./images/baking/coffee3.jpg" alt="커피" />
+          <img src="./images/baking/coffee_machine.jpg" alt="커피 머신" />
+          <img src="./images/baking/latte1.jpg" alt="라떼" />
+          <img src="./images/baking/lattee3.jpg" alt="라떼" />
         </div>
       </section>
 
       <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
-        <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
-        </div>
+        <h2>나를 울린(사실 T라서 울지는 않은) 인생 작품</h2>
+        <ul class="works-list">
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/86NjzbHhZOE?si=U7rhNZPVPrbos5D1"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="work-info">
+                <h3>이터널 선샤인</h3>
+                <p>기억을 지워도 감정까지는 지워지지 않는다는 걸 보여주는 영화. 미셸 공드리 특유의 몽환적인 연출과 함께, 사랑과 이별의 본질에 대해 오래 생각하게 만든다.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <!-- 수정: = 주변 공백 제거, alt 속성 추가 -->
+                <img src="./images/tenet.png" alt="테넷 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>테넷</h3>
+                <p>시간의 역행이라는 개념을 액션으로 풀어낸 놀란의 역작. 볼 때마다 새로운 장면이 보이고, 다 이해했다고 생각하는 순간 또 모르겠어지는 묘한 중독성이 있다.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <!-- 수정: = 주변 공백 제거, alt 속성 추가 -->
+                <img src="./images/dune.png" alt="듄 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>듄</h3>
+                <p>방대한 세계관을 압도적인 스케일로 담아낸 SF 서사시. 빌뇌브 감독의 연출과 한스 짐머의 음악이 만나 시청각적으로 완벽한 몰입감을 선사한다.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <!-- 수정: alt 속성 추가 -->
+                <img src="./images/attack_on_titan.png" alt="진격의 거인 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>진격의 거인</h3>
+                <p>단순한 액션 만화로 시작해 전쟁, 자유, 역사의 반복이라는 묵직한 주제로 끝나는 작품. 후반부로 갈수록 선악의 경계가 허물어지면서 진짜 이야기가 시작된다.</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <!-- 수정: alt 속성 추가 -->
+                <img src="./images/shutter_island.png" alt="셔터 아일랜드 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>셔터 아일랜드</h3>
+                <p>마지막 반전 이후에 처음부터 다시 보고 싶어지는 영화. 스코세이지 감독이 심리 스릴러 장르를 얼마나 치밀하게 설계할 수 있는지 보여주는 작품이다.</p>
+              </div>
+            </article>
+          </li>
+        </ul>
       </section>
 
       <!-- TIL (Today I Learned) -->
@@ -130,7 +212,6 @@
 
         <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
           <article class="til-item">
             <time>2026-03-15</time>
             <h3>HTML 시멘틱 태그</h3>
@@ -138,7 +219,6 @@
           </article>
         </div>
       </section>
-
     </main>
 
     <footer>
