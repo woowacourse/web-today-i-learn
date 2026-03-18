@@ -108,6 +108,7 @@ main {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
+  margin-bottom: 32px;
 }
 
 .gallery-grid img {
@@ -115,6 +116,14 @@ main {
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 4px;
+}
+
+/* 갤러리 소제목 */
+#gallery h3 {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 12px;
+  margin-top: 8px;
 }
 
 /* 인생 작품 카드 */
@@ -141,6 +150,32 @@ main {
   overflow: hidden;
 }
 
+/* iframe/video 포함 카드는 세로 방향으로 전환하고 높이 고정 해제 */
+.work-card:has(iframe),
+.work-card:has(video) {
+  flex-direction: column;
+  align-items: center;
+}
+
+.work-card:has(iframe) .work-thumbnail,
+.work-card:has(video) .work-thumbnail {
+  width: 100%;
+  height: auto;
+  background-color: transparent;
+}
+
+.work-card:has(iframe) iframe,
+.work-card:has(video) video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 4px;
+}
+
+.work-card:has(iframe) .work-info,
+.work-card:has(video) .work-info {
+  width: 100%;
+}
+
 .work-thumbnail img {
   width: 100%;
   height: 100%;
@@ -158,6 +193,13 @@ main {
 }
 
 /* TIL */
+/* ID 선택자: TIL 섹션 배경 강조 */
+#til {
+  background-color: var(--hero-bg-color);
+  padding: 48px 24px;
+  border-radius: 8px;
+}
+
 .til-list {
   display: flex;
   flex-direction: column;
