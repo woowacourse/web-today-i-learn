@@ -5,6 +5,7 @@ const titleInput = document.querySelector("#til-title");
 const contentInput = document.querySelector("#til-content");
 const splash = document.querySelector("#splash");
 const splashStartButton = document.querySelector("#splash-start");
+let splashAutoTimer;
 
 const hideSplash = () => {
   if (
@@ -13,6 +14,11 @@ const hideSplash = () => {
     splash.classList.contains("is-hiding")
   ) {
     return;
+  }
+
+  if (splashAutoTimer) {
+    clearTimeout(splashAutoTimer);
+    splashAutoTimer = null;
   }
 
   splash.classList.add("is-hiding");
@@ -54,6 +60,9 @@ if (splash) {
     document.body.classList.add("splash-open");
     splash.setAttribute("aria-hidden", "false");
     splashStartButton?.focus();
+    splashAutoTimer = setTimeout(() => {
+      hideSplash();
+    }, 1000);
   } else {
     splash.classList.add("is-hidden");
     splash.setAttribute("aria-hidden", "true");
