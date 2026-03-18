@@ -3,6 +3,71 @@ const tilList = document.querySelector("#til-list");
 const dateInput = document.querySelector("#til-date");
 const titleInput = document.querySelector("#til-title");
 const contentInput = document.querySelector("#til-content");
+const splash = document.querySelector("#splash");
+const splashStartButton = document.querySelector("#splash-start");
+
+const hideSplash = () => {
+  if (
+    !splash ||
+    splash.classList.contains("is-hidden") ||
+    splash.classList.contains("is-hiding")
+  ) {
+    return;
+  }
+
+  splash.classList.add("is-hiding");
+  splash.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("splash-open");
+
+  try {
+    localStorage.setItem("tilSplashSeen", "true");
+  } catch (error) {}
+
+  const finalize = () => {
+    splash.classList.remove("is-hiding");
+    splash.classList.add("is-hidden");
+    document.documentElement.classList.add("splash-skip");
+  };
+
+  const handleTransitionEnd = (event) => {
+    if (event.target === splash && event.propertyName === "opacity") {
+      splash.removeEventListener("transitionend", handleTransitionEnd);
+      finalize();
+    }
+  };
+
+  splash.addEventListener("transitionend", handleTransitionEnd);
+  setTimeout(() => {
+    if (!splash.classList.contains("is-hidden")) {
+      finalize();
+    }
+  }, 600);
+};
+
+if (splash) {
+  let hasSeenSplash = false;
+  try {
+    hasSeenSplash = localStorage.getItem("tilSplashSeen") === "true";
+  } catch (error) {}
+
+  if (!hasSeenSplash) {
+    document.body.classList.add("splash-open");
+    splash.setAttribute("aria-hidden", "false");
+    splashStartButton?.focus();
+  } else {
+    splash.classList.add("is-hidden");
+    splash.setAttribute("aria-hidden", "true");
+    document.documentElement.classList.add("splash-skip");
+  }
+
+  splashStartButton?.addEventListener("click", hideSplash);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === "Escape") {
+      hideSplash();
+    }
+  });
+}
 
 tilForm.addEventListener("submit", function (event) {
   event.preventDefault();
@@ -28,9 +93,27 @@ tilForm.addEventListener("submit", function (event) {
   const contentEl = document.createElement("p");
   contentEl.textContent = contentValue;
 
-  tilItem.append(timeEl, titleEl, contentEl);
+  const deleteButton = document.createElement("button");
+  deleteButton.type = "button";
+  deleteButton.className = "til-delete";
+  deleteButton.textContent = "삭제";
+  deleteButton.setAttribute("aria-label", "TIL 기록 삭제");
+
+  tilItem.append(timeEl, titleEl, contentEl, deleteButton);
   tilList.prepend(tilItem);
 
   tilForm.reset();
   dateInput.focus();
+});
+
+tilList.addEventListener("click", (event) => {
+  const deleteButton = event.target.closest(".til-delete");
+  if (!deleteButton) {
+    return;
+  }
+
+  const tilItem = deleteButton.closest(".til-item");
+  if (tilItem) {
+    tilItem.remove();
+  }
 });

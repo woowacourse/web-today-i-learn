@@ -12,10 +12,37 @@
     <meta property="og:image" content="./images/og-image.svg" />
 
     <title>Today I Learn | 성장 기록 페이지</title>
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("tilSplashSeen") === "true") {
+            document.documentElement.classList.add("splash-skip");
+          }
+        } catch (error) {}
+      })();
+    </script>
     <link rel="stylesheet" href="./css/main.css" />
     <script src="./js/index.js" defer></script>
   </head>
   <body>
+    <div
+      class="splash"
+      id="splash"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="splash-title"
+      aria-hidden="false"
+    >
+      <div class="splash-card">
+        <span class="splash-badge">Today I Learn</span>
+        <h2 id="splash-title">오늘의 기록을 시작해요</h2>
+        <p class="splash-desc">하루에 하나, 작게라도 기록해보세요.</p>
+        <div class="splash-actions">
+          <button type="button" class="splash-start" id="splash-start">시작하기</button>
+          <span class="splash-hint">Enter 키로도 시작할 수 있어요</span>
+        </div>
+      </div>
+    </div>
     <!-- 상단 내비게이션 -->
     <nav class="top-nav">
       <span class="nav-logo">Today I Learn</span>
@@ -34,7 +61,7 @@
       <section class="hero" id="profile">
         <div class="profile-card">
           <div class="profile-image">
-            <img src="./images/profile.svg" alt="조강래 프로필 일러스트" />
+            <img src="./images/profile.png" alt="조강래 프로필 일러스트" />
           </div>
           <div class="profile-info">
             <h1>조강래</h1>
@@ -210,6 +237,7 @@
             <time datetime="2026-03-17">2026-03-17</time>
             <h3>HTML 시멘틱 태그</h3>
             <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            <button type="button" class="til-delete" aria-label="TIL 기록 삭제">삭제</button>
           </article>
         </div>
       </section>
