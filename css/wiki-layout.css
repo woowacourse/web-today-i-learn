@@ -118,7 +118,8 @@ main {
 }
 
 /* 인생 작품 카드 */
-.works-list {
+#works .works-list {
+  list-style: none;
   display: flex;
   flex-direction: column;
   gap: 24px;
