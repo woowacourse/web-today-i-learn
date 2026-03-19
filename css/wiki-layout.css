@@ -157,6 +157,38 @@ main {
   line-height: 1.6;
 }
 
+/* 플레이리스트 카드 */
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.playlist-card {
+  display: column;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: var(--card-bg-color);
+}
+
+.playlist-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.playlist-info p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.playlist-card iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
+}
+
 /* TIL */
 .til-list {
   display: flex;
@@ -262,6 +294,14 @@ footer {
   padding: 32px;
   color: #aaa;
   font-size: 0.85rem;
+}
+
+/* 이스터 에그 */
+#easter-egg-input {
+  border: none;
+  background: transparent;
+  outline: none;
+  caret-color: transparent;
 }
 
 /* 기본 정보 테이블 */

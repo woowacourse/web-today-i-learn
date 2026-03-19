@@ -1,148 +1,238 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="initial-scale=1, width=device-width" />
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="initial-scale=1, width=device-width"/>
 
     <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+     <meta property="og:title" content="허니 아니곳 허닛의 TIL" />
+     <meta property="og:description" content="고양이와 강아지 중 하나만 선택한다면 저는..." />
+     <meta property="og:image" content="./images/thumbnail.png" />
 
     <title>Today I Learn</title>
-    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/main.css"/>
     <script src="./js/index.js" defer></script>
-  </head>
-  <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
+</head>
+<body>
+<!-- 상단 내비게이션 -->
+<nav class="top-nav">
+    <span class="nav-logo">noT honey yes HunniT</span>
+    <ul class="nav-links">
         <li><a href="#about">자기소개</a></li>
         <li><a href="#gallery">갤러리</a></li>
         <li><a href="#works">인생 작품</a></li>
         <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+    </ul>
+</nav>
 
-    <!-- 프로필 히어로 -->
-    <section class="hero" id="about">
-      <div class="profile-card">
+<!-- 프로필 히어로 -->
+<section class="hero" id="about">
+    <div class="profile-card">
         <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+            <img src="images/profile.png" alt="프로필 사진"/>
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+            <h1>허닛</h1>
+            <p class="tagline">허니 아니곳 허닛입니다.</p>
         </div>
-      </div>
+    </div>
+</section>
+
+<main>
+    <!-- 자기소개 -->
+    <section class="content-section">
+        <h2>자기소개</h2>
+        <p>안녕하세요 허닛입니다. <br>
+            Hundred를 줄여서 Hunnit으로도 발음한다는 걸 아시나요?<br>
+            네, 제 닉네임은 그래서 허닛입니다. 백만장자가 될래요.</p>
     </section>
 
-    <main>
-      <!-- 자기소개 -->
-      <section class="content-section">
-        <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
-      </section>
-
-      <!-- 기본 정보 -->
-      <section class="content-section" id="info">
+    <!-- 기본 정보 -->
+    <section class="content-section" id="info">
         <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
         <table class="info-table">
-          <tr>
-            <th>이름</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>MBTI</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>취미</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>좋아하는 음식</th>
-            <td></td>
-          </tr>
+            <tr>
+                <th>이름</th>
+                <td>백서영</td>
+            </tr>
+            <tr>
+                <th>MBTI</th>
+                <td>INFP</td>
+            </tr>
+            <tr>
+                <th>취미</th>
+                <td>영화보기, 걷기</td>
+            </tr>
+            <tr>
+                <th>좋아하는 음식</th>
+                <td>입에 넣어주면 다 먹음</td>
+            </tr>
+
+            <tr>
+                <th>싫어하는 음식</th>
+                <td>델리만쥬, 피망 그리고..<input type="text" id="easter-egg-input" /></td>
+            </tr>
         </table>
-      </section>
+    </section>
 
-      <!-- 나만의 갤러리 -->
-      <section class="content-section" id="gallery">
+    <!-- 나만의 갤러리 -->
+    <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">동물의 왕국(feat. 고양이 vs 강아지)</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+            <img src="./images/gallery-1.png" alt="갤러리 이미지 1"/>
+            <img src="./images/gallery-2.png" alt="갤러리 이미지 2"/>
+            <img src="./images/gallery-3.png" alt="갤러리 이미지 3"/>
+            <img src="./images/gallery-4.png" alt="갤러리 이미지 4"/>
+            <img src="./images/gallery-5.png" alt="갤러리 이미지 5"/>
+            <img src="./images/gallery-6.png" alt="갤러리 이미지 6"/>
+            <img src="./images/gallery-7.png" alt="갤러리 이미지 7"/>
+            <img src="./images/gallery-8.png" alt="갤러리 이미지 8"/>
+            <img src="./images/gallery-9.png" alt="갤러리 이미지 9"/>
         </div>
-      </section>
+    </section>
 
-      <!-- 나를 울린 인생 작품 -->
-      <section class="content-section" id="works">
+    <!-- 나를 울린 인생 작품 -->
+    <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
         <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
+            <article class="work-card">
+                <div class="work-info">
+                    <h3>조커(2019)</h3>
+                </div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/NgrM4_JMi9w?si=W0_phFvxGO-VfXK0"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </article>
+            <article class="work-card">
+                <div class="work-info">
+                    <h3>귀멸의 칼날</h3>
+                </div>
+                <div class="work-thumbnail">
+                    <img src="https://s.pstatic.net/movie.phinf/20250822_188/1755830748444J7mqt_JPEG/movie_image.jpg"
+                         alt="귀멸의 칼날 포스터"
+                    />
+                </div>
+            </article>
+            <article class="work-card">
+                <div class="work-info">
+                    <h3>왕과 사는 남자</h3>
+                </div>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/9sxEZuJskvM?si=4qCBA0EhvvRG4ib0"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </article>
         </div>
-      </section>
+    </section>
 
-      <!-- TIL (Today I Learned) -->
-      <section class="content-section" id="til">
+    <!-- 플레이리스트 -->
+    <section class="content-section" id="musics">
+        <h2>PlayList</h2>
+        <div class="playlist-grid ">
+            <article class="playlist-card">
+                <div class="playlist-info">
+                    <h3>프롬 - 영원처럼 안아줘 (Feat. 카더가든)</h3>
+                </div>
+                <iframe src="https://www.youtube.com/embed/1C-y21sRN80?si=PVAp3RnqiSLxuONj"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </article>
+            <article class="playlist-card">
+                <div class="playlist-info">
+                    <h3>NELL, GROOVYROOM - TODAY(오늘은)</h3>
+                </div>
+                <iframe src="https://www.youtube.com/embed/CGrk5YZC1y0?si=gSScdtI4STzCg8Ye"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </article>
+            <article class="playlist-card">
+                <div class="playlist-info">
+                    <h3>오존(O3ohn) - Somehow</h3>
+                </div>
+                <iframe src="https://www.youtube.com/embed/GXqvBKnCNEo?si=WlulM2IoOerpubCW"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </article>
+            <article class="playlist-card">
+                <div class="playlist-info">
+                    <h3>다이나믹 듀오 - 북향 (Feat. 오혁)</h3>
+                </div>
+                <iframe src="https://www.youtube.com/embed/vZfdBiNXHxY?si=pcZDFtqQrLJLIc-B"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </article>
+            <article class="playlist-card">
+                <div class="playlist-info">
+                    <h3>Christopher - Orbit</h3>
+                </div>
+                <iframe src="https://www.youtube.com/embed/KnSswhvEkbU?si=VUyg6B7CivacITMH"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </article>
+            <article class="playlist-card">
+                <div class="playlist-info">
+                    <h3>UMI - whatever u like</h3>
+                </div>
+                <iframe src="https://www.youtube.com/embed/xNmnrMOVD4w?si=jlArbQq0KFigCuJJ"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </article>
+        </div>
+    </section>
+    <!-- TIL (Today I Learned) -->
+    <section class="content-section" id="til">
         <h2>TIL</h2>
         <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
 
         <!-- TIL 작성 폼 -->
         <form class="til-form" id="til-form">
-          <div class="form-group">
-            <label for="til-date">날짜</label>
-            <input type="date" id="til-date" name="date" required />
-          </div>
-          <div class="form-group">
-            <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
-          </div>
-          <div class="form-group">
-            <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
-          </div>
-          <div class="form-actions">
-            <button type="submit">등록</button>
-            <button type="reset">초기화</button>
-          </div>
+            <div class="form-group">
+                <label for="til-date">날짜</label>
+                <input type="date" id="til-date" name="date" required/>
+            </div>
+            <div class="form-group">
+                <label for="til-title">제목</label>
+                <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required/>
+            </div>
+            <div class="form-group">
+                <label for="til-content">내용</label>
+                <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+            </div>
+            <div class="form-actions">
+                <button type="submit">등록</button>
+                <button type="reset">초기화</button>
+            </div>
         </form>
 
         <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
+            <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
+            <article class="til-item">
+                <time>2026-03-15</time>
+                <h3>HTML 시멘틱 태그</h3>
+                <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            </article>
         </div>
-      </section>
+    </section>
 
-    </main>
+</main>
 
-    <footer>
-      <p>&copy; My Page</p>
-    </footer>
-  </body>
+<footer>
+    <p>&copy; My Page</p>
+</footer>
+</body>
 </html>
