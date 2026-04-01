@@ -1,12 +1,45 @@
-// TODO: TIL 폼 등록 기능을 구현하세요
-// 1. 폼 요소와 목록 요소를 querySelector로 선택합니다.
-// 2. 폼의 submit 이벤트를 감지하여 새 TIL 항목을 목록에 추가합니다.
-
+// 1. TIL 등록 기능 구현
 const tilForm = document.querySelector("#til-form");
 const tilList = document.querySelector("#til-list");
 
 tilForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  // TODO: 입력값을 가져와서 새 TIL 항목을 만들어 목록에 추가하세요
+  // 입력값 가져오기
+  const date = document.querySelector("#til-date").value;
+  const title = document.querySelector("#til-title").value;
+  const content = document.querySelector("#til-content").value;
+
+  // 새 TIL 항목 생성
+  const newArticle = document.createElement("article");
+  newArticle.classList.add("til-item");
+  
+  // HTML 구조 채우기
+  newArticle.innerHTML = `
+    <time>${date}</time>
+    <h3>${title}</h3>
+    <p>${content}</p>
+  `;
+
+  // 최상단에 추가하고 폼 비우기
+  tilList.prepend(newArticle);
+  tilForm.reset();
+});
+
+// 2. 갤러리 이미지 클릭 시 '진짜' 3D 회전 효과
+const galleryImages = document.querySelectorAll(".gallery-grid img");
+
+galleryImages.forEach((img) => {
+  img.addEventListener("click", function () {
+    // 중복 클릭 방지
+    if (this.classList.contains("flipping")) return;
+
+    // flipping 클래스 추가
+    this.classList.add("flipping");
+
+    // 애니메이션 시간(0.7초) 후 클래스 제거
+    setTimeout(() => {
+      this.classList.remove("flipping");
+    }, 700);
+  });
 });
