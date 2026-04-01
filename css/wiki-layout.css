@@ -5,8 +5,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 32px;
-  height: 56px;
+  padding: 0 36px;
+  height: 60px;
   background-color: var(--nav-bg-color);
   border-bottom: 1px solid var(--divider-color);
   z-index: 10;
@@ -20,7 +20,7 @@
 
 .nav-links {
   display: flex;
-  gap: 24px;
+  gap: 12px;
   list-style: none;
 }
 
@@ -28,33 +28,46 @@
   text-decoration: none;
   color: var(--font-default-color);
   font-size: 0.9rem;
-  transition: color 0.2s;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 999px;
+  transition: color 0.2s, background-color 0.2s;
 }
 
 .nav-links a:hover {
   color: var(--primary-color);
+  background-color: var(--hero-bg-color);
 }
 
 /* 프로필 히어로 */
 .hero {
   display: flex;
   justify-content: center;
-  padding: 64px 32px;
+  padding: 72px 32px;
   background-color: var(--hero-bg-color);
+  border-bottom: 1px solid var(--divider-color);
 }
 
 .profile-card {
   display: flex;
   align-items: center;
   gap: 32px;
-  max-width: 600px;
+  width: min(760px, 100%);
+  padding: 28px;
+  border: 1px solid var(--divider-color);
+  border-radius: 16px;
+  background-color: var(--card-bg-color);
 }
 
 .profile-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 160px;
   height: 160px;
   border-radius: 50%;
   background-color: #ddd;
+  border: 4px solid var(--primary-color);
   flex-shrink: 0;
   overflow: hidden;
 }
@@ -63,27 +76,29 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .profile-info h1 {
-  font-size: 2rem;
-  margin-bottom: 8px;
+  font-size: 2.1rem;
+  margin-bottom: 10px;
 }
 
 .profile-info .tagline {
   color: #777;
   line-height: 1.6;
+  font-size: 1.03rem;
 }
 
 /* 메인 콘텐츠 */
 main {
-  max-width: 780px;
+  max-width: 860px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 28px;
 }
 
 .content-section {
-  padding: 48px 0;
+  padding: 56px 0;
   border-bottom: 1px solid var(--divider-color);
 }
 
@@ -93,28 +108,43 @@ main {
 
 .content-section h2 {
   font-size: 1.6rem;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
+  color: var(--primary-color);
 }
 
-.content-section > p,
-.section-desc {
+.content-section > p {
   color: #666;
   line-height: 1.8;
   margin-bottom: 24px;
+  max-width: 70ch;
+}
+
+.section-desc {
+  color: var(--primary-color);
+  font-weight: 700;
+  line-height: 1.8;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.gallery-group + .gallery-group {
+  margin-top: 28px;
 }
 
 /* 갤러리 그리드 */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
+  gap: 14px;
 }
 
 .gallery-grid img {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 4px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  border: 5px solid var(--primary-color);
 }
 
 /* 인생 작품 카드 */
@@ -126,17 +156,20 @@ main {
 
 .work-card {
   display: flex;
+  align-items: flex-start;
   gap: 20px;
-  padding: 20px;
-  border-radius: 8px;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid var(--divider-color);
   background-color: var(--card-bg-color);
 }
 
 .work-thumbnail {
-  width: 140px;
-  height: 180px;
+  width: 150px;
+  height: 190px;
   background-color: #ddd;
-  border-radius: 4px;
+  border-radius: 8px;
+  border: 2px solid var(--divider-color);
   flex-shrink: 0;
   overflow: hidden;
 }
@@ -149,7 +182,10 @@ main {
 
 .work-info h3 {
   font-size: 1.2rem;
-  margin-bottom: 8px;
+  color: var(--primary-color);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
 }
 
 .work-info p {
@@ -165,10 +201,11 @@ main {
 }
 
 .til-item {
-  padding: 20px;
-  border-left: 3px solid var(--primary-color);
+  padding: 22px;
+  border-left: 4px solid var(--primary-color);
+  border: 1px solid var(--divider-color);
   background-color: var(--card-bg-color);
-  border-radius: 0 8px 8px 0;
+  border-radius: 0 10px 10px 0;
 }
 
 .til-item time {
@@ -178,6 +215,8 @@ main {
 
 .til-item h3 {
   font-size: 1.1rem;
+  color: var(--primary-color);
+  font-weight: 700;
   margin: 8px 0;
 }
 
@@ -296,7 +335,7 @@ footer {
   padding: 24px;
   margin-bottom: 32px;
   border: 1px solid var(--divider-color);
-  border-radius: 8px;
+  border-radius: 12px;
   background-color: var(--card-bg-color);
 }
 
@@ -321,6 +360,12 @@ footer {
   font-size: 0.95rem;
 }
 
+.til-form input:focus,
+.til-form textarea:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 1px;
+}
+
 .til-form textarea {
   min-height: 80px;
   resize: vertical;
@@ -338,6 +383,7 @@ footer {
   border-radius: 6px;
   cursor: pointer;
   font-size: 0.9rem;
+  font-weight: 700;
 }
 
 .til-form button[type="submit"] {
@@ -351,21 +397,80 @@ footer {
 }
 
 /* 영상 삽입 */
-.work-card iframe,
-.work-card video {
+.work-thumbnail iframe,
+.work-thumbnail video {
   width: 100%;
-  max-width: 480px;
-  aspect-ratio: 16 / 9;
+  height: 100%;
   border: none;
-  border-radius: 4px;
+  border-radius: 8px;
+  display: block;
+}
+
+@media (max-width: 860px) {
+  .top-nav {
+    height: auto;
+    padding: 12px 20px;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .hero {
+    padding: 48px 20px;
+  }
+
+  .profile-card {
+    padding: 22px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-card {
+    flex-direction: column;
+  }
+
+  .work-thumbnail {
+    width: 100%;
+    height: 220px;
+  }
+}
+
+@media (max-width: 540px) {
+  main {
+    padding: 0 18px;
+  }
+
+  .content-section {
+    padding: 44px 0;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .til-form .form-actions {
+    justify-content: stretch;
+  }
+
+  .til-form button {
+    width: 100%;
+  }
 }
 
 /* 변수 */
 :root {
-  --primary-color: #4a7c59;
-  --nav-bg-color: #fff;
-  --hero-bg-color: #f8faf8;
-  --card-bg-color: #fafafa;
-  --divider-color: #e8e8e8;
+  --primary-color: #6f9a4a;
+  --nav-bg-color: #f7fbf3;
+  --hero-bg-color: #f2f8ea;
+  --card-bg-color: #f8fcf3;
+  --divider-color: #dce9cf;
   --font-default-color: #333;
 }
