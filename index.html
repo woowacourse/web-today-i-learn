@@ -1,13 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <!-- Open Graph 메타 태그 -->
+    <meta property="og:title" content="Today I Learn (TIL)" />
+    <meta
+      property="og:description"
+      content="사용자의 자기소개, 갤러리, 인생 작품, 그리고 학습 기록(TIL)을 관리하는 개인화된 웹 페이지입니다."
+    />
+    <meta property="og:image" content="./images/Gemini_Generated_.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://today-i-learn.netlify.app" />
 
     <title>Today I Learn</title>
     <link rel="stylesheet" href="./css/main.css" />
@@ -29,12 +34,11 @@
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/67491015.jpeg" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>도넛</h1>
+          <p class="tagline">도넛을 좋아하는 사람입니다 :)</p>
         </div>
       </div>
     </section>
@@ -43,8 +47,13 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>
+          안녕하세요! 배움의 즐거움을 기록하는
+          <strong>박건규(도넛)</strong>입니다.
+        </p>
+        <p>
+          <a href="https://github.com/baggeongyu" target="_blank">GitHub</a>
+        </p>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +63,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>박건규</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>INTJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>혼코노</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>다 잘 먹어요!</td>
           </tr>
         </table>
       </section>
@@ -74,13 +83,27 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">
+          갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)
+        </p>
         <div class="gallery-grid">
           <!-- TODO: 9장의 이미지를 배치하세요 -->
+          <img src="./images/67491015.jpeg" alt="갤러리 이미지 1" />
+          <img src="./images/IMG_6521.jpeg" alt="갤러리 이미지 1" />
+          <img src="./images/IMG_6739.jpeg" alt="갤러리 이미지 1" />
+          <img
+            src="./images/ECONOVATION-[24.07.26] 2024 써머 데브-61539508667.jpg"
+            alt="갤러리 이미지 1"
+          />
+          <img
+            src="./images/ECONOVATION-[24.02.23] 2024년 1학기 팀빌딩-57721999949.jpg"
+            alt="갤러리 이미지 1"
+          />
+          <img src="./images/Gemini_Generated_.png" alt="갤러리 이미지 1" />
+
           <!--
           <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
           <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
           -->
         </div>
       </section>
@@ -89,15 +112,53 @@
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
         <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
+          <article class="work-card">
+            <!-- <iframe 
+              src="https://youtu.be/OqH0n2Tjti8?si=afoj1kzkRWQdGFtD" 
+              title="Interstellar Trailer" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe> -->
+
+            <iframe
+              src="https://www.youtube.com/embed/OqH0n2Tjti8?si=gGdyL_i1EHqqS_2j"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+
+            <div class="work-info">
+              <h3>인터스텔라 (Interstellar)</h3>
+              <p>
+                우주와 시간, 그리고 사랑을 다룬 크리스토퍼 놀란 감독의
+                걸작입니다. 웅장한 영상미와 한스 짐머의 음악이 어우러져 깊은
+                여운을 남깁니다.
+              </p>
+            </div>
+          </article>
           <article class="work-card">
             <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
+              <img
+                src="https://movieland.co/web/product/big/202511/5fe51905008b039895f32f7d21d9d0d5.jpg"
+                alt="어바웃 타임"
+              />
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>어바웃 타임 (About Time)</h3>
+              <p>
+                하루하루를 소중하게 살아가는 것의 중요성을 일깨워주는 따뜻한
+                영화입니다. 평범한 일상이 얼마나 특별할 수 있는지 보여줍니다.
+              </p>
             </div>
           </article>
         </div>
@@ -116,11 +177,22 @@
           </div>
           <div class="form-group">
             <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
+            <input
+              type="text"
+              id="til-title"
+              name="title"
+              placeholder="학습 주제를 입력하세요"
+              required
+            />
           </div>
           <div class="form-group">
             <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+            <textarea
+              id="til-content"
+              name="content"
+              placeholder="오늘 배운 내용을 정리해주세요"
+              required
+            ></textarea>
           </div>
           <div class="form-actions">
             <button type="submit">등록</button>
@@ -130,15 +202,9 @@
 
         <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
+          <!-- JavaScript를 통해 동적으로 내용이 추가됩니다 -->
         </div>
       </section>
-
     </main>
 
     <footer>
