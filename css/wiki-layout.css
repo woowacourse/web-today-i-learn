@@ -3,10 +3,12 @@
   position: sticky;
   top: 0;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  padding: 0 32px;
-  height: 56px;
+  gap: 12px 24px;
+  padding: 12px 32px;
+  min-height: 56px;
   background-color: var(--nav-bg-color);
   border-bottom: 1px solid var(--divider-color);
   z-index: 10;
@@ -20,6 +22,7 @@
 
 .nav-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 24px;
   list-style: none;
 }
@@ -82,6 +85,15 @@ main {
   padding: 0 24px;
 }
 
+#about,
+#intro,
+#info,
+#gallery,
+#works,
+#til {
+  scroll-margin-top: 88px;
+}
+
 .content-section {
   padding: 48px 0;
   border-bottom: 1px solid var(--divider-color);
@@ -122,6 +134,8 @@ main {
   display: flex;
   flex-direction: column;
   gap: 24px;
+  list-style: none;
+  padding: 0;
 }
 
 .work-card {
@@ -145,6 +159,24 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.video-thumbnail {
+  width: min(100%, 840px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.work-card-video {
+  flex-direction: column;
+  align-items: center;
+  width: min(calc(100vw - 48px), 1080px);
+  margin: 0 auto;
+}
+
+.work-card-video .work-info {
+  width: min(100%, 840px);
+  max-width: none;
 }
 
 .work-info h3 {
@@ -354,10 +386,47 @@ footer {
 .work-card iframe,
 .work-card video {
   width: 100%;
-  max-width: 480px;
+  height: 100%;
   aspect-ratio: 16 / 9;
   border: none;
   border-radius: 4px;
+}
+
+@media (max-width: 720px) {
+  .top-nav {
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .work-card {
+    flex-direction: column;
+  }
+
+  .work-card-video {
+    width: 100%;
+  }
+
+  .work-thumbnail,
+  .video-thumbnail {
+    width: 100%;
+    height: auto;
+  }
+
+  .work-card-video .work-info {
+    max-width: none;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* 변수 */
