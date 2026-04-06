@@ -5,12 +5,13 @@
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
     <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <meta property="og:title" content="우아한테크코스">
+    <meta property="og:description" content="자기소개 페이지 만들기">
+    <meta property="og:image" content="thumbnail.jpg">
 
     <title>Today I Learn</title>
     <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/button.css" />
     <script src="./js/index.js" defer></script>
   </head>
   <body>
@@ -30,11 +31,11 @@
       <div class="profile-card">
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/020223.jpg" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>소낙눈</h1>
+          <p class="tagline">고민중</p>
         </div>
       </div>
     </section>
@@ -43,7 +44,7 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
+        <p><a href="https://github.com/snowshower" target="_blank" class="buttonsheet">snowshower   🚀</a></p>
         <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
       </section>
 
@@ -54,19 +55,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>원형빈</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ISFJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>피아노 연주</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>햄버거</td>
           </tr>
         </table>
       </section>
@@ -74,14 +75,81 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">명반 9선</p>
         <div class="gallery-grid">
           <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+           <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/meteora.jpg" alt="Meteora">
+            </div>
+            <div class="work-info">
+              <h3>Linkin Park - Meteora(2003)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+               <img src="./images/theblackparade.jpg" alt="TheBlackParade">
+            </div>
+            <div class="work-info">
+              <h3>My Chemical Romance - The Black Parade(2006)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/aluminum.jpg" alt="알루미늄">
+            </div>
+            <div class="work-info">
+              <h3>브로큰 발렌타인 - 알루미늄(2013)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/rockbottom.jpg" alt="RockBottom">
+            </div>
+            <div class="work-info">
+              <h3>아이언 - ROCK BOTTOM(2016)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/adobum.jpg" alt="Adobum">
+            </div>
+            <div class="work-info">
+              <h3>Ado - Best Adobum(2025)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/undercoverangel.jpg" alt="UndercoverAngel">
+            </div>
+            <div class="work-info">
+              <h3>Swervy - Undercover Angel(2020)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/me,stranger.jpg" alt="me,stranger">
+            </div>
+            <div class="work-info">
+              <h3>민수 - Me, Stranger(2024)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/yourhand.jpg" alt="너의손">
+            </div>
+            <div class="work-info">
+              <h3>방백 - 너의 손(2015)</h3>
+            </div>
+          </div>
+          <div class="work-card album-display">
+            <div class="work-thumbnail">
+              <img src="./images/cloud.jpg" alt="클라우드쿠쿠랜드">
+            </div>
+            <div class="work-info">
+              <h3>정우 - 클라우드 쿠쿠 랜드(2023)</h3>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -89,15 +157,50 @@
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
         <div class="works-list">
+          <article class="work-card">
+            <div class="work-thumbnail">
+              <img src="./images/RENT.png" alt="렌트">
+            </div>
+            <div class="work-info">
+              <h3>RENT</h3>
+              <p>"52만 5천 6백분의 귀한 시간들."<br>
+              1996년 초연된 미국의 오프 브로드웨이 뮤지컬. 1990년대 말 뉴욕 슬럼가 예술인들의 삶과 사랑을 다룬다. 작사, 작곡, 연출은 조너선 라슨.90년대 록 뮤지컬 최고의 히트작으로 꼽히며, 처음부터 끝까지 노래로 된 성스루(sung-through) 뮤지컬이다.<br>
+            복잡한 스토리와 인간관계, 두려움 등 여러 가지 다양한 요소에도 불구하고 극의 큰 주제가 되는 것은 "사랑"으로, 그러한 주제를 집약적으로 나타낸 캐치프레이즈 'No Day But Today'는 수많은 사람들에게 영감과 매력을 주며 극에 생명력을 불어넣고 있다.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="works">
+        <h2>나를 울린 인생 작품</h2>
+        <div class="works-list">
           <!-- TODO: 최소 2가지 작품을 소개하세요 -->
           <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
           <article class="work-card">
             <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
+              <img src="./images/ifonly.png" alt="이프온리">
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>If Only</h3>
+              <p>"오늘, 비로소 사랑을 알았어"<br>눈앞에서 사랑하는 연인을 잃은 남자는 다음 날 아침, 자신의 옆에서 자고 있는 연인을 보고 소스라치게 놀란다. 기쁨도 잠시, 정해진 운명은 바꿀 수 없단 것을 깨달은 그는 더 늦기 전에 자신의 진정한 사랑을 전하기로 마음먹는데…
+<br>"네가 아니었다면 난 영영 사랑을 몰랐을 거야 사랑하는 법을 알게 해줘서 고마워, 사랑받는 법도."</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="works">
+        <h2>나를 울린 인생 작품</h2>
+        <div class="works-list">
+          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
+          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
+          <article class="work-card">
+            <div class="work-thumbnail">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/uxYLXaXtH9I?si=pt1T8XDcgsC3Piom" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="work-info">
+              <h3>優里『レオ』</h3>
+              <p>입양된 반려견이 주인과 함께 살아가며 늙어가다 주인 또한 결혼하고 가정을 꾸리며 살아가고, 결국 반려견은 자신의 생의 끝을 예감하고 주인과 함께한 모든 시간이 좋았으며, 다른 반려동물에게도 자신과 같이 이름을 지어주며 살아가라는 내용이다. 여러모로 반려동물을 떠내보낸 적이 있는 반려인들에게는 가슴 울컥한 노래이다.</p>
             </div>
           </article>
         </div>
