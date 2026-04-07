@@ -1,40 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
     <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <meta property="og:title" content="Who am I?: Yorke" />
+    <meta property="og:description" content="우테코 8기 요크, 그는 누구인가?" />
+    <meta property="og:image" content="./images/profile.png" />
 
-    <title>Today I Learn</title>
+    <title>Who am I?</title>
     <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" href="./images/favicon.ico" />
     <script src="./js/index.js" defer></script>
   </head>
   <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+    <header>
+      <!-- 상단 내비게이션 -->
+      <nav class="top-nav">
+        <span class="nav-logo">Who am I?</span>
+        <ul class="nav-links">
+          <li><a href="#about">자기소개</a></li>
+          <li><a href="#gallery">갤러리</a></li>
+          <li><a href="#works">인생 작품</a></li>
+          <li><a href="#til">TIL</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <!-- 프로필 히어로 -->
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/profile.png" alt="새우 프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>요크</h1>
+          <p class="tagline">안녕하세요 요크입니다. 새우 좋아합니다🦐</p>
         </div>
       </div>
     </section>
@@ -43,8 +46,28 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>
+          안녕하세요! 백엔드 개발자를 지망하고 있습니다. DB와 네트워크 쪽에
+          흥미가 많습니다.
+        </p>
+
+        <a href="https://sauter001.tistory.com/" class="site-entry tistory">
+          <span class="tistory">Tistory</span>
+        </a>
+        <a href="https://github.com/Sauter001" class="site-entry github">
+          <svg
+            height="16"
+            width="16"
+            viewBox="0 0 16 16"
+            fill="currentColor"
+            style="vertical-align: middle; margin-right: 4px"
+          >
+            <path
+              d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"
+            />
+          </svg>
+          GitHub
+        </a>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +77,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>이승준</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>INTJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>음악 감상, 게임</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>새우🦐, 햄버거🍔</td>
           </tr>
         </table>
       </section>
@@ -74,33 +97,103 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">잘 먹고 다닙니다</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/my-gallary/photo1.jpg" alt="들기름 막국수" />
+          <img src="./images/my-gallary/photo2.jpg" alt="목살" />
+          <img src="./images/my-gallary/photo3.jpg" alt="마르게리타 피자" />
+          <img src="./images/my-gallary/photo4.jpg" alt="봉골레 파스타" />
+          <img src="./images/my-gallary/photo5.jpg" alt="모둠회" />
+          <img src="./images/my-gallary/photo6.jpg" alt="돈까스 김치 나베" />
+          <img src="./images/my-gallary/photo7.jpg" alt="규카츠 정식" />
+          <img src="./images/my-gallary/photo8.jpg" alt="네기토로 군함초밥" />
+          <img src="./images/my-gallary/photo9.jpg" alt="참치 연어 초밥" />
         </div>
       </section>
 
       <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
-        </div>
+        <ol class="works-list">
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <img
+                  src="./images/DSOTM.png"
+                  alt="the dark side of the moon album cover"
+                />
+              </div>
+              <div class="work-info">
+                <div class="work-tag">앨범</div>
+                <h3>Pink Floyd - The Dark Side of the Moon</h3>
+                <p>
+                  노래나 앨범 디자인이나 인상적이었지만, 앨범 트랙 전체를 돌았을
+                  때 전곡이 하나의 곡처럼 이어지는 점, 마지막 트랙이랑 첫
+                  트랙이랑 순환하는 것이 매우 인상적이었다. 트랙에서 제일
+                  좋아하는 곡은 <code>Time</code>, 좋아하는 흐름은
+                  <code>Money</code> -> <code>Us and Them</code> ->
+                  <code>Any Colour You Like</code>로 이어지는 부분이다.
+                </p>
+                <p>
+                  특히 곡 전체적으로 부유하는 느낌이면서 몽환적이고 무거운
+                  느낌(가사도 그렇지만)이 들게 하는 사운드가 좋았다.
+                </p>
+              </div>
+              <div id="dsotm-track-toggle">
+                <button id="dsotm-track-toggle-btn">트랙 리스트 보기</button>
+                <ol id="dsotm-track-list">
+                  <li>Speak to Me</li>
+                  <li>Breathe (In the Air)</li>
+                  <li>On the Run</li>
+                  <li>Time</li>
+                  <li>The Great Gig in the Sky</li>
+                  <li>Money</li>
+                  <li>Us and Them</li>
+                  <li>Any Colour You Like</li>
+                  <li>Brain Damage</li>
+                  <li>Eclipse</li>
+                </ol>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/TIy3n2b7V9k?si=fa92QPGweRDDk6IP"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="work-info">
+                <div class="work-tag">곡</div>
+                <h3>Avril Lavigne - Sk8er Boi</h3>
+                <p>
+                  중학교 시절 이래로 내가 록에 관심 가지게 된 계기가 된 곡이다.
+                  특히 1집과 2집을 여러번 들었었다.
+                </p>
+                <p>
+                  당시에는 가사도 잘 모르고 가수의 당돌한 태도와 멜로디가
+                  좋았었다. 이 시점부터 점점 록에 대한 스펙트럼을 넓혀가게
+                  되었다.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ol>
       </section>
 
       <!-- TIL (Today I Learned) -->
@@ -116,11 +209,22 @@
           </div>
           <div class="form-group">
             <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
+            <input
+              type="text"
+              id="til-title"
+              name="title"
+              placeholder="학습 주제를 입력하세요"
+              required
+            />
           </div>
           <div class="form-group">
             <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+            <textarea
+              id="til-content"
+              name="content"
+              placeholder="오늘 배운 내용을 정리해주세요"
+              required
+            ></textarea>
           </div>
           <div class="form-actions">
             <button type="submit">등록</button>
@@ -134,15 +238,19 @@
           <article class="til-item">
             <time>2026-03-15</time>
             <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            <p>
+              header, nav, main, section, article, footer 등 시멘틱 태그의
+              역할과 사용법을 배웠다.
+            </p>
           </article>
         </div>
       </section>
-
     </main>
 
     <footer>
-      <p>&copy; My Page</p>
+      <p>&copy; Who am I?</p>
+      <br />
+      <p>Contact us: <a href="mailto:lsj457@naver.com">lsj457@naver.com</a></p>
     </footer>
   </body>
 </html>

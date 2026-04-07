@@ -1,0 +1,90 @@
+.site-entry {
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.site-entry.tistory {
+  background-color: #f15000;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.site-entry.tistory:hover {
+  background-color: #d14000;
+  transform: scale(1.05);
+}
+
+.site-entry.github {
+  background-color: #24292e;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.site-entry.github:hover {
+  background-color: #1a1e22;
+  transform: scale(1.05);
+}
+
+.work-tag {
+  display: inline-block;
+  background-color: #4a5789;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  margin-bottom: 6px;
+}
+
+/* 트랙 토글 */
+#dsotm-track-toggle {
+  width: 100%;
+}
+
+#dsotm-track-toggle-btn {
+  background-color: #4a5789;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#dsotm-track-toggle-btn::after {
+  content: " ▼";
+  font-size: 0.7rem;
+}
+
+#dsotm-track-toggle-btn.open::after {
+  content: " ▲";
+}
+
+#dsotm-track-toggle-btn:hover {
+  background-color: #5a67a0;
+}
+
+#dsotm-track-list {
+  margin-top: 12px;
+  padding-left: 20px;
+  color: #aaa;
+  line-height: 1.8;
+  list-style: decimal;
+  display: none;
+}
+
+.work-card code {
+  background-color: rgb(68, 68, 68);
+  color: coral;
+  padding: 0px 4px;
+  border-radius: 4px;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.work-card p {
+  margin-bottom: 10px;
+}
