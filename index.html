@@ -18,7 +18,9 @@
     <nav class="top-nav">
       <span class="nav-logo">My Page</span>
       <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
+        <li><a href="#about">프로필</a></li>
+        <li><a href="#intro">자기소개</a></li>
+        <li><a href="#info">기본 정보</a></li>
         <li><a href="#gallery">갤러리</a></li>
         <li><a href="#works">인생 작품</a></li>
         <li><a href="#til">TIL</a></li>
@@ -31,20 +33,24 @@
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
           <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/profile.jpg" alt="행복으로의 초대 카드를 들고 미소 짓는 봉구스의 프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>봉구스</h1>
+          <p class="tagline">봉구스 밥버거를 좋아해요.</p>
         </div>
       </div>
     </section>
 
     <main>
       <!-- 자기소개 -->
-      <section class="content-section">
+      <section class="content-section" id="intro">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>
+          백엔드 크루 봉구스입니다. 밥버거 안 먹은지 5년 되었습니다.
+          <a href="https://github.com/toctoce" target="_blank" rel="noreferrer">GitHub</a>와
+          <a href="https://velog.io/@toctoce/posts" target="_blank" rel="noreferrer">블로그</a>에 기록을 남기고 있습니다.
+        </p>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +60,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>박영규</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ESTP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>밥버거 내용물 탐구</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>마요떡갈비밥버거 김치추가</td>
           </tr>
         </table>
       </section>
@@ -74,33 +80,58 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">뽕뽕구스 여행기</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/1.jpg" alt="뽕뽕구스 여행기 첫 번째 여행 사진" />
+          <img src="./images/2.jpg" alt="뽕뽕구스 여행기 두 번째 여행 사진" />
+          <img src="./images/3.jpg" alt="뽕뽕구스 여행기 세 번째 여행 사진" />
+          <img src="./images/4.png" alt="뽕뽕구스 여행기 네 번째 여행 사진" />
+          <img src="./images/5.png" alt="뽕뽕구스 여행기 다섯 번째 여행 사진" />
+          <img src="./images/6.png" alt="뽕뽕구스 여행기 여섯 번째 여행 사진" />
+          <img src="./images/7.png" alt="뽕뽕구스 여행기 일곱 번째 여행 사진" />
+          <img src="./images/8.png" alt="뽕뽕구스 여행기 여덟 번째 여행 사진" />
+          <img src="./images/9.png" alt="뽕뽕구스 여행기 아홉 번째 여행 사진" />
         </div>
       </section>
 
       <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
-        </div>
+        <ol class="works-list">
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <img src="./images/truman-show-poster.jpg" alt="영화 트루먼 쇼 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>트루먼 쇼</h3>
+                <p>
+                  평범해 보이는 일상 속에서도 스스로 질문하고 진짜 삶을 찾아 나가는 모습이 오래 기억에 남는 작품입니다.
+                  익숙한 환경을 당연하게 받아들이지 말고, 내가 원하는 방향을 직접 선택해야 한다는 점을 느끼게 해줬습니다.
+                </p>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/loTIzXAS7v4?si=1cdUBYKWKk8a0PfW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>
+                  영상이 보이지 않으면
+                  <a href="https://www.youtube.com/watch?v=loTIzXAS7v4" target="_blank" rel="noreferrer">유튜브에서 예고편 바로 보기</a>
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <img src="./images/harry-potter-poster.jpg" alt="영화 해리 포터와 죽음의 성물 2 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>해리 포터</h3>
+                <p>
+                  해리 포터는 성장, 우정, 용기의 이야기가 모두 담겨 있어서 오래 좋아하는 작품입니다.
+                  어려운 순간에도 함께하는 사람이 있다는 점과 끝까지 포기하지 않는 태도가 특히 인상 깊었습니다.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ol>
       </section>
 
       <!-- TIL (Today I Learned) -->
@@ -130,11 +161,15 @@
 
         <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
           <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            <time datetime="2026-03-19">2026-03-19</time>
+            <h3>학습 주제: 시멘틱 태그와 페이지 구조</h3>
+            <p>header, nav, main, section 같은 시멘틱 태그를 활용하면 페이지를 역할별로 나눌 수 있고, 내비게이션 하이퍼링크로 원하는 섹션으로 쉽게 이동할 수 있다는 점을 배웠다.</p>
+          </article>
+          <article class="til-item">
+            <time datetime="2026-03-19">2026-03-19</time>
+            <h3>학습 주제: 이미지와 alt 속성</h3>
+            <p>img 태그에는 alt를 함께 작성해야 이미지가 보이지 않는 상황에서도 내용을 전달할 수 있고, 접근성과 문서 이해도를 높이는 데 도움이 된다는 점을 정리했다.</p>
           </article>
         </div>
       </section>
