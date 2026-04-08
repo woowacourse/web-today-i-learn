@@ -4,19 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <meta property="og:title" content="Minjun Page" />
+    <meta property="og:description" content="민준인데요?" />
+    <meta property="og:image" content="./images/profile.jpg" />
 
-    <title>Today I Learn</title>
+    <title>Minjun Page | Today I Learn</title>
     <link rel="stylesheet" href="./css/main.css" />
+    <link rel="icon" href="./images/favicon.png" />
     <script src="./js/index.js" defer></script>
   </head>
   <body>
     <!-- 상단 내비게이션 -->
     <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
+      <span class="nav-logo">Minjun Page</span>
       <ul class="nav-links">
         <li><a href="#about">자기소개</a></li>
         <li><a href="#gallery">갤러리</a></li>
@@ -29,44 +29,43 @@
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+           <img src="./images/profile.jpg" alt= "프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>대길</h1>
+          <p class="tagline">언년아ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ</p>
         </div>
       </div>
     </section>
 
     <main>
-      <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>안녕하세요 <a href="https://github.com/minzzun99">대길입니다.</a> 3월3일부로 맥북 M5 오우너입니다. 감사합니다.<br>
+        야구를 좋아하고 기아타이거즈 팬입니다.<br>
+        끗
+        </p>
+      
       </section>
 
-      <!-- 기본 정보 -->
       <section class="content-section" id="info">
         <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>강민준</td>
           </tr>
           <tr>
-            <th>MBTI</th>
-            <td></td>
+            <th>MBTI</th> 
+            <td>ISTJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>야구, 웹툰 보기</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>제철 회, 마라탕, 고기</td>
           </tr>
         </table>
       </section>
@@ -74,34 +73,56 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">수원의 진짜 굉장히 엄청난 회 맛집</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/gallery-1.jpg" alt="광어회" />
+          <img src="./images/gallery-2.jpg" alt="모둠, 고등어회" />
+          <img src="./images/gallery-3.jpg" alt="모둠, 오징어회" />
+          <img src="./images/gallery-4.jpg" alt="전어회" />
+          <img src="./images/gallery-5.jpg" alt="참돔회" />
+          <img src="./images/gallery-6.jpg" alt="대방어회-1" />
+          <img src="./images/gallery-7.jpg" alt="대방어회-2" />
+          <img src="./images/gallery-8.jpg" alt="대방어회-3" />
+          <img src="./images/gallery-9.jpg" alt="밀치회" />
         </div>
       </section>
 
       <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
-        <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
+  <h2>나를 울린 인생 작품</h2>
+  <ul class="works-list">
+    
+    <li class="work-item">
+      <article class="work-card">
+        <div class="work-thumbnail">
+          <img src="./images/drama.png" alt="폭삭 속았수다"/>
         </div>
-      </section>
+        <div class="work-info">
+          <h3>폭삭 속았수다</h3>
+          <p>1950년대 제주에서 태어난  '요망진 반항아' 애순과 '팔불출 무쇠' 관식의 파란만장한 일생을 사계절로 담아낸 넷플릭스 시리즈입니다.
+
+척박한 환경 속에서도 반짝였던 그들의 젊은 날과 깊어가는 세월을 통해, 우리네 부모님 세대의 삶을 따뜻하고도 가슴 뭉클하게 그려냅니다. "수고 많았다"는 의미의 제주도 방언 제목처럼, 평범한 사람들의 위대한 생애를 응원하며 깊은 울림과 눈물을 선사하는 작품입니다.<br>한 줄 평: 마음이 따뜻해지는 편하게 보기 좋은 드라마입니다.</p>
+        </div>
+      </article>
+      <iframe src="https://www.youtube.com/embed/hYqE_mlPeHc" allowfullscreen></iframe>
+    </li>
+
+    <li class="work-item">
+      <article class="work-card">
+        <div class="work-thumbnail">
+          <img src="./images/movie.png" alt="어바웃 타임"/>
+        </div>
+        <div class="work-info">
+          <h3>어바웃 타임</h3>
+          <p>성인이 된 날, 아버지로부터 시간을 되돌릴 수 있는 가문의 능력을 듣게 된 '팀'. 그는 꿈에 그리던 여인 '메리'와의 완벽한 사랑을 이루기 위해 자신의 능력을 사용하기 시작합니다.
+            하지만 시간을 돌릴수록 예상치 못한 사건들이 얽히고, 팀은 결국 진정한 행복이 시간을 되돌리는 데 있지 않음을 깨닫게 됩니다. "어제가 아닌, 오늘 하루를 평범하면서도 특별하게 살아가는 것"의 가치를 일깨워주는 따뜻한 인생 로맨스 영화입니다.<br>한 줄 평: 명작인 이유가 있슴다.</p>
+        </div>
+      </article>
+      <iframe src="https://www.youtube.com/embed/n8GcBstSFD8" allowfullscreen></iframe>
+    </li>
+
+  </ul>
+</section>
 
       <!-- TIL (Today I Learned) -->
       <section class="content-section" id="til">
@@ -142,7 +163,7 @@
     </main>
 
     <footer>
-      <p>&copy; My Page</p>
+      <p>&copy; Minjun Page</p>
     </footer>
   </body>
 </html>
