@@ -3,11 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
-
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <meta property="og:title" content="로치의 My Page" />
+    <meta property="og:description" content="로치의 My Page" />
+    <meta property="og:image" content="./images/profile.png" />
 
     <title>Today I Learn</title>
     <link rel="stylesheet" href="./css/main.css" />
@@ -29,11 +27,10 @@
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/profile.png" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
+          <h1>로치(박병훈)</h1>
           <p class="tagline">한 줄 소개를 작성해주세요.</p>
         </div>
       </div>
@@ -43,45 +40,54 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>안녕하세요. 우아한테크코스 8기 BE 크루 로치입니다.</p>
+        <div class="profile-links">
+          <a href="https://velog.io/@leafloveu/posts" class="link-item velog">Velog</a>
+          <a href="https://github.com/bhoon716" class="link-item github">GitHub</a>
+        </div>
       </section>
 
       <!-- 기본 정보 -->
       <section class="content-section" id="info">
         <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
         <table class="info-table">
           <tr>
+            <th>닉네임</th>
+            <td>로치</td>
+          </tr>
+          <tr>
             <th>이름</th>
-            <td></td>
+            <td>박병훈</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ISFP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>유튜브, 개인 프로젝트</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>피자</td>
           </tr>
         </table>
       </section>
 
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
-        <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <h2>동물 친구들</h2>
+        <p class="section-desc">작고 귀여운 동물 친구들</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/image1.png" alt="갤러리 이미지 1" />
+          <img src="./images/image2.png" alt="갤러리 이미지 2" />
+          <img src="./images/image3.png" alt="갤러리 이미지 3" />
+          <img src="./images/image4.png" alt="갤러리 이미지 4" />
+          <img src="./images/image5.png" alt="갤러리 이미지 5" />
+          <img src="./images/image6.png" alt="갤러리 이미지 6" />
+          <img src="./images/image7.png" alt="갤러리 이미지 7" />
+          <img src="./images/image8.png" alt="갤러리 이미지 8" />
+          <img src="./images/image9.png" alt="갤러리 이미지 9" />
         </div>
       </section>
 
@@ -89,15 +95,27 @@
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
         <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/vABfjuXZhYY?si=51_4881208392511" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           <article class="work-card">
             <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
+              <img src="./images/interstellar.png" alt="인터스텔라">
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>인터스텔라</h3>
+              <p>우린 답을 찾을 것이다. 늘 그랬듯이.<br>We will find a way. We always have.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section>
+       <div class="works-list">
+          <article class="work-card">
+            <div class="work-thumbnail">
+              <img src="./images/tazza.jpg" alt="타짜">
+            </div>
+            <div class="work-info">
+              <h3>타짜</h3>
+              <p>난 딴 돈의 반만 가져가.</p>
             </div>
           </article>
         </div>
@@ -107,7 +125,6 @@
       <section class="content-section" id="til">
         <h2>TIL</h2>
         <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
-
         <!-- TIL 작성 폼 -->
         <form class="til-form" id="til-form">
           <div class="form-group">
@@ -127,14 +144,11 @@
             <button type="reset">초기화</button>
           </div>
         </form>
-
-        <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
           <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            <time>yyyy-mm-dd</time>
+            <h3>제목</h3>
+            <p>내용</p>
           </article>
         </div>
       </section>
