@@ -1,3 +1,444 @@
 @import "./reset.css";
 @import "./common.css";
 @import "./wiki-layout.css";
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;600&display=swap');
+
+:root {
+    --bg-color: #0d0d12;
+    --card-bg: rgba(20, 20, 28, 0.85);
+    /* 가독성을 위해 어둡고 불투명하게 조정 */
+    --text-main: #f0f0f0;
+    --text-sub: #b0b0b0;
+    --primary-neon: #00f2fe;
+    --secondary-neon: #4facfe;
+    --accent-neon: #ff00de;
+    --accent-neon-alt: #ffec61;
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Noto Sans KR', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+/* 내비게이션 */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: rgba(13, 13, 18, 0.9);
+    border-bottom: 1px solid var(--glass-border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-neon);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a:hover {
+    color: var(--primary-neon);
+}
+
+/* 히어로 섹션 */
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.profile-card {
+    background: var(--card-bg);
+    padding: 50px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+    text-align: center;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    border: 3px solid var(--accent-neon);
+    overflow: hidden;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.tagline {
+    color: var(--text-sub);
+    font-weight: 300;
+}
+
+/* 콘텐츠 섹션 공통 */
+main {
+    padding: 60px 5% 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.content-section {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid var(--glass-border);
+}
+
+.content-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: var(--primary-neon);
+    border-bottom: 2px solid var(--primary-neon);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.content-section p,
+.section-desc {
+    color: var(--text-sub);
+    font-weight: 400;
+}
+
+.content-section p a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    border: 1px solid var(--accent-neon);
+    color: var(--accent-neon);
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.content-section p a:hover {
+    background: var(--accent-neon);
+    color: #fff;
+}
+
+/* 표 스타일 */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.info-table th,
+.info-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--glass-border);
+    text-align: left;
+}
+
+.info-table th {
+    color: var(--primary-neon);
+    width: 30%;
+    font-weight: 600;
+}
+
+.info-table td {
+    color: var(--text-sub);
+}
+
+/* 갤러리 (호버 애니메이션 유지) */
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.gallery-item {
+    width: calc(33.333% - 14px);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background-color: #000;
+    border-radius: 10px;
+    border: 2px solid var(--glass-border);
+    filter: grayscale(80%) brightness(0.7);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover img {
+    filter: grayscale(0%) brightness(1.1);
+    border-color: var(--secondary-neon);
+}
+
+.gallery-item figcaption {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--accent-neon-alt);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s ease, bottom 0.3s ease;
+    border: 1px solid var(--accent-neon-alt);
+    z-index: 2;
+}
+
+.gallery-item:hover figcaption {
+    opacity: 1;
+    bottom: 20px;
+}
+
+/* 큰 이미지 오버레이 */
+.image-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+
+    pointer-events: none;
+}
+
+.image-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.overlay-content {
+    text-align: center;
+    max-width: 90%;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.image-overlay.active .overlay-content {
+    transform: scale(1);
+}
+
+.overlay-content img {
+    max-width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    border: 3px solid var(--primary-neon);
+    border-radius: 10px;
+}
+
+.overlay-caption {
+    margin-top: 20px;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* 인생 작품 */
+.works-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.work-card {
+    display: flex;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    border: 1px solid var(--glass-border);
+    overflow: hidden;
+}
+
+.work-thumbnail {
+    width: 200px;
+    height: 200px;
+    flex-shrink: 0;
+}
+
+.work-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.work-info {
+    padding: 30px;
+}
+
+.work-info h3 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.work-info p {
+    color: var(--text-sub);
+}
+
+.work-info iframe {
+    margin-top: 15px;
+    border-radius: 5px;
+    border: none;
+    max-width: 100%;
+}
+
+/* TIL 폼 */
+.til-form {
+    margin-bottom: 40px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary-neon);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.til-form input,
+.til-form textarea {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--glass-border);
+    border-radius: 5px;
+    color: #fff;
+}
+
+.til-form input:focus,
+.til-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-neon);
+}
+
+.til-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.form-actions button {
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+}
+
+.form-actions button[type="submit"] {
+    background: var(--primary-neon);
+    color: #000;
+    margin-right: 10px;
+}
+
+.form-actions button[type="reset"] {
+    background: transparent;
+    border: 1px solid var(--text-sub);
+    color: var(--text-sub);
+}
+
+/* TIL 리스트 */
+.til-item {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--secondary-neon);
+    margin-bottom: 15px;
+}
+
+.til-item time {
+    color: var(--accent-neon-alt);
+    font-size: 0.85rem;
+}
+
+.til-item h3 {
+    color: #fff;
+    margin: 8px 0;
+}
+
+.til-item p {
+    color: var(--text-sub);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #050509;
+    border-top: 1px solid var(--glass-border);
+    color: #666;
+}
+
+@media (max-width: 768px) {
+    .gallery-item {
+        width: calc(50% - 10px);
+    }
+
+    .work-card {
+        flex-direction: column;
+    }
+
+    .work-thumbnail {
+        width: 100%;
+    }
+}
