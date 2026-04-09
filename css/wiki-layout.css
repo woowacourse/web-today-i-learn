@@ -1,371 +1,349 @@
+:root {
+    --primary-color: #000000;
+    --nav-bg-color: #ffffff;
+    --hero-bg-color: #f4f4f4; /* 깔끔한 라이트 그레이 배경 */
+    --card-bg-color: #ffffff;
+    --divider-color: #eeeeee;
+    --font-default-color: #222222;
+    --font-muted-color: #888888;
+}
+
 /* 상단 내비게이션 */
 .top-nav {
-  position: sticky;
-  top: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 32px;
-  height: 56px;
-  background-color: var(--nav-bg-color);
-  border-bottom: 1px solid var(--divider-color);
-  z-index: 10;
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    height: 60px;
+    background-color: var(--nav-bg-color);
+    border-bottom: 1px solid var(--divider-color);
+    z-index: 10;
 }
 
 .nav-logo {
-  font-family: "Jua", serif;
-  font-size: 1.4rem;
-  color: var(--primary-color);
+    font-weight: 900;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    color: var(--primary-color);
 }
 
 .nav-links {
-  display: flex;
-  gap: 24px;
-  list-style: none;
+    display: flex;
+    gap: 28px;
+    list-style: none;
 }
 
 .nav-links a {
-  text-decoration: none;
-  color: var(--font-default-color);
-  font-size: 0.9rem;
-  transition: color 0.2s;
+    text-decoration: none;
+    color: var(--font-default-color);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
 }
 
 .nav-links a:hover {
-  color: var(--primary-color);
+    color: var(--font-muted-color);
 }
 
 /* 프로필 히어로 */
 .hero {
-  display: flex;
-  justify-content: center;
-  padding: 64px 32px;
-  background-color: var(--hero-bg-color);
+    display: flex;
+    justify-content: center;
+    padding: 80px 32px;
+    background-color: var(--hero-bg-color);
 }
 
 .profile-card {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  max-width: 600px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 600px;
 }
 
 .profile-image {
-  width: 160px;
-  height: 160px;
-  border-radius: 50%;
-  background-color: #ddd;
-  flex-shrink: 0;
-  overflow: hidden;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%; /* 프로필은 원형 유지 */
+    background-color: #dddddd;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 1px solid var(--divider-color);
 }
 
 .profile-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .profile-info h1 {
-  font-size: 2rem;
-  margin-bottom: 8px;
+    font-size: 2.2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
 }
 
 .profile-info .tagline {
-  color: #777;
-  line-height: 1.6;
+    color: var(--font-muted-color);
+    font-size: 1.05rem;
+    line-height: 1.6;
 }
 
 /* 메인 콘텐츠 */
 main {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 0 24px;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px;
 }
 
 .content-section {
-  padding: 48px 0;
-  border-bottom: 1px solid var(--divider-color);
+    padding: 60px 0;
+    border-bottom: 1px solid var(--divider-color);
 }
 
 .content-section:last-child {
-  border-bottom: none;
+    border-bottom: none;
 }
 
 .content-section h2 {
-  font-size: 1.6rem;
-  margin-bottom: 16px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
 .content-section > p,
 .section-desc {
-  color: #666;
-  line-height: 1.8;
-  margin-bottom: 24px;
+    color: var(--font-default-color);
+    line-height: 1.8;
+    margin-bottom: 24px;
 }
 
-/* 갤러리 그리드 */
+.content-section a {
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* 갤러리 그리드 - 간격을 줄이고 각진 테두리 */
 .gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px; /* 여백 최소화 */
 }
 
 .gallery-grid img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 4px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 0; /* 각진 스타일 */
+    transition: opacity 0.3s;
+}
+
+.gallery-grid img:hover {
+    opacity: 0.8;
 }
 
 /* 인생 작품 카드 */
 .works-list {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 
 .work-card {
-  display: flex;
-  gap: 20px;
-  padding: 20px;
-  border-radius: 8px;
-  background-color: var(--card-bg-color);
+    display: flex;
+    gap: 24px;
+    padding: 24px;
+    border: 1px solid var(--divider-color); /* 테두리선 강조 */
+    border-radius: 0; /* 각진 스타일 */
+    background-color: var(--card-bg-color);
 }
 
 .work-thumbnail {
-  width: 140px;
-  height: 180px;
-  background-color: #ddd;
-  border-radius: 4px;
-  flex-shrink: 0;
-  overflow: hidden;
+    width: 140px;
+    height: 200px;
+    background-color: #f8f8f8;
+    flex-shrink: 0;
+    overflow: hidden;
 }
 
-.work-thumbnail img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.work-thumbnail.video-wrap {
+    width: 240px;
+    height: 135px; /* 16:9 비율 */
+}
+
+.work-thumbnail img,
+.work-thumbnail iframe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
 }
 
 .work-info h3 {
-  font-size: 1.2rem;
-  margin-bottom: 8px;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
 }
 
 .work-info p {
-  color: #666;
-  line-height: 1.6;
+    color: var(--font-muted-color);
+    line-height: 1.7;
+    font-size: 0.95rem;
 }
 
 /* TIL */
 .til-list {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .til-item {
-  padding: 20px;
-  border-left: 3px solid var(--primary-color);
-  background-color: var(--card-bg-color);
-  border-radius: 0 8px 8px 0;
+    padding: 24px;
+    border-left: 4px solid var(--primary-color); /* 두꺼운 검정선 포인트 */
+    background-color: #f9f9f9;
+    border-radius: 0;
 }
 
 .til-item time {
-  font-size: 0.85rem;
-  color: #999;
+    font-size: 0.8rem;
+    color: var(--font-muted-color);
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 
 .til-item h3 {
-  font-size: 1.1rem;
-  margin: 8px 0;
+    font-size: 1.15rem;
+    margin: 10px 0;
 }
 
 .til-item p {
-  color: #666;
-  line-height: 1.6;
-}
-
-/* 방명록 */
-.comment-form-container form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 32px;
-}
-
-.comment-form-container input,
-.comment-form-container textarea {
-  padding: 12px;
-  border: 1px solid var(--divider-color);
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 0.95rem;
-}
-
-.comment-form-container textarea {
-  min-height: 80px;
-  resize: vertical;
-}
-
-.comment-buttons {
-  display: flex;
-  gap: 8px;
-  justify-content: flex-end;
-}
-
-.comment-buttons button {
-  padding: 8px 20px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 0.9rem;
-}
-
-.comment-buttons button[type="button"] {
-  background-color: var(--primary-color);
-  color: #fff;
-}
-
-.comment-buttons button[type="reset"] {
-  background-color: #eee;
-  color: #666;
-}
-
-.comment-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.comment-item {
-  padding: 16px;
-  background-color: var(--card-bg-color);
-  border-radius: 8px;
-}
-
-.comment-item strong {
-  font-size: 0.9rem;
-  color: var(--primary-color);
-}
-
-.comment-item p {
-  margin-top: 6px;
-  color: #555;
-  line-height: 1.6;
-}
-
-/* 푸터 */
-footer {
-  text-align: center;
-  padding: 32px;
-  color: #aaa;
-  font-size: 0.85rem;
+    color: var(--font-default-color);
+    line-height: 1.7;
+    font-size: 0.95rem;
 }
 
 /* 기본 정보 테이블 */
 .info-table {
-  width: 100%;
-  border-collapse: collapse;
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 2px solid var(--primary-color); /* 테이블 상단 강조 */
 }
 
 .info-table th,
 .info-table td {
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--divider-color);
-  text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid var(--divider-color);
+    text-align: left;
+    font-size: 0.95rem;
 }
 
 .info-table th {
-  width: 140px;
-  color: #555;
-  font-weight: 700;
-  background-color: var(--card-bg-color);
+    width: 140px;
+    color: var(--primary-color);
+    font-weight: 700;
+    background-color: #fafafa;
 }
 
 .info-table td {
-  color: #333;
+    color: var(--font-default-color);
 }
 
 /* TIL 작성 폼 */
 .til-form {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  padding: 24px;
-  margin-bottom: 32px;
-  border: 1px solid var(--divider-color);
-  border-radius: 8px;
-  background-color: var(--card-bg-color);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    margin-bottom: 40px;
+    border: 1px solid var(--divider-color);
+    border-radius: 0;
+    background-color: var(--card-bg-color);
 }
 
 .til-form .form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .til-form label {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: #555;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary-color);
 }
 
 .til-form input,
 .til-form textarea {
-  padding: 10px 12px;
-  border: 1px solid var(--divider-color);
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 0.95rem;
+    padding: 12px 14px;
+    border: 1px solid var(--divider-color);
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.til-form input:focus,
+.til-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color); /* 포커스시 검정 테두리 */
 }
 
 .til-form textarea {
-  min-height: 80px;
-  resize: vertical;
+    min-height: 100px;
+    resize: vertical;
 }
 
 .til-form .form-actions {
-  display: flex;
-  gap: 8px;
-  justify-content: flex-end;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 8px;
 }
 
 .til-form button {
-  padding: 8px 20px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 0.9rem;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s, color 0.2s;
 }
 
 .til-form button[type="submit"] {
-  background-color: var(--primary-color);
-  color: #fff;
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.til-form button[type="submit"]:hover {
+    background-color: #333;
 }
 
 .til-form button[type="reset"] {
-  background-color: #eee;
-  color: #666;
+    background-color: #fff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
 }
 
-/* 영상 삽입 */
-.work-card iframe,
-.work-card video {
-  width: 100%;
-  max-width: 480px;
-  aspect-ratio: 16 / 9;
-  border: none;
-  border-radius: 4px;
+.til-form button[type="reset"]:hover {
+    background-color: #f4f4f4;
 }
 
-/* 변수 */
-:root {
-  --primary-color: #4a7c59;
-  --nav-bg-color: #fff;
-  --hero-bg-color: #f8faf8;
-  --card-bg-color: #fafafa;
-  --divider-color: #e8e8e8;
-  --font-default-color: #333;
+/* 푸터 */
+footer {
+    text-align: center;
+    padding: 40px;
+    background-color: var(--hero-bg-color);
+    color: var(--font-muted-color);
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    border-top: 1px solid var(--divider-color);
 }
