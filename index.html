@@ -5,11 +5,11 @@
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
     <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+     <meta property="og:title" content="이든의 TIL" />
+     <meta property="og:description" content="이든의 Today I Learn을 기록하기 위한 사이트" />
+     <meta property="og:image" content="./images/profile.jpg" />
 
-    <title>Today I Learn</title>
+    <title>이든의 TIL</title>
     <link rel="stylesheet" href="./css/main.css" />
     <script src="./js/index.js" defer></script>
   </head>
@@ -30,11 +30,11 @@
       <div class="profile-card">
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+           <img src="./images/profile.jpg" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>이든</h1>
+          <p class="tagline">안녕하세요~</p>
         </div>
       </div>
     </section>
@@ -43,7 +43,10 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
+        <p>'함께 하고 싶은 개발자'가 되고 싶은 이든이라고 합니다. 제가 경험한 프로젝트는
+          <a href="https://github.com/jyl35">깃허브</a>
+          에서 확인이 가능합니다.
+        </p>
         <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
       </section>
 
@@ -54,19 +57,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>이재윤</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ESTP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>여행, 음악 감상, 게임, 농구</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>고기</td>
           </tr>
         </table>
       </section>
@@ -74,14 +77,18 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">저희 집 고양이를 소개합니다.</p>
         <div class="gallery-grid">
           <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/gallery-1.jpg" alt="고양이 어린 시절" />
+          <img src="./images/gallery-2.jpg" alt="누워서 애교 부리는 고양이" />
+          <img src="./images/gallery-3.jpg" alt="웃고 있는 고양이" />
+          <img src="./images/gallery-4.jpg" alt="장난감과 장난 치는 고양이" />
+          <img src="./images/gallery-5.jpg" alt="자기 다리를 베고 자는 고양이" />
+          <img src="./images/gallery-6.jpg" alt="집사의 품에 안겨 있는 고양이" />
+          <img src="./images/gallery-7.jpg" alt="이불 속에 들어가 발만 밖으로 뺀 고양이" />
+          <img src="./images/gallery-8.jpg" alt="하품하는 고양이" />
+          <img src="./images/gallery-9.jpg" alt="고양이 발바닥" />
         </div>
       </section>
 
@@ -94,10 +101,30 @@
           <article class="work-card">
             <div class="work-thumbnail">
               <!-- 작품 이미지 -->
+              <img src="./images/work1.jpg" alt="강철의 연금술사 만화책 1권 표지">
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>강철의 연금술사</h3>
+              <p>강철의 연금술사는 금기된 연성으로 몸을 잃은 엘릭 형제가 이를 되찾기 위해 '현자의 돌'을 찾아 떠나는 여정을 그린 만화입니다.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-thumbnail">
+              <!-- 작품 이미지 -->
+              <iframe
+                      width="300"
+                      height="200"
+                      src="https://www.youtube.com/embed/-jAtHf9RA4w"
+                      title="YouTube video player"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allowfullscreen>
+              </iframe>
+            </div>
+            <div class="work-info">
+              <h3>위플래쉬</h3>
+              <p>위플래쉬(Whiplash)는 최고의 드럼 연주자가 되려는 신입생과 그를 한계까지 몰아붙이는 폭군 교수의 광기 어린 대립을 그린 음악 영화입니다.
+              해당 영상은 작 중에 제일 많이 나오는 곡입니다.</p>
             </div>
           </article>
         </div>
