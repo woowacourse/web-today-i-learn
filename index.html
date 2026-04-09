@@ -1,114 +1,171 @@
 <!DOCTYPE html>
 <html lang="ko">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
+    <meta
+      property="og:title"
+      content="보예의 Today I Learned 홈페이지"
+    />
+    <meta
+      property="og:description"
+      content="기록하는 개발자 보예의 소개와 갤러리, 인생 작품, TIL 모음을 담은 웹 페이지입니다."
+    />
+    <meta property="og:image" content="./images/og-cover.svg" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
-
-    <title>Today I Learn</title>
+    <title>보예의 Today I Learned</title>
     <link rel="stylesheet" href="./css/main.css" />
     <script src="./js/index.js" defer></script>
   </head>
   <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+    <header>
+      <nav class="top-nav">
+        <a class="nav-logo" href="#top">BOYE.LOG</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#info">Info</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#til">TIL</a></li>
+        </ul>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="다크 모드 전환">
+          Night
+        </button>
+      </nav>
 
-    <!-- 프로필 히어로 -->
-    <section class="hero" id="about">
-      <div class="profile-card">
-        <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
-        </div>
-        <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
-        </div>
-      </div>
-    </section>
+      <section class="hero" id="top">
+        <article class="profile-card" id="about">
+          <div class="profile-image">
+            <img src="./images/boye_profile.JPG" alt="보예 프로필" />
+          </div>
+          <div class="profile-info">
+            <p class="eyebrow">HELLO, I'M</p>
+            <h1>기록으로 성장하는 개발자, 보예</h1>
+            <p class="tagline">
+              보예 짱
+            </p>
+          </div>
+        </article>
+      </section>
+    </header>
 
     <main>
-      <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>
+          안녕하세요. 보예입니다.
+        </p>
+        <p>
+          학습 기록은
+          <a href="https://velog.io/@newboye/posts" target="_blank" rel="noreferrer">블로그</a>에
+          정리하고, 코드 실험은
+          <a href="https://github.com/boyekim" target="_blank" rel="noreferrer">GitHub</a>에
+          차곡차곡 남기는 편입니다. 다들 맞팔하시죠
+        </p>
       </section>
 
-      <!-- 기본 정보 -->
       <section class="content-section" id="info">
         <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
         <table class="info-table">
+          <caption class="sr-only">보예 기본 프로필 정보</caption>
           <tr>
-            <th>이름</th>
-            <td></td>
+            <th>닉네임</th>
+            <td>보예</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ENTP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>산책하며 음악 듣기, 영화 보기, 프렌즈 보기(6번 정주행함)</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>육회, 회, 초밥</td>
+          </tr>
+          <tr>
+            <th>요즘 관심사</th>
+            <td>재밌는거</td>
           </tr>
         </table>
       </section>
 
-      <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <h3 class="section-subtitle">보예는 어떻게 자랐는가</h3>
+        <p class="section-desc">
+          순서대로 졸업식의 보예, 행사 진행 보예, 생일때 보예, 미국에서의 보예, 발리에서의 보예, 요리하는 보예, 친구랑 강의실에 있는 보예, 우는 보예(이땐 진짜 이름이 보예였음), 미끄럼틀 보예(이때도 진짜 이름이 보예였음) 입니다.
+        </p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/boye_graduate.png" alt="보예 졸업" />
+          <img src="./images/boye_in_greedyconference.JPG" alt="보예 그리디콘" />
+          <img src="./images/boye_birthday.JPG" alt="보예 생일" />
+          <img src="./images/boye_in_us.png" alt="보예 미국" />
+          <img src="./images/boye_in_bali.png" alt="보예 발리" />
+          <img src="./images/boye_cooking.png" alt="요리하던 보예" />
+          <img src="./images/boye_in_classroom.JPG" alt="친구랑 강의실에 있는 보예" />
+          <img src="./images/boye_crying.JPG" alt="우는 보예" />
+          <img src="./images/boye_slide.JPG" alt="미끄럼틀 보예" />
         </div>
       </section>
 
-      <!-- 나를 울린 인생 작품 -->
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
-        </div>
+        <p class="section-desc">
+          영화의 미장센, 촬영 기법을 구경하는 걸 좋아합니다.
+        </p>
+        <ol class="works-list">
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <img src="./images/mood indigo.png" alt="미셸 공드리의 무드 인디고" />
+              </div>
+              <div class="work-info">
+                <h3>무드 인디고</h3>
+                <p>
+                  동화같은 과장된 몸짓, 왜곡된 원근법, 색으로 표현하는 감정선이 굉장히 흥미롭습니다. 연출이 독특하고 꿈꾸는 것 같은게 많아서 재밌습니다.
+                  개인적으로 미셸 공드리 감독의 연출을 굉장히 좋아합니다.
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="work-card">
+              <div class="work-thumbnail">
+                <img src="./images/mommy.png" alt="마미 포스터" />
+              </div>
+              <div class="work-info">
+                <h3>마미</h3>
+                <p>
+                  자비에 돌란 감독의 영화입니다. 화면비가 연출에 포함될 수 있다는게 흥미로운 영화입니다. 
+                  Oasis - Wonderwall을 사용해서 좋아하는 사람들이 많은데, 저는 개인적으로 마지막 장면에 삽입된 Lana Del Ray - Born to die 때문에 이 영화를 사랑하게 됐습니다.
+                  왜냐면 제가 원래부터 라나 델 레이 노래중에 가장 좋아하는 노래였는데, 여기서 완벽하게 쓰였습니다.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ol>
+        <article class="video-card">
+          <div class="video-copy">
+            <h3>Mood Indigo Official Trailer</h3>
+            <p>
+              미장센을 보는 재미가 뛰어납니다.
+            </p>
+          </div>
+          <iframe
+            src="https://www.youtube.com/embed/ESs9sE6yuxI"
+            title="무드 인디고 공식 트레일러"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
       </section>
 
-      <!-- TIL (Today I Learned) -->
       <section class="content-section" id="til">
         <h2>TIL</h2>
         <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
 
-        <!-- TIL 작성 폼 -->
         <form class="til-form" id="til-form">
           <div class="form-group">
             <label for="til-date">날짜</label>
@@ -116,11 +173,22 @@
           </div>
           <div class="form-group">
             <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
+            <input
+              type="text"
+              id="til-title"
+              name="title"
+              placeholder="학습 주제를 입력하세요"
+              required
+            />
           </div>
           <div class="form-group">
             <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
+            <textarea
+              id="til-content"
+              name="content"
+              placeholder="오늘 배운 내용을 정리해주세요"
+              required
+            ></textarea>
           </div>
           <div class="form-actions">
             <button type="submit">등록</button>
@@ -128,21 +196,39 @@
           </div>
         </form>
 
-        <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
           <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+            <time datetime="2026-03-19">2026-03-19</time>
+            <h3>시멘틱 태그로 페이지를 나누는 기준 잡기</h3>
+            <p>
+              그냥 <code>div</code>로 다 감싸는 것보다 <code>header</code>,
+              <code>nav</code>, <code>main</code>, <code>section</code>처럼
+              역할이 드러나는 태그를 쓰는 편이 훨씬 읽기 쉽다는 걸 체감했다.
+            </p>
+          </article>
+          <article class="til-item">
+            <time datetime="2026-03-19">2026-03-19</time>
+            <h3>갤러리에는 Grid, 카드 내부 정렬에는 Flex</h3>
+            <p>
+              이미지 9장을 같은 크기로 깔끔하게 놓을 때는 Grid가 편했고, 프로필
+              카드처럼 가로 정렬이 필요한 부분은 Flex가 더 직관적이었다.
+            </p>
+          </article>
+          <article class="til-item">
+            <time datetime="2026-03-19">2026-03-19</time>
+            <h3>TIL 폼 제출값을 바로 화면에 붙이기</h3>
+            <p>
+              <code>querySelector()</code>로 입력창을 잡고 submit 이벤트에서 값을
+              읽어 새 항목을 만들어 붙이니까, JavaScript가 화면을 바꾸는 흐름이
+              훨씬 선명하게 이해됐다.
+            </p>
           </article>
         </div>
       </section>
-
     </main>
 
     <footer>
-      <p>&copy; My Page</p>
+      <p>2026 BOYE.LOG | 오늘의 배움을 내일의 실력으로 연결하는 중</p>
     </footer>
   </body>
 </html>
