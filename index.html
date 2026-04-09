@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="./css/main.css" />
     <script src="./js/index.js" defer></script>
   </head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <body>
     <!-- 상단 내비게이션 -->
     <nav class="top-nav">
@@ -31,10 +32,11 @@
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
           <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="./images/profile.png" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>피온</h1>
+          <p class="tagline">어서오세요! 여기는 피온 제품 사양서 페이지입니다.</p>
         </div>
       </div>
     </section>
@@ -43,8 +45,21 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
+        <p>다중전공으로 인공지능학과 수업을 들었지만, 인공지능을 전혀 모르는 백엔드 지망생입니다!
+          <br/>
+          <br/>
+          
+          프로필 사진에는 구머링의 '초록이'를 넣어봤는데요, 초록이의 성격이 마치 제 속마음을 대변하는 것 같아서 선정했습니다.
+          <br/>
+          <br/>
+          링크드인에는 아직 아무것도 없으니, 미흡해도 실망하지 마세요!
+          
+        </p>
         <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <div id="social">
+          <a class="githubBtn smGlobalBtn" href="https://github.com/EveryPine"></a>
+          <a class="linkedinBtn smGlobalBtn" href="https://www.linkedin.com/in/%ED%98%84%EC%88%98-%EC%9E%84-b4a17827a/"></a>
+        </div>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +69,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>임현수</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ISTJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>헬스, 게임</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>회, 모든 면 및 고기 종류</td>
           </tr>
         </table>
       </section>
@@ -74,14 +89,18 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
-        <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+        <p class="section-desc">플레이한 게임들</p>
+        <div class="gallery-container">
+          <div class="item rect"><img src="./images/game_1.png" alt="클래시 오브 클랜" /></div>
+          <div class="item square"><img src="./images/game_2.png" alt="마인크래프트" /></div>
+          <div class="item square"><img src="./images/game_3.png" alt="카트라이더" /></div>
+          <div class="item rect"><img src="./images/game_4.png" alt="쿠키런" /></div>
+          <div class="item rect"><img src="./images/game_5.png" alt="젤다의 전설" /></div>
+          <div class="item square"><img src="./images/game_6.png" alt="포켓몬스터" /></div>
+          <div class="item square"><img src="./images/game_7.png" alt="오버워치" /></div>
+          <div class="item rect"><img src="./images/game_8.png" alt="냥코대전쟁" /></div>
+          <div class="item rect"><img src="./images/game_9.png" alt="문명6" /></div>
+          <div class="item square"><img src="./images/joystic.jpg" alt="문명6" /></div>
         </div>
       </section>
 
@@ -94,10 +113,24 @@
           <article class="work-card">
             <div class="work-thumbnail">
               <!-- 작품 이미지 -->
+               <img src = "./images/article_1.png" alt="가디언즈 오브 갤럭시: Volume 3 (2023)" />
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>가디언즈 오브 갤럭시: Volume 3 (2023)</h3>
+              <p>가디언즈 오브 갤럭시(이하 가오갤) 시리즈의 마지막 작품으로, 
+                치명상을 입은 로켓을 구하기 위해 멤버들이 그의 슬픈 과거를 
+                마주하고 하이 에볼루셔너리에 맞선다. </p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-thumbnail">
+               <img src = "./images/article_2.png" alt="" />
+              <!-- 작품 이미지 -->
+            </div>
+            <div class="work-info">
+              <h3>로키(드라마 시즌 2) (2023)</h3>
+              <p>파괴된 신성한 시간선과 붕괴하는 멀티버스(TVA)를 구하기 위해 로키가 시간 여행 부작용인 ‘타임슬립’을 겪으며, 
+                캉의 변종들과 맞서 시간선의 주관자가 되어 스스로를 희생, 새로운 시간의 신으로 거듭나게 된다.</p>
             </div>
           </article>
         </div>
@@ -131,11 +164,6 @@
         <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
         <div class="til-list" id="til-list">
           <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
         </div>
       </section>
 

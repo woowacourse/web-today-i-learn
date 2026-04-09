@@ -9,4 +9,16 @@ tilForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
   // TODO: 입력값을 가져와서 새 TIL 항목을 만들어 목록에 추가하세요
+  var date = document.getElementById("til-date").value;
+  var title = document.getElementById("til-title").value;
+  var content = document.getElementById("til-content").value; 
+
+  var newArticle = document.createElement("article");
+  newArticle.innerHTML = `
+  <article class="til-item">
+    <time>${date}</time>
+    <h3>${title}</h3>
+    <p>${content}</p>
+  </article>`;
+  tilList.appendChild(newArticle);
 });

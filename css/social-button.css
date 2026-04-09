@@ -1,0 +1,57 @@
+/* GitHub 버튼 스타일 */
+.githubBtn {
+    background: #333; /* 깃허브의 시그니처 다크 그레이 */
+}
+.githubBtn:before {
+    font-family: "FontAwesome";
+    content: "\f09b"; /* 깃허브 아이콘 코드 */
+}
+.githubBtn:hover {
+    color: #333;
+    background: #fff;
+}
+
+/* LinkedIn 버튼 스타일 (기존 코드 확인 후 수정/추가) */
+.linkedinBtn {
+    background: #0077B5; /* 링크드인 공식 브랜드 컬러 */
+}
+.linkedinBtn:before {
+    font-family: "FontAwesome";
+    content: "\f0e1"; /* 링크드인 아이콘 코드 */
+}
+.linkedinBtn:hover {
+    color: #0077B5;
+    background: #fff;
+}
+
+.smGlobalBtn {
+    display: inline-flex;       /* flex를 사용하면 중앙 정렬이 훨씬 쉽습니다 */
+    align-items: center;        /* 세로 중앙 정렬 */
+    justify-content: center;     /* 가로 중앙 정렬 */
+    position: relative;
+    cursor: pointer;
+    width: 40px;                /* 사진 크기에 맞춰 살짝 조절 */
+    height: 40px;
+    box-shadow: 0 2px 2px #999;
+    text-decoration: none;      /* 파란색 밑줄 제거 */
+    color: #fff !important;     /* 아이콘 색상을 흰색으로 강제 */
+    font-size: 20px;            /* 아이콘 크기 */
+    border-radius: 50%;         /* 완벽한 원형 */
+    margin-right: 8px;          /* 버튼 사이 간격 */
+    transition: all 0.3s ease;
+}
+
+/* 아이콘 폰트 자체의 스타일 설정 */
+.smGlobalBtn:before {
+    font-family: "FontAwesome";
+    display: block;
+}
+
+/* 마우스 올렸을 때 파란색 글씨 방지 */
+.smGlobalBtn:hover {
+    background: #fff;
+    /* hover 시 각 브랜드 컬러가 글자색이 되도록 아래 개별 설정 확인 */
+}
+
+.githubBtn:hover { color: #333 !important; }
+.linkedinBtn:hover { color: #0077B5 !important; }
