@@ -48,7 +48,7 @@
 ### JavaScript
 1. `document.getElementById()`와 `document.querySelector()`의 차이는 무엇인가?
 
-> > `getElementById`는 ID로 하나의 요소를 선택할 때 사용하고, `querySelector`는 CSS 선택자 방식으로 다양한 요소를 선택할 수 있어 더 유연하다.
+> `getElementById`는 ID로 하나의 요소를 선택할 때 사용하고, `querySelector`는 CSS 선택자 방식으로 다양한 요소를 선택할 수 있어 더 유연하다.
 
 2. 이벤트 리스너를 사용해서 "어떤 일이 일어났을 때 어떤 동작을 실행"하게 만들 수 있다. 자기소개 페이지에서 활용할 수 있는 이벤트에는 어떤 것들이 있을까?
 
