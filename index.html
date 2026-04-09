@@ -29,12 +29,13 @@
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
+          <img src="./images/profile.png" alt="프로필 사진">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
           <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>안톨리니</h1>
+          <p class="tagline">헝그리 안톨리니</p>
         </div>
       </div>
     </section>
@@ -43,7 +44,10 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
+        <p>안톨리니 입니다..</p>
+        <p>Javascript, Python 좋아합니다 ❤️</p>
+        <p>Django 라는 프레임워크를 좋아합니다 ❤️</p>
+        <p>치킨도 좋아합니다 🍗, 말차도 좋아합니다 🍵</p>
         <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
       </section>
 
@@ -54,19 +58,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>이시현</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>INFJ</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>OTT</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>몸에 안좋은거</td>
           </tr>
         </table>
       </section>
@@ -74,8 +78,17 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">나의 동물 가족 🥰</p>
         <div class="gallery-grid">
+          <img src="./images/kkang1.jpeg" alt="깡이1">
+          <img src="./images/kumu1.jpeg" alt="쿠무1">
+          <img src="./images/kkang2.jpeg" alt="깡이2">
+          <img src="./images/kumu2.jpeg" alt="쿠무2">
+          <img src="./images/kkang3.jpeg" alt="깡이3">
+          <img src="./images/kumu4.jpeg" alt="쿠무4">
+          <img src="./images/kkang4.jpeg" alt="깡이4">
+          <img src="./images/kumu5.jpeg" alt="쿠무5">
+          <img src="./images/kkang5.jpeg" alt="깡이5">
           <!-- TODO: 9장의 이미지를 배치하세요 -->
           <!--
           <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
@@ -93,11 +106,12 @@
           <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
           <article class="work-card">
             <div class="work-thumbnail">
+              <img src="images/XL.jpeg">
               <!-- 작품 이미지 -->
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>기묘한 이야기</h3>
+              <p>1980년대 미국 소도시 호킨스에서 한 소년이 실종되면서, 그의 친구들과 가족이 진실을 파헤치는 이야기. 수사 과정에서 초자연적 능력을 가진 소녀 일레븐과 평행 차원인 "거꾸로 세계"의 존재가 드러난다. 정부의 비밀 실험, 괴물, 그리고 평범한 아이들의 우정이 뒤엉키며 호킨스를 위협하는 어둠에 맞서는 이야기.</p>
             </div>
           </article>
         </div>
@@ -144,5 +158,14 @@
     <footer>
       <p>&copy; My Page</p>
     </footer>
+
+    <!-- 라이트박스 -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+      <button class="lightbox-close" id="lightbox-close" aria-label="닫기">&#x2715;</button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+    </div>
+
+    <!-- 스크롤 상단 이동 -->
+    <button id="scroll-top" aria-label="맨 위로">&#x2191;</button>
   </body>
 </html>
