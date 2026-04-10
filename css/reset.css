@@ -30,6 +30,7 @@ footer, header, hgroup, menu, nav, section {
 }
 
 body {
+  background-color: var(--hero-bg-color);
   line-height: 1;
 }
 
