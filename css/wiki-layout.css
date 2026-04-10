@@ -48,6 +48,9 @@
   align-items: center;
   gap: 32px;
   max-width: 600px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
 }
 
 .profile-image {
@@ -117,6 +120,23 @@ main {
   border-radius: 4px;
 }
 
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
 /* 인생 작품 카드 */
 .works-list {
   display: flex;
@@ -184,6 +204,11 @@ main {
 .til-item p {
   color: #666;
   line-height: 1.6;
+}
+
+#til-form {
+  margin-top: 20px;
+  outline: 1px solid var(--primary-color);
 }
 
 /* 방명록 */
