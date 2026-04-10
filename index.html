@@ -16,7 +16,7 @@
   <body>
     <!-- 상단 내비게이션 -->
     <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
+      <span class="nav-logo">주니 페이지</span>
       <ul class="nav-links">
         <li><a href="#about">자기소개</a></li>
         <li><a href="#gallery">갤러리</a></li>
@@ -29,12 +29,11 @@
     <section class="hero" id="about">
       <div class="profile-card">
         <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+          <img src="images/profile.png" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>주니</h1>
+          <p class="tagline">BE 8기</p>
         </div>
       </div>
     </section>
@@ -43,8 +42,9 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
+        <p>안녕하세요. 태초마을 주민 주니입니다!!</p>
         <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <a href="https://github.com/haeseonlee">깃허브</a>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +54,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>이해선</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>ISFP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>낮잠 자기</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>고기</td>
           </tr>
         </table>
       </section>
@@ -74,14 +74,17 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">행복 모음집</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+          <img src="./images/IMG_0480.png" alt="갤러리 이미지 1" />
+          <img src="./images/IMG_0843.png" alt="갤러리 이미지 2" />
+          <img src="./images/IMG_1116.png" alt="갤러리 이미지 3" />
+          <img src="./images/IMG_1386.png" alt="갤러리 이미지 4" />
+          <img src="./images/IMG_1860.png" alt="갤러리 이미지 5" />
+          <img src="./images/IMG_2132.png" alt="갤러리 이미지 6" />
+          <img src="./images/IMG_2204.png" alt="갤러리 이미지 7" />
+          <img src="./images/IMG_2246.png" alt="갤러리 이미지 8" />
+          <img src="./images/IMG_3784.png" alt="갤러리 이미지 9" />
         </div>
       </section>
 
@@ -89,15 +92,23 @@
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
         <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
           <article class="work-card">
             <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
+              <img src="images/movie1.png" alt="영화1">
             </div>
             <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
+              <h3>찰리와 초콜릿 공장</h3>
+              <p>전 세계에서 5개의 황금 티켓을 찾은 아이들이 윌리 웡카의 초콜릿 공장을 견학하는 과정에서, 각자의 결점이 드러나며 탈락해 가는 이야기</p>
+            </div>
+          </article>
+
+          <article class="work-card big-card">
+            <div class="work-thumbnail">
+              <iframe src="https://www.youtube.com/embed/yRzEradAxws" title="진격의 거인 예고편" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div class="work-info">
+              <h3>진격의 거인</h3>
+              <p>100여년 전, 갑자기 나타난 거인들에 의해 멸종 위기에 처한 인류는 살아남기 위해 50m의 거대한 벽을 쌓고 그 안에서 숨죽이며 살아가고 있었다. 그러던 어느 날, 초대형 거인의 등장으로 벽은 무너지고, 거인들이 벽 안으로 들어와 사람들을 잡아먹기 시작하는데...</p>
             </div>
           </article>
         </div>
@@ -135,6 +146,13 @@
             <time>2026-03-15</time>
             <h3>HTML 시멘틱 태그</h3>
             <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
+          </article>
+          <article class="til-item">
+            <time>2026-03-15</time>
+            <h3>네트워크 토폴로지</h3>
+            <p>버스형과 링형은 하나의 회선이나 원형으로 장치들을 연결하는 단순한 구조이지만, 연결 부위 한 곳만 고장 나도 전체 네트워크가 마비될 수 있는 위험이 있다.
+              반면 스타형은 중앙의 허브를 통해 각 장치를 독립적으로 연결하여 관리가 쉽고 안정성이 높기 때문에, 현재 우리 주변의 집이나 사무실 같은 소규모 네트워크(LAN)에서 가장 흔하게 사용된다.
+              마지막으로 메시형은 모든 장치를 그물망처럼 다중 경로로 촘촘하게 연결하여 특정 구간에 장애가 생겨도 즉시 우회할 수 있는 높은 신뢰성을 갖추고 있으며, 이는 거대한 인터넷 전체를 지탱하는 핵심 구조가 된다.</p>
           </article>
         </div>
       </section>

@@ -369,3 +369,32 @@ footer {
   --divider-color: #e8e8e8;
   --font-default-color: #333;
 }
+
+.work-card.big-card {
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* 2. 비디오 영역을 가로 100%로 꽉 채웁니다 */
+.work-card.big-card .work-thumbnail {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9; /* 비디오 황금 비율 */
+  border-radius: 0;
+}
+
+.work-card.big-card .work-thumbnail iframe {
+  width: 100%;
+  height: 100%;
+}
+
+/* 3. 텍스트 부분에만 여백을 줍니다 */
+.work-card.big-card .work-info {
+  padding: 24px;
+}
+
+.work-card.big-card h3 {
+  font-size: 1.5rem; /* 제목을 더 크게 */
+  color: var(--primary-dark);
+}
