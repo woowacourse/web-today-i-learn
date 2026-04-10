@@ -1,12 +1,48 @@
-// TODO: TIL 폼 등록 기능을 구현하세요
-// 1. 폼 요소와 목록 요소를 querySelector로 선택합니다.
-// 2. 폼의 submit 이벤트를 감지하여 새 TIL 항목을 목록에 추가합니다.
-
+// TIL 폼 등록 기능
 const tilForm = document.querySelector("#til-form");
 const tilList = document.querySelector("#til-list");
 
+// TIL 항목 생성 함수
+function createTilItem(date, title, content) {
+  const newItem = document.createElement("article");
+  newItem.className = "til-item";
+  newItem.innerHTML = `
+    <time>${date}</time>
+    <h3>${title}</h3>
+    <p>${content}</p>
+    <button class="delete-btn">삭제</button>
+  `;
+
+  // 삭제 버튼 이벤트
+  const deleteBtn = newItem.querySelector(".delete-btn");
+  deleteBtn.addEventListener("click", function () {
+    newItem.remove();
+  });
+
+  return newItem;
+}
+
+// 폼 제출 이벤트
 tilForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  // TODO: 입력값을 가져와서 새 TIL 항목을 만들어 목록에 추가하세요
+  const date = document.querySelector("#til-date").value;
+  const title = document.querySelector("#til-title").value;
+  const content = document.querySelector("#til-content").value;
+
+  const newItem = createTilItem(date, title, content);
+  tilList.prepend(newItem);
+
+  tilForm.reset();
+});
+
+// 기존 항목에도 삭제 기능 추가
+document.querySelectorAll(".til-item").forEach(function (item) {
+  const deleteBtn = document.createElement("button");
+  deleteBtn.className = "delete-btn";
+  deleteBtn.textContent = "삭제";
+  deleteBtn.addEventListener("click", function () {
+    item.remove();
+  });
+  item.appendChild(deleteBtn);
 });
