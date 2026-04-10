@@ -1,148 +1,693 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="initial-scale=1, width=device-width" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+  <!-- Open Graph 메타 태그 -->
+  <meta property="og:title" content="아이큐의 Today I Learn" />
+  <meta property="og:description" content="우아한테크코스 8기 백엔드 크루 아이큐의 개발 성장 기록. Java, OOP, TDD를 탐구합니다." />
+  <meta property="og:image" content="./images/og-image.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
 
-    <title>Today I Learn</title>
-    <link rel="stylesheet" href="./css/main.css" />
-    <script src="./js/index.js" defer></script>
-  </head>
-  <body>
-    <!-- 상단 내비게이션 -->
-    <nav class="top-nav">
-      <span class="nav-logo">My Page</span>
-      <ul class="nav-links">
-        <li><a href="#about">자기소개</a></li>
-        <li><a href="#gallery">갤러리</a></li>
-        <li><a href="#works">인생 작품</a></li>
-        <li><a href="#til">TIL</a></li>
-      </ul>
-    </nav>
+  <title>아이큐 | Today I Learn</title>
+  <link rel="stylesheet" href="./css/main.css" />
+  <script src="./js/index.js" defer></script>
+</head>
+<body>
 
-    <!-- 프로필 히어로 -->
-    <section class="hero" id="about">
-      <div class="profile-card">
-        <div class="profile-image">
-          <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+<!-- 상단 내비게이션 -->
+<nav class="top-nav" id="top-nav">
+  <span class="nav-logo">아이큐<span class="dot">·</span></span>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#about">자기소개</a></li>
+      <li><a href="#gallery">갤러리</a></li>
+      <li><a href="#works">인생 작품</a></li>
+      <li><a href="#til">TIL</a></li>
+    </ul>
+    <button id="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+  </div>
+</nav>
+
+<!-- 프로필 히어로 -->
+<section class="hero" id="about">
+  <div class="profile-card">
+    <div class="profile-image">
+      <img src="./images/profile.png" alt="아이큐 프로필 사진" />
+    </div>
+    <div class="profile-info">
+      <h1>아이큐</h1>
+      <span class="handle">@IQ / 한동희</span>
+      <p class="tagline">
+        근본을 이해할 때 가장 멀리 갈 수 있다고 믿는 백엔드 개발자.<br />
+        군 복무 중 독학한 양자역학이 나를 코드로 이끌었다.
+      </p>
+      <div class="profile-badges">
+        <span class="badge">🐥 우아한테크코스 8기</span>
+        <span class="badge">☕ Java</span>
+        <span class="badge">⚛️ 양자역학</span>
+        <span class="badge">🔢 알고리즘</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <!-- 자기소개 -->
+  <section class="content-section reveal" id="intro">
+    <div class="section-header">
+      <span class="section-num">01.</span>
+      <h2>자기소개</h2>
+    </div>
+    <p class="intro-text">
+      안녕하세요, 중앙대학교 소프트웨어학부 졸업예정자 <strong>한동희(아이큐)</strong>입니다.
+      현재 <a href="https://woowacourse.github.io/" target="_blank" rel="noopener noreferrer">우아한테크코스</a> 8기
+      백엔드 과정에서 Java와 OOP, TDD를 깊이 탐구하고 있습니다.
+    </p>
+    <p class="intro-text">
+      군 복무 중 독학으로 접한 양자역학은 단순한 물리학 공부를 넘어 "근본을 이해해야 한다"는 철학을 남겨주었습니다.
+      짐 배것의 <em>퀀텀스토리</em>와 하이젠베르크의 <em>부분과 전체</em>는 그 여정에서 인생을 바꿔준 책들입니다.
+      프로그래밍 대회(SCPC, ACPC) 경험을 통해 문제를 구조적으로 분해하는 사고방식을 길렀고,
+      이 두 가지가 지금 코드를 대하는 방식의 근간이 되었습니다.
+      암기보다는 원리를, 빠름보다는 깊이를 추구합니다.
+    </p>
+    <p class="intro-text">
+      기술 학습을 위해 <a href="https://github.com/dev-book-lab" target="_blank" rel="noopener noreferrer">dev-book-lab</a>
+      이라는 GitHub 오거나이제이션을 운영하며, Spring Core · Spring Data · Spring Boot · Spring MVC 시리즈와
+      JVM, Effective Java 등 200개 이상의 딥다이브 문서를 꾸준히 작성하고 있습니다.
+    </p>
+
+    <div class="link-group">
+      <a href="https://github.com/e9ua1" target="_blank" rel="noopener noreferrer" class="link-chip">
+        <span class="icon">🐙</span> GitHub
+      </a>
+      <a href="https://github.com/dev-book-lab" target="_blank" rel="noopener noreferrer" class="link-chip">
+        <span class="icon">📚</span> dev-book-lab
+      </a>
+      <a href="https://woowacourse.github.io/" target="_blank" rel="noopener noreferrer" class="link-chip">
+        <span class="icon">🐥</span> 우아한테크코스
+      </a>
+    </div>
+  </section>
+
+  <!-- 기본 정보 -->
+  <section class="content-section reveal" id="info">
+    <div class="section-header">
+      <span class="section-num">02.</span>
+      <h2>기본 정보</h2>
+    </div>
+    <table class="info-table">
+      <tbody>
+      <tr>
+        <th scope="row">이름</th>
+        <td>한동희</td>
+      </tr>
+      <tr>
+        <th scope="row">소속</th>
+        <td>중앙대학교 소프트웨어학부 / 우아한테크코스 8기</td>
+      </tr>
+      <tr>
+        <th scope="row">MBTI</th>
+        <td>INTP</td>
+      </tr>
+      <tr>
+        <th scope="row">관심사</th>
+        <td>양자역학 · 알고리즘 · 강화학습</td>
+      </tr>
+      <tr>
+        <th scope="row">취미</th>
+        <td>알고리즘 문제 풀기, 물리학·고전 문학 서적 읽기, 주짓수, 노래방 가서 붐뱁 부르기</td>
+      </tr>
+      <tr>
+        <th scope="row">좋아하는 음식</th>
+        <td>치킨 🍗</td>
+      </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 나만의 갤러리 -->
+  <section class="content-section reveal" id="gallery">
+    <div class="section-header">
+      <span class="section-num">03.</span>
+      <h2>나만의 갤러리</h2>
+    </div>
+    <p class="section-desc">나를 설레게 하는 수학·물리학 개념들 — 아름다운 방정식과 구조들</p>
+    <div class="gallery-grid">
+      <!-- 1. 파동함수 -->
+      <svg class="gallery-item" role="img" aria-label="파동함수와 확률 분포 — 슈뢰딩거 방정식의 해" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0d1f14"/>
+        <defs><linearGradient id="wf" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#4a7c59" stop-opacity="0"/><stop offset="50%" stop-color="#7fb89a" stop-opacity="1"/><stop offset="100%" stop-color="#4a7c59" stop-opacity="0"/></linearGradient></defs>
+        <path d="M30 200 Q60 196 80 192 Q105 182 122 162 Q138 140 148 118 Q152 106 155 96 Q158 106 162 118 Q172 140 188 162 Q205 182 230 192 Q250 196 270 200" stroke="url(#wf)" stroke-width="2.5" fill="none"/>
+        <path d="M30 200 Q60 196 80 192 Q105 182 122 162 Q138 140 148 118 Q152 106 155 96 Q158 106 162 118 Q172 140 188 162 Q205 182 230 192 Q250 196 270 200 L270 200 L30 200Z" fill="rgba(74,124,89,0.12)"/>
+        <line x1="30" y1="200" x2="270" y2="200" stroke="#2d5a3d" stroke-width="1"/>
+        <line x1="150" y1="50" x2="150" y2="210" stroke="#2d5a3d" stroke-width="1" stroke-dasharray="4,4"/>
+        <circle cx="152" cy="96" r="4" fill="#a0d4b8"/>
+        <text x="150" y="80" font-family="serif" font-size="18" fill="#7fb89a" text-anchor="middle">ψ(x)</text>
+        <text x="150" y="268" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">파동함수 확률 분포</text>
+      </svg>
+
+      <!-- 2. 이중 슬릿 -->
+      <svg class="gallery-item" role="img" aria-label="이중 슬릿 실험 — 빛의 간섭 패턴" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0a1810"/>
+        <circle cx="120" cy="150" r="25"  fill="none" stroke="#4a7c59" stroke-width="1.2" opacity="0.8"/>
+        <circle cx="120" cy="150" r="50"  fill="none" stroke="#4a7c59" stroke-width="1.2" opacity="0.65"/>
+        <circle cx="120" cy="150" r="75"  fill="none" stroke="#4a7c59" stroke-width="1.2" opacity="0.5"/>
+        <circle cx="120" cy="150" r="100" fill="none" stroke="#4a7c59" stroke-width="1.2" opacity="0.35"/>
+        <circle cx="120" cy="150" r="130" fill="none" stroke="#4a7c59" stroke-width="1.2" opacity="0.2"/>
+        <circle cx="180" cy="150" r="25"  fill="none" stroke="#7fb89a" stroke-width="1.2" opacity="0.8"/>
+        <circle cx="180" cy="150" r="50"  fill="none" stroke="#7fb89a" stroke-width="1.2" opacity="0.65"/>
+        <circle cx="180" cy="150" r="75"  fill="none" stroke="#7fb89a" stroke-width="1.2" opacity="0.5"/>
+        <circle cx="180" cy="150" r="100" fill="none" stroke="#7fb89a" stroke-width="1.2" opacity="0.35"/>
+        <circle cx="180" cy="150" r="130" fill="none" stroke="#7fb89a" stroke-width="1.2" opacity="0.2"/>
+        <circle cx="120" cy="150" r="5" fill="#a0d4b8"/>
+        <circle cx="180" cy="150" r="5" fill="#a0d4b8"/>
+        <text x="150" y="285" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">이중 슬릿 간섭 패턴</text>
+      </svg>
+
+      <!-- 3. 피보나치 나선 -->
+      <svg class="gallery-item" role="img" aria-label="피보나치 나선 — 자연 속 황금비" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0f1d13"/>
+        <defs><linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a0d4b8"/><stop offset="100%" stop-color="#2d5a3d"/></linearGradient></defs>
+        <rect x="115" y="115" width="70" height="70" fill="none" stroke="#2d5a3d" stroke-width="1"/>
+        <rect x="115" y="72"  width="43" height="43" fill="none" stroke="#2d5a3d" stroke-width="1"/>
+        <rect x="158" y="72"  width="70" height="70" fill="none" stroke="#2d5a3d" stroke-width="1"/>
+        <rect x="115" y="185" width="113" height="43" fill="none" stroke="#2d5a3d" stroke-width="1"/>
+        <rect x="36"  y="72"  width="79"  height="156" fill="none" stroke="#2d5a3d" stroke-width="1"/>
+        <path d="M185 150 A70 70 0 0 0 150 115 A43 43 0 0 0 115 150 A43 43 0 0 0 150 185 A43 43 0 0 0 185 185 A79 79 0 0 0 228 72 A156 156 0 0 0 36 150" fill="none" stroke="url(#sg)" stroke-width="2" stroke-linecap="round"/>
+        <text x="150" y="30" font-family="serif" font-size="18" fill="#7fb89a" text-anchor="middle">φ = 1.618…</text>
+        <text x="150" y="280" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">피보나치 나선 · 황금비</text>
+      </svg>
+
+      <!-- 4. BST -->
+      <svg class="gallery-item" role="img" aria-label="이진 탐색 트리 — 알고리즘의 구조적 아름다움" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0d1f14"/>
+        <line x1="150" y1="50"  x2="90"  y2="105" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="150" y1="50"  x2="210" y2="105" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="90"  y1="115" x2="55"  y2="165" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="90"  y1="115" x2="125" y2="165" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="210" y1="115" x2="178" y2="165" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="210" y1="115" x2="245" y2="165" stroke="#2d5a3d" stroke-width="1.5"/>
+        <circle cx="150" cy="42"  r="18" fill="#2d5a3d" stroke="#7fb89a" stroke-width="1.5"/>
+        <text x="150" y="48"  font-family="monospace" font-size="14" fill="#a0d4b8" text-anchor="middle">8</text>
+        <circle cx="90"  cy="108" r="16" fill="#1a3020" stroke="#6aad80" stroke-width="1.5"/>
+        <text x="90"  y="113" font-family="monospace" font-size="13" fill="#a0d4b8" text-anchor="middle">3</text>
+        <circle cx="210" cy="108" r="16" fill="#1a3020" stroke="#6aad80" stroke-width="1.5"/>
+        <text x="210" y="113" font-family="monospace" font-size="12" fill="#a0d4b8" text-anchor="middle">12</text>
+        <circle cx="55"  cy="168" r="14" fill="#111" stroke="#4a7c59" stroke-width="1.5"/>
+        <text x="55"  y="173" font-family="monospace" font-size="12" fill="#7fb89a" text-anchor="middle">1</text>
+        <circle cx="125" cy="168" r="14" fill="#111" stroke="#4a7c59" stroke-width="1.5"/>
+        <text x="125" y="173" font-family="monospace" font-size="12" fill="#7fb89a" text-anchor="middle">6</text>
+        <circle cx="178" cy="168" r="14" fill="#111" stroke="#4a7c59" stroke-width="1.5"/>
+        <text x="178" y="173" font-family="monospace" font-size="12" fill="#7fb89a" text-anchor="middle">9</text>
+        <circle cx="245" cy="168" r="14" fill="#111" stroke="#4a7c59" stroke-width="1.5"/>
+        <text x="245" y="173" font-family="monospace" font-size="12" fill="#7fb89a" text-anchor="middle">15</text>
+        <text x="150" y="220" font-family="monospace" font-size="14" fill="#6aad80" text-anchor="middle">O(log n)</text>
+        <text x="150" y="270" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">이진 탐색 트리</text>
+      </svg>
+
+      <!-- 5. 오일러 항등식 -->
+      <svg class="gallery-item" role="img" aria-label="오일러 항등식 e^(iπ)+1=0 — 수학에서 가장 아름다운 방정식" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#080f0a"/>
+        <defs><radialGradient id="eg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#4a7c59" stop-opacity="0.25"/><stop offset="100%" stop-color="#4a7c59" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="150" cy="150" r="120" fill="url(#eg)"/>
+        <circle cx="150" cy="150" r="90"  fill="none" stroke="#1a3020" stroke-width="1.5"/>
+        <line x1="45"  y1="150" x2="255" y2="150" stroke="#2d5a3d" stroke-width="1" stroke-dasharray="4,4"/>
+        <line x1="150" y1="45"  x2="150" y2="255" stroke="#2d5a3d" stroke-width="1" stroke-dasharray="4,4"/>
+        <circle cx="60" cy="150" r="7" fill="#7fb89a"/>
+        <line x1="150" y1="150" x2="60" y2="150" stroke="#6aad80" stroke-width="2"/>
+        <path d="M240 150 A90 90 0 0 0 60 150" fill="none" stroke="#4a7c59" stroke-width="1.5" stroke-dasharray="5,3"/>
+        <text x="150" y="43"  font-family="serif" font-size="13" fill="#4a7c59" text-anchor="middle">π</text>
+        <text x="150" y="185" font-family="serif" font-size="32" fill="#a0d4b8" text-anchor="middle" font-style="italic">e</text>
+        <text x="165" y="168" font-family="serif" font-size="15" fill="#7fb89a">iπ</text>
+        <text x="190" y="185" font-family="serif" font-size="28" fill="#a0d4b8" text-anchor="middle">+1=0</text>
+        <text x="150" y="275" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">오일러 항등식</text>
+      </svg>
+
+      <!-- 6. 양자 회로 -->
+      <svg class="gallery-item" role="img" aria-label="양자 회로 다이어그램 — 큐비트의 얽힘" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0a1810"/>
+        <text x="28" y="90"  font-family="monospace" font-size="12" fill="#6aad80">q₀</text>
+        <text x="28" y="145" font-family="monospace" font-size="12" fill="#6aad80">q₁</text>
+        <text x="28" y="200" font-family="monospace" font-size="12" fill="#6aad80">q₂</text>
+        <line x1="52" y1="85"  x2="270" y2="85"  stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="52" y1="140" x2="270" y2="140" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="52" y1="195" x2="270" y2="195" stroke="#2d5a3d" stroke-width="1.5"/>
+        <rect x="58" y="70"  width="30" height="28" rx="4" fill="#1a3020" stroke="#7fb89a" stroke-width="1.5"/>
+        <text x="73" y="89"  font-family="monospace" font-size="14" fill="#a0d4b8" text-anchor="middle" font-weight="bold">H</text>
+        <rect x="58" y="125" width="30" height="28" rx="4" fill="#1a3020" stroke="#7fb89a" stroke-width="1.5"/>
+        <text x="73" y="144" font-family="monospace" font-size="14" fill="#a0d4b8" text-anchor="middle" font-weight="bold">H</text>
+        <rect x="58" y="180" width="30" height="28" rx="4" fill="#1a3020" stroke="#6aad80" stroke-width="1.5"/>
+        <text x="73" y="199" font-family="monospace" font-size="14" fill="#a0d4b8" text-anchor="middle" font-weight="bold">X</text>
+        <circle cx="130" cy="85"  r="5" fill="#7fb89a"/>
+        <circle cx="130" cy="140" r="11" fill="none" stroke="#7fb89a" stroke-width="1.8"/>
+        <line x1="130" y1="85"  x2="130" y2="129" stroke="#7fb89a" stroke-width="1.5"/>
+        <line x1="130" y1="129" x2="130" y2="151" stroke="#7fb89a" stroke-width="1.5"/>
+        <line x1="119" y1="140" x2="141" y2="140" stroke="#7fb89a" stroke-width="1.5"/>
+        <circle cx="190" cy="140" r="5" fill="#6aad80"/>
+        <circle cx="190" cy="195" r="11" fill="none" stroke="#6aad80" stroke-width="1.8"/>
+        <line x1="190" y1="140" x2="190" y2="184" stroke="#6aad80" stroke-width="1.5"/>
+        <line x1="190" y1="184" x2="190" y2="206" stroke="#6aad80" stroke-width="1.5"/>
+        <line x1="179" y1="195" x2="201" y2="195" stroke="#6aad80" stroke-width="1.5"/>
+        <text x="150" y="248" font-family="monospace" font-size="11" fill="#4a7c59" text-anchor="middle">|Φ⁺⟩ = (|00⟩+|11⟩)/√2</text>
+        <text x="150" y="272" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">양자 회로 · 벨 상태</text>
+      </svg>
+
+      <!-- 7. 조화 진동자 -->
+      <svg class="gallery-item" role="img" aria-label="조화 진동자 위상 공간" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0a1810"/>
+        <defs><linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a0d4b8" stop-opacity="0.9"/><stop offset="100%" stop-color="#2d5a3d" stop-opacity="0.9"/></linearGradient></defs>
+        <line x1="40"  y1="150" x2="260" y2="150" stroke="#2d5a3d" stroke-width="1.5"/>
+        <line x1="150" y1="40"  x2="150" y2="260" stroke="#2d5a3d" stroke-width="1.5"/>
+        <text x="265" y="154" font-family="serif" font-size="13" fill="#4a7c59">x</text>
+        <text x="146" y="34"  font-family="serif" font-size="13" fill="#4a7c59">p</text>
+        <ellipse cx="150" cy="150" rx="24"  ry="20"  fill="none" stroke="#a0d4b8" stroke-width="1.5" opacity="0.9"/>
+        <ellipse cx="150" cy="150" rx="45"  ry="37"  fill="none" stroke="#7fb89a" stroke-width="1.5" opacity="0.75"/>
+        <ellipse cx="150" cy="150" rx="66"  ry="55"  fill="none" stroke="#6aad80" stroke-width="1.5" opacity="0.6"/>
+        <ellipse cx="150" cy="150" rx="88"  ry="73"  fill="none" stroke="#4a7c59" stroke-width="1.5" opacity="0.45"/>
+        <ellipse cx="150" cy="150" rx="105" ry="88"  fill="none" stroke="url(#og)" stroke-width="2" opacity="0.35"/>
+        <text x="55"  y="108" font-family="serif" font-size="11" fill="#4a7c59" opacity="0.7">E₄</text>
+        <text x="72"  y="122" font-family="serif" font-size="11" fill="#4a7c59" opacity="0.7">E₃</text>
+        <text x="89"  y="135" font-family="serif" font-size="11" fill="#6aad80">E₂</text>
+        <text x="103" y="146" font-family="serif" font-size="11" fill="#7fb89a">E₁</text>
+        <text x="150" y="278" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">조화 진동자 위상 공간</text>
+      </svg>
+
+      <!-- 8. 퀵소트 -->
+      <svg class="gallery-item" role="img" aria-label="퀵소트 분할 정복 시각화" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0d1f14"/>
+        <text x="150" y="28" font-family="monospace" font-size="13" fill="#7fb89a" text-anchor="middle">Quick Sort</text>
+        <!-- unsorted bars -->
+        <rect x="22"  y="55" width="22" height="28" rx="2" fill="#2d5a3d"/>
+        <rect x="48"  y="44" width="22" height="39" rx="2" fill="#2d5a3d"/>
+        <rect x="74"  y="34" width="22" height="49" rx="2" fill="#7fb89a"/>
+        <rect x="100" y="60" width="22" height="23" rx="2" fill="#2d5a3d"/>
+        <rect x="126" y="27" width="22" height="56" rx="2" fill="#2d5a3d"/>
+        <rect x="152" y="65" width="22" height="18" rx="2" fill="#2d5a3d"/>
+        <rect x="178" y="50" width="22" height="33" rx="2" fill="#2d5a3d"/>
+        <rect x="204" y="40" width="22" height="43" rx="2" fill="#2d5a3d"/>
+        <rect x="230" y="55" width="22" height="28" rx="2" fill="#2d5a3d"/>
+        <text x="150" y="108" font-family="monospace" font-size="10" fill="#4a7c59" text-anchor="middle">pivot=8 ↓ partition</text>
+        <!-- partitioned bars -->
+        <rect x="22"  y="150" width="22" height="28" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="48"  y="139" width="22" height="39" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="74"  y="155" width="22" height="23" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="100" y="160" width="22" height="18" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="126" y="150" width="22" height="28" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="152" y="145" width="22" height="33" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="178" y="150" width="22" height="28" rx="2" fill="#1a3020" stroke="#4a7c59" stroke-width="1"/>
+        <rect x="204" y="128" width="22" height="50" rx="2" fill="#7fb89a"/>
+        <rect x="230" y="122" width="22" height="56" rx="2" fill="#1a3020" stroke="#2d5a3d" stroke-width="1"/>
+        <text x="150" y="218" font-family="monospace" font-size="10" fill="#4a7c59" text-anchor="middle">sorted ↓</text>
+        <!-- sorted bars -->
+        <rect x="22"  y="280" width="22" height="8"  rx="2" fill="#6aad80"/>
+        <rect x="48"  y="274" width="22" height="14" rx="2" fill="#6aad80"/>
+        <rect x="74"  y="267" width="22" height="21" rx="2" fill="#6aad80"/>
+        <rect x="100" y="260" width="22" height="28" rx="2" fill="#6aad80"/>
+        <rect x="126" y="253" width="22" height="35" rx="2" fill="#6aad80"/>
+        <rect x="152" y="246" width="22" height="42" rx="2" fill="#6aad80"/>
+        <rect x="178" y="238" width="22" height="50" rx="2" fill="#6aad80"/>
+        <rect x="204" y="230" width="22" height="58" rx="2" fill="#7fb89a"/>
+        <rect x="230" y="222" width="22" height="66" rx="2" fill="#a0d4b8"/>
+      </svg>
+
+      <!-- 9. 시에르핀스키 -->
+      <svg class="gallery-item" role="img" aria-label="시에르핀스키 삼각형 — 프랙탈 구조" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="300" fill="#0a1810"/>
+        <defs><linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a0d4b8"/><stop offset="100%" stop-color="#2d5a3d"/></linearGradient></defs>
+        <!-- Level 3 Sierpinski - filled triangles -->
+        <!-- Outer outline -->
+        <polygon points="150,28 18,258 282,258" fill="none" stroke="url(#fg)" stroke-width="2" opacity="0.8"/>
+        <!-- Removed middles (background colour = "holes") -->
+        <polygon points="150,28  84,143 216,143" fill="#0a1810"/>
+        <polygon points="84,143  18,258 150,258" fill="#0a1810"/>
+        <polygon points="216,143 150,258 282,258" fill="#0a1810"/>
+        <!-- Sub triangles visible edges -->
+        <polygon points="150,28  84,143 216,143" fill="none" stroke="#2d5a3d" stroke-width="1" opacity="0.7"/>
+        <polygon points="84,143  18,258 150,258" fill="none" stroke="#2d5a3d" stroke-width="1" opacity="0.7"/>
+        <polygon points="216,143 150,258 282,258" fill="none" stroke="#2d5a3d" stroke-width="1" opacity="0.7"/>
+        <!-- Level 2 holes -->
+        <polygon points="150,28  117,85 183,85"   fill="#0a1810"/>
+        <polygon points="84,143  51,200 117,200"  fill="#0a1810"/>
+        <polygon points="216,143 183,200 249,200" fill="#0a1810"/>
+        <!-- Level 2 outlines -->
+        <polygon points="150,28  117,85 183,85"   fill="none" stroke="#4a7c59" stroke-width="1" opacity="0.6"/>
+        <polygon points="84,143  51,200 117,200"  fill="none" stroke="#4a7c59" stroke-width="1" opacity="0.6"/>
+        <polygon points="216,143 183,200 249,200" fill="none" stroke="#4a7c59" stroke-width="1" opacity="0.6"/>
+        <text x="150" y="288" font-family="sans-serif" font-size="11" fill="#4a7c59" text-anchor="middle">시에르핀스키 삼각형 · 프랙탈</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 나를 울린 인생 작품 -->
+  <section class="content-section reveal" id="works">
+    <div class="section-header">
+      <span class="section-num">04.</span>
+      <h2>나를 울린 인생 작품</h2>
+    </div>
+    <p class="section-desc">세계를 바라보는 눈을 바꿔준 작품들.</p>
+
+    <div class="works-list">
+
+      <!-- 인생 책 1: 노르웨이의 숲 -->
+      <article class="work-card">
+        <div class="work-thumbnail">
+          <img src="./images/work-norwegian.png" alt="무라카미 하루키 노르웨이의 숲 책 표지" />
         </div>
-        <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+        <div class="work-info">
+          <span class="work-tag">📖 인생 책</span>
+          <h3>노르웨이의 숲</h3>
+          <p class="work-author">무라카미 하루키 · 1987</p>
+          <p>
+            처음 읽었을 때 이게 왜 이렇게 슬픈지 이유를 몰랐다.
+            나중에 다시 읽었을 때 비로소 알았다 — 상실이 어떤 모양인지를.
+            화려한 사건 없이도 이토록 묵직하게 남는 소설이 있다는 것,
+            그리고 문장 하나하나가 이렇게 오래 기억될 수 있다는 것을 알게 해준 책.
+            읽고 나서 한동안 말이 없어졌다.
+          </p>
+        </div>
+      </article>
+
+      <!-- 인생 책 2 & 3: 해변의 카프카 -->
+      <article class="work-card">
+        <div class="work-thumbnail">
+          <img src="./images/work-kafka1.png" alt="무라카미 하루키 해변의 카프카 상권 표지" />
+        </div>
+        <div class="work-info">
+          <span class="work-tag">📖 인생 책</span>
+          <h3>해변의 카프카 (상·하)</h3>
+          <p class="work-author">무라카미 하루키 · 2002</p>
+          <p>
+            두 개의 이야기가 나란히 흘러가다 결국 하나로 만나는 구조가 인상적이었다.
+            "운명이란 저항할 수 없는 것인가, 아니면 선택하는 것인가"를
+            15살 소년이 온몸으로 묻는 이야기. 논리로 설명되지 않는 것들이
+            이야기 안에서는 자연스럽게 존재한다는 걸 처음으로 받아들이게 해준 소설.
+            읽는 내내 꿈속에 있는 것 같았다.
+          </p>
+        </div>
+      </article>
+
+      <!-- 인생 책 4: 퀀텀스토리 -->
+      <article class="work-card">
+        <div class="work-thumbnail">
+          <img src="./images/work-quantum.png" alt="짐 배것 퀀텀스토리 책 표지" />
+        </div>
+        <div class="work-info">
+          <span class="work-tag">📖 인생 책</span>
+          <h3>퀀텀스토리</h3>
+          <p class="work-author">짐 배것 (Jim Baggott) · 2012</p>
+          <p>
+            군 복무 중 독학으로 양자역학을 파고들던 시절, 가장 깊이 읽은 책.
+            플랑크의 양자 가설부터 현대 입자물리학까지, 100년의 역사를
+            결정적 순간들로 엮어낸 방식이 압도적이었다.
+            물리학이 단순한 수식 암기가 아니라 치열한 인간의 탐구 과정이라는 것,
+            그리고 "왜 그렇게 되는가"를 끝까지 묻는 태도가 얼마나 중요한지를
+            이 책에서 배웠다. 지금도 어려운 개념을 만나면 이 책의 접근법을 떠올린다.
+          </p>
+        </div>
+      </article>
+
+      <!-- 인생 영화: 인터스텔라 (YouTube iframe) -->
+      <article class="work-card has-video">
+        <div class="work-media">
+          <iframe
+              src="https://www.youtube.com/embed/zSWdZVtXT7E"
+              title="인터스텔라 공식 예고편"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+          ></iframe>
+        </div>
+        <div class="work-bottom">
+          <div class="work-thumbnail">
+            <img src="./images/work-interstellar.svg" alt="인터스텔라 영화 포스터 그래픽" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">🎬 인생 영화</span>
+            <h3>인터스텔라</h3>
+            <p class="work-author">Christopher Nolan · 2014</p>
+            <p>
+              블랙홀, 웜홀, 시간 팽창… 영화를 보며 물리학 개념들이
+              실제 우주에서 어떻게 작동할지 상상하던 밤을 잊을 수 없다.
+              킵 손(Kip Thorne)의 일반상대성이론이 영화 속 시각화로
+              구현되는 장면은 지금도 경이롭다. 우주의 규모 앞에서
+              겸손해지고, 동시에 그 규모를 이해하려는 인간의 노력에
+              뭉클해지는 작품.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 인생 드라마 1: 미스터 션샤인 -->
+      <article class="work-card has-video">
+        <div class="work-media">
+          <!-- tvN 공식 채널에서 '미스터 션샤인 예고편' 검색 후 영상 URL의 ?v= 뒤 ID로 교체하세요 -->
+          <iframe
+              src="https://www.youtube.com/embed/5uEVbzD_Ta4"
+              title="미스터 션샤인 공식 예고편"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+          ></iframe>
+        </div>
+        <div class="work-bottom">
+          <div class="work-thumbnail">
+            <img src="./images/work-mrsunshine.svg" alt="미스터 션샤인 드라마 포스터" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">📺 인생 드라마</span>
+            <h3>미스터 션샤인</h3>
+            <p class="work-author">tvN · 김은숙 · 2018</p>
+            <p>
+              구한말이라는 시대 배경 위에 개인의 신념, 사랑, 나라를 향한 마음이
+              촘촘하게 엮인 작품. 유진 초이라는 인물이 "나는 조선 사람인가"를
+              끝까지 물어가는 여정이 인상 깊었다. 어떤 근본에 서야 하는지를
+              고민하게 만드는 드라마. 마지막 장면은 아직도 선명하다.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 인생 드라마 2: 나의 아저씨 -->
+      <article class="work-card has-video">
+        <div class="work-media">
+          <!-- tvN 공식 채널에서 '나의 아저씨 예고편' 검색 후 영상 URL의 ?v= 뒤 ID로 교체하세요 -->
+          <iframe
+              src="https://www.youtube.com/embed/5a-tqIQc8RM"
+              title="나의 아저씨 공식 예고편"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+          ></iframe>
+        </div>
+        <div class="work-bottom">
+          <div class="work-thumbnail">
+            <img src="./images/work-mymister.svg" alt="나의 아저씨 드라마 포스터" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">📺 인생 드라마</span>
+            <h3>나의 아저씨</h3>
+            <p class="work-author">tvN · 박해영 · 2018</p>
+            <p>
+              말수가 적고 서로의 무게를 그냥 옆에서 견뎌주는 두 사람의 이야기.
+              화려하지 않지만 묵직하게 남는 드라마. 인간이 서로에게 줄 수 있는
+              가장 조용한 위로가 무엇인지 알게 해준 작품이다.
+              어른이 된다는 것의 무게와 그 안에서도 버텨내는 사람들에 대해
+              오래 생각하게 됐다.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 인생 곡 1: 씨잼 신기루 -->
+      <article class="work-card has-video">
+        <div class="work-media">
+          <iframe
+              src="https://www.youtube.com/embed/nySPIsc7Aiw"
+              title="씨잼 - 신기루 MV"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+          ></iframe>
+        </div>
+        <div class="work-bottom">
+          <div class="work-thumbnail">
+            <img src="./images/work-music.svg" alt="씨잼 신기루 앨범 커버 그래픽" />
+          </div>
+          <div class="work-info">
+            <span class="work-tag">🎵 인생 노래</span>
+            <h3>신기루</h3>
+            <p class="work-author">씨잼 (C JAMM) · 2017</p>
+            <p>
+              우테코 입과 전날 밤, 잠이 안 와서 혼자 듣다가 멍하니 한참을 앉아 있었던 노래.
+              "가까이 있는 것 같아도 절대 닿을 수 없는 신기루처럼" —
+              지금 막 잡힐 것 같은 코드 설계의 감각이 항상 한 발짝 앞에 있는 느낌이 오버랩됐다.
+              붐뱁 특유의 무게감이 좋고, 씨잼의 플로우가 생각을 비워주는 데 좋아서
+              막히는 문제를 잠시 내려놓을 때 가장 먼저 꺼내는 곡.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 인생 곡 2: Sondia 어른 -->
+      <article class="work-card has-video">
+        <div class="work-media">
+          <iframe
+              src="https://www.youtube.com/embed/iqe220lkJzc"
+              title="Sondia - 어른 (나의 아저씨 OST)"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+          ></iframe>
+        </div>
+        <div class="work-bottom">
+          <div class="work-thumbnail">
+            <svg role="img" aria-label="Sondia 어른 앨범 커버" viewBox="0 0 140 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+              <defs>
+                <linearGradient id="adbg" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#0e0c08"/>
+                  <stop offset="100%" stop-color="#1a1408"/>
+                </linearGradient>
+                <filter id="adfg"><feGaussianBlur stdDeviation="3"/></filter>
+              </defs>
+              <rect width="140" height="180" fill="url(#adbg)"/>
+              <!-- 창문 프레임 -->
+              <rect x="10" y="20" width="120" height="90" rx="3" fill="#080808"/>
+              <rect x="10" y="20" width="120" height="90" rx="3" fill="none" stroke="#2a2010" stroke-width="2"/>
+              <!-- 창밖 불빛 흔적 -->
+              <line x1="18" y1="45" x2="58"  y2="45" stroke="#c8a040" stroke-width="1" opacity="0.2"/>
+              <line x1="22" y1="55" x2="70"  y2="55" stroke="#c8a040" stroke-width="1" opacity="0.15"/>
+              <line x1="80" y1="40" x2="125" y2="40" stroke="#c8a040" stroke-width="1" opacity="0.18"/>
+              <line x1="85" y1="62" x2="128" y2="62" stroke="#c8a040" stroke-width="1" opacity="0.14"/>
+              <!-- 인물 실루엣 -->
+              <ellipse cx="70" cy="78" rx="10" ry="11" fill="#1a1208" opacity="0.85"/>
+              <rect x="62" y="88" width="16" height="20" rx="3" fill="#1a1208" opacity="0.8"/>
+              <!-- 구분선 -->
+              <line x1="15" y1="125" x2="125" y2="125" stroke="#3a2a10" stroke-width="0.8" opacity="0.5"/>
+              <!-- 타이틀 -->
+              <text x="70" y="146" font-family="sans-serif" font-size="20" font-weight="700" fill="#c8a040" text-anchor="middle">어른</text>
+              <text x="70" y="162" font-family="sans-serif" font-size="8"  fill="#7a6020" text-anchor="middle" letter-spacing="2">Sondia</text>
+              <text x="70" y="174" font-family="sans-serif" font-size="7"  fill="#4a3a10" text-anchor="middle">나의 아저씨 OST</text>
+            </svg>
+          </div>
+          <div class="work-info">
+            <span class="work-tag">🎵 인생 노래</span>
+            <h3>어른</h3>
+            <p class="work-author">Sondia · 나의 아저씨 OST · 2018</p>
+            <p>
+              나의 아저씨를 보다가 처음 들었는데 드라마가 끝난 뒤에도 한동안 이 노래만 들었다.
+              잔잔하지만 긁히는 무언가가 있다. 어른이 된다는 게 무엇인지,
+              버티는 것도 용기라는 것을 조용히 일깨워주는 곡.
+              코드가 잘 안 풀리는 날, 신기루 대신 이 노래를 틀면 마음이 가라앉는다.
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- TIL (Today I Learned) -->
+  <section class="content-section reveal" id="til">
+    <div class="section-header">
+      <span class="section-num">05.</span>
+      <h2>TIL</h2>
+    </div>
+    <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다. 작은 발견도 놓치지 않도록.</p>
+
+    <!-- TIL 작성 폼 -->
+    <form class="til-form" id="til-form" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="til-date">날짜</label>
+          <input type="date" id="til-date" name="date" required />
+        </div>
+        <div class="form-group">
+          <label for="til-title">제목</label>
+          <input
+              type="text"
+              id="til-title"
+              name="title"
+              placeholder="학습 주제를 입력하세요"
+              maxlength="100"
+              required
+          />
         </div>
       </div>
-    </section>
+      <div class="form-group">
+        <label for="til-content">내용</label>
+        <textarea
+            id="til-content"
+            name="content"
+            placeholder="오늘 배운 내용을 정리해주세요"
+            required
+        ></textarea>
+      </div>
+      <div class="form-actions">
+        <button type="reset">초기화</button>
+        <button type="submit">✏️ 등록</button>
+      </div>
+    </form>
 
-    <main>
-      <!-- 자기소개 -->
-      <section class="content-section">
-        <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
-      </section>
-
-      <!-- 기본 정보 -->
-      <section class="content-section" id="info">
-        <h2>기본 정보</h2>
-        <!-- TODO: 자신의 기본 정보를 표(<table>)로 정리하세요 -->
-        <table class="info-table">
-          <tr>
-            <th>이름</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>MBTI</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>취미</th>
-            <td></td>
-          </tr>
-          <tr>
-            <th>좋아하는 음식</th>
-            <td></td>
-          </tr>
-        </table>
-      </section>
-
-      <!-- 나만의 갤러리 -->
-      <section class="content-section" id="gallery">
-        <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
-        <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+    <!-- TIL 목록 -->
+    <div class="til-list" id="til-list">
+      <!-- 초기 예시 항목: localStorage 데이터로 대체됨 -->
+      <article class="til-item">
+        <div class="til-item-header">
+          <time datetime="2026-03-18">2026-03-18</time>
+          <button class="til-delete-btn" aria-label="삭제">✕</button>
         </div>
-      </section>
-
-      <!-- 나를 울린 인생 작품 -->
-      <section class="content-section" id="works">
-        <h2>나를 울린 인생 작품</h2>
-        <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
+        <h3>일급 컬렉션(First-Class Collection)</h3>
+        <p>
+          컬렉션 하나를 래핑한 클래스를 만들어 불변성을 보장하고 도메인 로직을 응집시키는 패턴.
+          우테코 블랙잭 미션에서 Cards 클래스로 처음 제대로 적용해봤다.
+          단순히 List를 감싸는 게 아니라, "무엇을 할 수 있는가"에 대한 책임을 직접 갖는다는 것이 핵심.
+        </p>
+      </article>
+      <article class="til-item">
+        <div class="til-item-header">
+          <time datetime="2026-03-17">2026-03-17</time>
+          <button class="til-delete-btn" aria-label="삭제">✕</button>
         </div>
-      </section>
-
-      <!-- TIL (Today I Learned) -->
-      <section class="content-section" id="til">
-        <h2>TIL</h2>
-        <p class="section-desc">오늘 새롭게 배운 것들을 기록합니다.</p>
-
-        <!-- TIL 작성 폼 -->
-        <form class="til-form" id="til-form">
-          <div class="form-group">
-            <label for="til-date">날짜</label>
-            <input type="date" id="til-date" name="date" required />
-          </div>
-          <div class="form-group">
-            <label for="til-title">제목</label>
-            <input type="text" id="til-title" name="title" placeholder="학습 주제를 입력하세요" required />
-          </div>
-          <div class="form-group">
-            <label for="til-content">내용</label>
-            <textarea id="til-content" name="content" placeholder="오늘 배운 내용을 정리해주세요" required></textarea>
-          </div>
-          <div class="form-actions">
-            <button type="submit">등록</button>
-            <button type="reset">초기화</button>
-          </div>
-        </form>
-
-        <!-- TIL 목록: 폼으로 등록하면 여기에 항목이 추가됩니다 -->
-        <div class="til-list" id="til-list">
-          <!-- 아래는 예시 항목입니다. 자유롭게 수정하거나 삭제하세요 -->
-          <article class="til-item">
-            <time>2026-03-15</time>
-            <h3>HTML 시멘틱 태그</h3>
-            <p>header, nav, main, section, article, footer 등 시멘틱 태그의 역할과 사용법을 배웠다.</p>
-          </article>
+        <h3>Tell, Don't Ask 원칙</h3>
+        <p>
+          객체의 상태를 꺼내서 판단하지 말고, 객체에게 무언가를 하라고 명령하라.
+          getter 남발 → 묻지 말고 시켜라. 로직이 객체 밖으로 흘러나오는 코드를
+          발견하면 이 원칙을 위반하고 있는 것. 코드 리뷰에서 반복적으로 받은 피드백 덕에 이제는 자연스럽게 체화됐다.
+        </p>
+      </article>
+      <article class="til-item">
+        <div class="til-item-header">
+          <time datetime="2026-03-15">2026-03-15</time>
+          <button class="til-delete-btn" aria-label="삭제">✕</button>
         </div>
-      </section>
+        <h3>TDD — Red · Green · Refactor 사이클</h3>
+        <p>
+          실패하는 테스트를 먼저 작성(Red), 테스트를 통과하는 최소한의 코드 작성(Green),
+          중복 제거 및 구조 개선(Refactor). 이 짧은 사이클을 수십 번 반복하면
+          자연스럽게 검증된 설계가 나온다. 테스트가 설계를 이끄는 경험.
+        </p>
+      </article>
+    </div>
+  </section>
 
-    </main>
+</main>
 
-    <footer>
-      <p>&copy; My Page</p>
-    </footer>
-  </body>
+<footer>
+  <p>
+    <strong>아이큐</strong> · 한동희 · 우아한테크코스 8기 백엔드<br />
+    <a href="https://github.com/e9ua1" target="_blank" rel="noopener noreferrer">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/dev-book-lab" target="_blank" rel="noopener noreferrer">dev-book-lab</a>
+  </p>
+  <p style="margin-top: 8px;">&copy; 2026 아이큐. All rights reserved.</p>
+</footer>
+
+<!-- 갤러리 라이트박스 -->
+<div id="lightbox" role="dialog" aria-label="이미지 확대 보기">
+  <img id="lightbox-img" src="" alt="" />
+</div>
+
+<!-- 맨 위로 버튼 -->
+<button id="scroll-top" aria-label="페이지 상단으로 이동">↑</button>
+
+</body>
 </html>
