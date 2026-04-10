@@ -8,5 +8,36 @@ const tilList = document.querySelector("#til-list");
 tilForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  // TODO: 입력값을 가져와서 새 TIL 항목을 만들어 목록에 추가하세요
+  // 입력값 가져오기
+  const dateInput = document.querySelector("#til-date");
+  const titleInput = document.querySelector("#til-title");
+  const contentInput = document.querySelector("#til-content");
+
+  const date = dateInput.value;
+  const title = titleInput.value;
+  const content = contentInput.value;
+
+  // 새 TIL 항목 생성
+  const newTilItem = document.createElement("article");
+  newTilItem.className = "til-item";
+
+  const timeElement = document.createElement("time");
+  timeElement.textContent = date;
+
+  const titleElement = document.createElement("h3");
+  titleElement.textContent = title;
+
+  const contentElement = document.createElement("p");
+  contentElement.textContent = content;
+
+  // 요소 조립
+  newTilItem.appendChild(timeElement);
+  newTilItem.appendChild(titleElement);
+  newTilItem.appendChild(contentElement);
+
+  // 목록 맨 위에 추가
+  tilList.insertBefore(newTilItem, tilList.firstChild);
+
+  // 폼 초기화
+  tilForm.reset();
 });

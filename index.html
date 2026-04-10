@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
 
-    <!-- TODO: Open Graph 메타 태그를 설정하세요 -->
-    <!-- <meta property="og:title" content="페이지 제목" /> -->
-    <!-- <meta property="og:description" content="페이지 설명" /> -->
-    <!-- <meta property="og:image" content="./images/thumbnail.jpg" /> -->
+    <!-- Open Graph 메타 태그 -->
+    <meta property="og:title" content="은오의 Today I Learn" />
+    <meta property="og:description" content="안녕하세요! 은오입니다." />
+    <meta property="og:image" content="./images/i_1.jpeg" />
 
     <title>Today I Learn</title>
     <link rel="stylesheet" href="./css/main.css" />
@@ -30,11 +30,11 @@
       <div class="profile-card">
         <div class="profile-image">
           <!-- TODO: 프로필 이미지를 넣어주세요 -->
-          <!-- <img src="./images/profile.jpg" alt="프로필 사진" /> -->
+            <img src="./images/i_1.jpeg" alt="프로필 사진" />
         </div>
         <div class="profile-info">
-          <h1>닉네임</h1>
-          <p class="tagline">한 줄 소개를 작성해주세요.</p>
+          <h1>은오</h1>
+          <p class="tagline">안녕하세요!</p>
         </div>
       </div>
     </section>
@@ -43,8 +43,10 @@
       <!-- 자기소개 -->
       <section class="content-section">
         <h2>자기소개</h2>
-        <p>자기소개를 작성해주세요.</p>
-        <!-- TODO: 소개 글 안에 블로그, GitHub 등 관련 링크를 <a> 태그로 연결하세요 -->
+        <p>안녕하세요! 개발을 공부하고 있는 은오입니다.<br><br>
+            주로 Spring 과 Java 를 공부했습니다! <br>
+        제 GitHub에서 다양한 프로젝트를 확인하실 수 있습니다<br>
+        <a href="https://github.com/Huiyeongkim" target="_blank">GitHub</a></p>
       </section>
 
       <!-- 기본 정보 -->
@@ -54,19 +56,19 @@
         <table class="info-table">
           <tr>
             <th>이름</th>
-            <td></td>
+            <td>김희영</td>
           </tr>
           <tr>
             <th>MBTI</th>
-            <td></td>
+            <td>INFP</td>
           </tr>
           <tr>
             <th>취미</th>
-            <td></td>
+            <td>OTT 시청</td>
           </tr>
           <tr>
             <th>좋아하는 음식</th>
-            <td></td>
+            <td>자극적인 음식..!</td>
           </tr>
         </table>
       </section>
@@ -74,14 +76,17 @@
       <!-- 나만의 갤러리 -->
       <section class="content-section" id="gallery">
         <h2>나만의 갤러리</h2>
-        <p class="section-desc">갤러리 부제를 작성해주세요. (예: 기억에 남는 여행지)</p>
+        <p class="section-desc">기억에 남는 여행지</p>
         <div class="gallery-grid">
-          <!-- TODO: 9장의 이미지를 배치하세요 -->
-          <!--
-          <img src="./images/gallery-1.jpg" alt="갤러리 이미지 1" />
-          <img src="./images/gallery-2.jpg" alt="갤러리 이미지 2" />
-          ...
-          -->
+            <img src="./images/i_0.jpeg" alt="갤러리 이미지 0" />
+            <img src="./images/i_2.jpeg" alt="갤러리 이미지 2" />
+            <img src="./images/i_11.jpeg" alt="갤러리 이미지 11" />
+            <img src="./images/i_4.jpeg" alt="갤러리 이미지 4" />
+            <img src="./images/i_5.jpeg" alt="갤러리 이미지 5" />
+            <img src="./images/i_6.jpeg" alt="갤러리 이미지 6" />
+            <img src="./images/i_7.jpeg" alt="갤러리 이미지 7" />
+            <img src="./images/i_9.jpeg" alt="갤러리 이미지 9" />
+            <img src="./images/i_8.jpeg" alt="갤러리 이미지 8" />
         </div>
       </section>
 
@@ -89,17 +94,33 @@
       <section class="content-section" id="works">
         <h2>나를 울린 인생 작품</h2>
         <div class="works-list">
-          <!-- TODO: 최소 2가지 작품을 소개하세요 -->
-          <!-- TODO: 작품 중 하나는 <video> 또는 <iframe>으로 영상을 삽입하세요 -->
-          <article class="work-card">
-            <div class="work-thumbnail">
-              <!-- 작품 이미지 -->
-            </div>
-            <div class="work-info">
-              <h3>작품 제목</h3>
-              <p>작품에 대한 설명을 작성해주세요.</p>
-            </div>
-          </article>
+            <article class="work-card">
+                <div class="work-thumbnail">
+                    <img src="./images/i_10.png" alt="갤러리 이미지 2" />
+                </div>
+                <div class="work-info">
+                    <h3>도시남녀의 사랑법</h3>
+                    <p>복잡한 도시 속 내 안에 또 다른 나를 품고 치열하게 살아가는 청춘들의 리얼 연애담 <br><br>
+                        제 닉네임은 이 이야기 속 여자 주인공의 이름에서 따왔습니다!</p>
+                </div>
+            </article>
+            <article class="work-card">
+                <div class="work-thumbnail">
+                    <iframe width="100%" height="315"
+                            src="https://www.youtube.com/embed/NMpYdU_dPhM"
+                            title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="work-info">
+                    <h3>편지 - 김광진</h3>
+                    <p>김광진이 무명 작곡가 시절, 여자친구는 부모의 반대로 다른 남자와 선을 보게 되었고, 김광진은 그 남자가 더 나은 사람이라 생각해 그녀의 행복을 부탁하며 물러났습니다. <br>
+                        그러나 여자친구는 결국 김광진을 선택했고, 이를 깨달은 그 남자는 편지를 남긴 채 떠났는데,
+                        <br> 그 편지의 내용이 바로 〈편지〉의 가사가 되었습니다.</p>
+                </div>
+            </article>
         </div>
       </section>
 
