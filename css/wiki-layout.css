@@ -360,6 +360,11 @@ footer {
   border-radius: 4px;
 }
 
+/* ID 선택자 - 갤러리 섹션 간격 */
+#gallery .gallery-grid {
+  margin-top: 16px;
+}
+
 /* 변수 */
 :root {
   --primary-color: #4a7c59;
