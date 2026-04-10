@@ -1,12 +1,41 @@
-// TODO: TIL 폼 등록 기능을 구현하세요
-// 1. 폼 요소와 목록 요소를 querySelector로 선택합니다.
-// 2. 폼의 submit 이벤트를 감지하여 새 TIL 항목을 목록에 추가합니다.
-
 const tilForm = document.querySelector("#til-form");
+const tilDateInput = document.querySelector("#til-date");
+const tilTitleInput = document.querySelector("#til-title");
+const tilContentInput = document.querySelector("#til-content");
 const tilList = document.querySelector("#til-list");
 
 tilForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  // TODO: 입력값을 가져와서 새 TIL 항목을 만들어 목록에 추가하세요
+  const date = tilDateInput.value;
+  const title = tilTitleInput.value.trim();
+  const content = tilContentInput.value.trim();
+
+  if (!date || !title || !content) {
+    alert("모든 항목을 입력해주세요.");
+    return;
+  }
+
+  const tilItem = document.createElement("article");
+  tilItem.className = "til-item";
+
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+
+  const dateParagraph = document.createElement("p");
+  const timeElement = document.createElement("time");
+  timeElement.setAttribute("datetime", date);
+  timeElement.textContent = date;
+  dateParagraph.appendChild(timeElement);
+
+  const contentParagraph = document.createElement("p");
+  contentParagraph.textContent = content;
+
+  tilItem.appendChild(heading);
+  tilItem.appendChild(dateParagraph);
+  tilItem.appendChild(contentParagraph);
+
+  tilList.prepend(tilItem);
+
+  tilForm.reset();
 });
