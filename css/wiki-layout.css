@@ -13,7 +13,7 @@
 }
 
 .nav-logo {
-  font-family: "Jua", serif;
+  font-family: 'Jua', serif;
   font-size: 1.4rem;
   color: var(--primary-color);
 }
@@ -117,6 +117,21 @@ main {
   border-radius: 4px;
 }
 
+.gallery-grid figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gallery-grid figcaption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #888;
+  letter-spacing: 1px;
+}
+
 /* 인생 작품 카드 */
 .works-list {
   display: flex;
@@ -133,8 +148,8 @@ main {
 }
 
 .work-thumbnail {
-  width: 140px;
-  height: 180px;
+  width: 380px;
+  height: 215px;
   background-color: #ddd;
   border-radius: 4px;
   flex-shrink: 0;
@@ -222,12 +237,12 @@ main {
   font-size: 0.9rem;
 }
 
-.comment-buttons button[type="button"] {
+.comment-buttons button[type='button'] {
   background-color: var(--primary-color);
   color: #fff;
 }
 
-.comment-buttons button[type="reset"] {
+.comment-buttons button[type='reset'] {
   background-color: #eee;
   color: #666;
 }
@@ -340,12 +355,12 @@ footer {
   font-size: 0.9rem;
 }
 
-.til-form button[type="submit"] {
+.til-form button[type='submit'] {
   background-color: var(--primary-color);
   color: #fff;
 }
 
-.til-form button[type="reset"] {
+.til-form button[type='reset'] {
   background-color: #eee;
   color: #666;
 }
